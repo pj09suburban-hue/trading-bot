@@ -11361,3 +11361,19 @@ Consumer Staples: best sector Mon AND Tue (pre-market), driven by WMT/TGT cataly
 - Week 33: 0/3 trades used. Fresh slots available once gate opens.
 
 **Week 33 trades:** 0/3 | **Open positions:** 1/6 | **Daytrade count:** 0
+
+---
+
+### 2026-11-30 — Afternoon Addendum (Midday Scan)
+
+**WMT intraday underperformance investigation:**
+- WMT −3.11% intraday ($133.13 → $128.99) vs S&P 500 +0.48% on Cyber Monday
+- Perplexity: No confirmed WMT-specific negative headline; underperformance = margin compression fear (discounts 8% deeper YoY, avg price −1%) + Target competition + elevated valuation profit-taking
+- Cyber Monday sale live Nov 30–Dec 2; consumer narrative intact
+- **Thesis: INTACT.** Stop $123.87 active (buffer 4.0%). No action taken.
+
+**VIX update:** 23.00 at 11 AM ET (−3.40% from 23.81 prev close) — gate still CLOSED. Trending down: 31.5 (Nov 25) → 23.81 (Nov 27) → 23.00 (Nov 30). One more down-day brings gate below 22. Monitor Dec 1 open.
+
+**Tomorrow (Dec 1) watchlist priority:**
+1. **NVDA:** GTC Conference Day 2; Jensen Huang DC appearances; AI momentum. Gate: VIX close <22 today (23.00 → needs ~1pt compression). Rate-sensitive: HIGH (1/2 rate-limit used).
+2. **COST:** Consumer Staples momentum; low rate-sensitivity; 2nd Consumer Staples OK given sector strength.
