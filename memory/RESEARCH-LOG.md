@@ -11293,3 +11293,71 @@ Consumer Staples: best sector Mon AND Tue (pre-market), driven by WMT/TGT cataly
 
 **Week 32 trades:** 0/3 | **Open positions:** 1/6 | **Daytrade count:** 0
 
+
+---
+
+## 2026-11-30 — Pre-Market Research (Day 157, Week 33 Day 1 — Cyber Monday)
+
+### Account Snapshot
+- **Portfolio:** $105,819.79 | **Cash:** $84,011.07 (79.4%) | **Long MV:** $21,808.72 (20.6%)
+- **Phase P&L:** +$5,819.79 (+5.82%)
+- **Daytrade count:** 0 | **Week 33 trades used:** 0/3
+- **Open positions:** 1/6 (WMT)
+- **WMT:** 164 shares @ $124.73 avg, current $132.98 (premarket $132.45, −0.51%), unrealized +$1,353 (+6.61%)
+  - Trailing stop GTC Order 6d94bb64: trail 7%, stop $123.87, HWM $133.19, expires 2027-02-17
+
+### Market Context
+| Indicator | Level | Notes |
+|---|---|---|
+| S&P 500 futures | ~7,335–7,360 (+0.37–0.70%) | Month-end, after +5.6% recovery last week |
+| VIX | 23.34 (prev close 23.81) | **GATE STILL CLOSED > 22**; compressing from 31.5 on Nov 25 |
+| WTI crude | ~$83.80/bbl (+0.87%) | Settled $83.08 Fri; Nov down ~20% from Oct highs |
+| Brent crude | ~$91.80/bbl (+1.89%) | OPEC+ weekend meeting passed without supply cut surprise |
+| 10Y yield | ~4.91% | Higher-for-longer; Dec Fed hike ~94% priced |
+
+### Today's Catalysts
+- **Cyber Monday (biggest day):** Adobe forecasts $15.1B US online sales (+6.2% YoY) — direct WMT catalyst; Walmart Cyber Monday sale Nov 30–Dec 2 starts 12:01 AM ET
+- **Nvidia GTC Conference** (Nov 30–Dec 3, Washington D.C.): Jensen Huang congressional appearances; AI/semiconductor momentum catalyst
+- **Amazon re:Invent** (Nov 30–Dec 4): Cloud/AI monetization updates; potential for positive read-through
+- **Chicago PMI 9:45 AM ET:** Consensus 54.6 (prev 55.3); above 50 = expansion — market-supportive if in-line
+- **Dallas Fed Mfg 10:30 AM ET:** Consensus 10.2 (prev 13.4)
+- **Month-end rebalancing:** After S&P 500 +5.6% last week, possible mechanical selling flows; watch for reversal of yesterday's FX rebalancing
+- **Earnings today:** No major S&P 500 names pre-market; RBRK (Rubrik) after close
+
+### WMT Thesis Update
+- Q3 FY2027: revenue $188.8B (+5.2%), US e-commerce +23%, raised FY EPS to $2.84–$2.89 ✓
+- Consumer Staples sector momentum #2 YTD ✓
+- **Cyber Monday direct catalyst:** Walmart sale Nov 30–Dec 2 — value-positioning + online traffic expected; Adobe $15.1B forecast supportive
+- Premarket slightly lower ($132.45, −0.51%) — normal consolidation before catalyst confirmation
+- Trailing stop $123.87 (buffer $132.45 → $123.87 = 6.5%) — adequate; GTC active
+- Thesis intact and strengthening with Cyber Monday catalyst now live
+
+### Sector Momentum (YTD through Nov 27)
+| Sector | YTD | Status |
+|---|---|---|
+| Energy | +36.8% to +40.7% | **BANNED** (2 consecutive losses) |
+| Consumer Staples | +21% | **IN MOMENTUM ✓** |
+| Health Care | +14.5% | Watch list |
+| Information Technology | Recovering (State Street momentum leader) | Neutral — volatile |
+| Communication Services | −7.9% to −13.5% | AVOID |
+
+### Trade Ideas
+1. **WMT — HOLD (existing):** Cyber Monday catalyst live, thesis intact, stop $123.87 active (7% trail GTC). Rate-sensitive: LOW. No action needed.
+2. **NVDA — Watchlist (not today):** GTC Conference Nov 30–Dec 3 is multi-day catalyst; AI/semiconductor momentum; Jensen Huang DC appearances. Rate-sensitive: HIGH (AI infra capex) → would be 1/2 rate-sensitive limit (slot available). **Gate: VIX must close <22 first.** Entry condition: VIX closes below 22 (monitor today's close); buy next session if confirmed. Stop: 10% trailing GTC. Target: +20% minimum (2:1 R:R on 10% stop). Risk: post-GTC sell-the-news; elevated vol.
+3. **COST — Watchlist (not today):** Costco; Consumer Staples momentum; Cyber Monday / holiday membership model; low rate-sensitivity. Gate: same VIX <22 and sector confirmation. Rate-sensitive: LOW. Would be 2nd Consumer Staples position (WMT already held) — concentration acceptable given sector momentum strength.
+
+### Risk Factors
+1. **VIX 23.34 — gate still closed** (requires confirmed close <22). No new entries today regardless.
+2. **Month-end rebalancing flows:** Mechanical selling after +5.6% last week; could create intraday whipsaws; WMT defensively positioned.
+3. **Cyber Monday miss scenario:** If online spending disappoints vs Adobe $15.1B forecast, retail/WMT sells off.
+4. **Oil volatility:** WTI +0.87% on OPEC+ uncertainty post-weekend; Energy sector BANNED so no direct exposure; broad inflation narrative persists.
+5. **Chicago PMI downside:** Consensus 54.6 from 55.3 — any miss toward 50 (contraction threshold) could dampen sentiment.
+6. **WMT stop risk:** Buffer from premarket $132.45 to stop $123.87 = 6.5%. GTC trailing stop active; Alpaca auto-ratchets on new HWM.
+
+### Decision: **HOLD**
+- VIX 23.34 > 22 → new-entry gate FAILED
+- WMT: Hold. Cyber Monday catalyst live. Stop $123.87 active (7% trail GTC). Thesis strong.
+- **VIX watch:** Trending down (28.29 Nov 25 → 23.34 today). If VIX closes <22 today, entry gate opens for Tue Dec 1 — NVDA GTC or COST would be first candidates.
+- Week 33: 0/3 trades used. Fresh slots available once gate opens.
+
+**Week 33 trades:** 0/3 | **Open positions:** 1/6 | **Daytrade count:** 0
