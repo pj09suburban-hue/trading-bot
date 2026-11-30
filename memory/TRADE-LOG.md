@@ -8025,3 +8025,17 @@ No action taken at midday → no Slack per notification rule.
 
 **Week 32 trades:** 0/3 | **Open positions:** 1/6 (WMT) | **Daytrade count:** 0
 **Key watch (Mon Dec 1):** WMT stop $123.87 (7% trail GTC, HWM $133.19). VIX must reset <22 before new entries. Tighten to 7% at +15% ($143.44), to 5% at +20% ($149.68). Cyber Monday data as WMT catalyst.
+
+---
+
+### Nov 30 — EOD Snapshot (Day 157, Week 33 Day 1 — Cyber Monday)
+**Portfolio:** $105,276.95 | **Cash:** $84,011.07 (79.8%) | **Day P&L:** −$567.44 (−0.54%) | **Phase P&L:** +$5,276.95 (+5.28%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| WMT | 164 | $124.73 | $129.66 | −2.61% | +$808.52 (+3.95%) | $123.87 (7% trail, HWM $133.19, GTC 6d94bb64) |
+
+**Notes:** Day 157 (Cyber Monday, Week 33 Day 1). No trades. WMT closed $129.66 (−2.61% intraday, −$569.08 day P&L) — continued weakness from midday; underperformed S&P 500 again. Unrealized P&L still positive at +$808.52 (+3.95%) from entry $124.73. Buffer from stop $123.87 = 4.5% — tighter than typical. HWM unchanged at $133.19 (current $129.66 below HWM; no auto-ratchet). No thesis-breaking news found at midday; 8% deeper discounting YoY + avg price −1% remains a margin compression overhang. VIX at 23.00 at midday scan — entry gate still CLOSED (requires confirmed close <22). Week 33: 0/3 trades used. Tomorrow (Tue Dec 1): VIX close <22 required to open entries; watch for NVDA/COST setups if gate opens. WMT cut level $123.87 intact; tighten to 7% at +15% ($143.44), to 5% at +20% ($149.68).
+
+**Week 33 trades:** 0/3 | **Open positions:** 1/6 (WMT) | **Daytrade count:** 0
+**Key watch (Tue Dec 1):** VIX close <22 to open entry gate. WMT stop $123.87 (7% trail, HWM $133.19). Buffer $5.79 (4.5%) — monitor closely. VIX trend: 28.29→23.81→23.00; approaching gate threshold.
