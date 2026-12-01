@@ -11449,3 +11449,22 @@ Consumer Staples: best sector Mon AND Tue (pre-market), driven by WMT/TGT cataly
 
 **Week 33 trades:** 0/3 | **Open positions:** 1/6 | **Daytrade count:** 0
 **Key watch (Dec 1):** WMT stop $123.87 (3.8% buffer, dangerously tight). ISM Mfg 10 AM. VIX close: <22 opens gate for COST Dec 2. NVDA: avoid until after Dec 3 hearing.
+
+### 2026-12-01 — Afternoon Addendum (Midday Scan)
+
+**New catalyst discovered — WMT shelf registration filing:**
+- Securities shelf-registration filing detected in morning trading; interpreted by market as dilution signal
+- Explanation: Shelf registration = pre-authorizing future share issuance; WMT-specific size/purpose not confirmed in public data
+- **Assessment:** Not thesis-breaking for a retailer of WMT's scale; shelf filings common for buyback/acquisition optionality; no actual dilution announced
+- Monitoring: watch for follow-on announcements (secondary offering, M&A) that would confirm dilution concern
+
+**VIX update (midday):**
+- VIX ~19.65 intraday (prior close 21.96, prior prior close 23.81)
+- Trend: 28.29 (Nov 25) → 23.81 (Nov 27) → 23.00 (Nov 30) → ~19.65 (Dec 1 intraday)
+- **If VIX closes <22 tonight (Dec 1): entry gate opens for Dec 2**
+- Best positioned candidate if gate opens: **COST** (Consumer Staples, Cyber Monday catalyst, low rate-sensitivity, confirmed in momentum)
+
+**WMT stop proximity:**
+- Current price: $127.81 | Stop: $123.87 | Buffer: 3.08%
+- Pre-market contingency: manual close if buffer < 2.5% → $127.81 × (1 - 0.025) = $124.61 is the trigger price
+- Not triggered yet. Monitor closely at market open Dec 2.
