@@ -11377,3 +11377,75 @@ Consumer Staples: best sector Mon AND Tue (pre-market), driven by WMT/TGT cataly
 **Tomorrow (Dec 1) watchlist priority:**
 1. **NVDA:** GTC Conference Day 2; Jensen Huang DC appearances; AI momentum. Gate: VIX close <22 today (23.00 → needs ~1pt compression). Rate-sensitive: HIGH (1/2 rate-limit used).
 2. **COST:** Consumer Staples momentum; low rate-sensitivity; 2nd Consumer Staples OK given sector strength.
+
+---
+
+## 2026-12-01 — Pre-Market Research (Day 158, Week 33 Day 2 — VIX Watch Day)
+
+### Account Snapshot
+- **Portfolio:** $105,126.07 | **Cash:** $84,011.07 (79.9%) | **Long MV:** $21,115.00 (20.1%)
+- **Phase P&L:** +$5,126.07 (+5.13%)
+- **Daytrade count:** 0 | **Week 33 trades used:** 0/3
+- **Open positions:** 1/6 (WMT)
+- **WMT:** 164 shares @ $124.73 avg, premarket $128.75 (−0.98% vs $130.03 close), unrealized +$659.28 (+3.22%)
+  - Trailing stop GTC Order 6d94bb64: trail 7%, stop $123.87, HWM $133.19, expires 2027-02-17
+  - **Stop buffer from premarket: 3.8% — critically tight**
+
+### Market Context
+| Indicator | Level | Notes |
+|---|---|---|
+| S&P 500 futures | 7,375.25 (+0.33%) | Month of December opens green; S&P ended Nov −3.1% (3rd losing month) |
+| VIX | **20.49 intraday** (prior close 21.96) | **APPROACHING GATE** — needs to CLOSE <22 to open entry gate |
+| WTI crude | ~$83.75/bbl | Rebounding on Iran Strait of Hormuz tanker attacks; Nov down ~20% from Oct highs |
+| Brent crude | ~$91.62-91.96/bbl | Geopolitical supply threat elevated |
+| 10Y yield | ~4.95% | Still elevated; FOMC Dec 8-9 (rate decision); Dec 4 NFP key |
+
+### Today's Catalysts
+- **9:45 AM ET:** S&P Global Manufacturing PMI final, Nov (prior 54.5)
+- **10:00 AM ET:** ISM Manufacturing PMI, Nov — est 54.9-55.0 (prior 55.5); above 50 = expansion
+- **10:00 AM ET:** JOLTS Oct job openings — est 7.33-7.46M (prior 7.52M); labor cooling signal
+- **NVDA:** Jensen Huang closed-door interviews with 3 House committees (Intel, Foreign Affairs, China) on AI chip export controls — missing GTC keynote (Ian Buck presenting instead)
+- **NVDA:** Public Senate Banking Committee hearing Dec 3 — regulatory overhang all week
+- **After close:** MRVL, OKTA, MongoDB, CrowdStrike, NetApp — AI/software spending signal
+- **Friday Dec 4:** Jobs report (NFP) — major Fed catalyst
+
+### WMT Thesis Update
+- Q3 FY2027: revenue $188.8B (+5.2%), US e-comm +23%, raised FY EPS to $2.84–$2.89 ✓
+- Consumer Staples sector: +18.6–21.6% YTD — IN MOMENTUM ✓ (but -1.63% Nov 30)
+- Cyber Monday results not yet public; Adobe forecasts $15.1–$15.7B total US online (record), Black Friday $13.1B (+11.1% YoY)
+- WMT dividend: $0.248, ex-date Dec 11 — minor positive
+- **Stop risk elevated:** Premarket $128.75 → stop $123.87 = 3.8% buffer. Any further weakness tests stop.
+- Thesis technically intact (Q3 beat+raise, sector momentum, holiday catalyst) but price action concerning (-2.33% Nov 30, -0.98% premarket Dec 1)
+- **Contingency:** If WMT opens below $127 or Cyber Monday results show a miss, evaluate closing manually
+
+### Sector Momentum (YTD through Nov 30)
+| Sector | YTD | 1-Month | Status |
+|---|---|---|---|
+| Energy | +36.2% | +6.2% | **BANNED** (2 consecutive losses) |
+| Consumer Staples | +18.6-21.6% | +3.9-4.1% | **IN MOMENTUM ✓** |
+| Information Technology | +9.5-23.7% | −13.7-15.2% | **WEAKENING — avoid new entries** |
+| Communication Services | −7.9% | +4.1% (Nov 30 only) | AVOID |
+| Health Care | +14.5% | stable | Watch list |
+
+### Trade Ideas
+1. **WMT — HOLD (monitor closely):** Thesis intact, stop $123.87 active (7% trail GTC, HWM $133.19). Buffer 3.8% — will monitor open; consider manual close if Cyber Monday results disappoint or buffer drops below 2.5%. Rate-sensitive: LOW.
+2. **COST — WATCHLIST (best new-entry candidate):** Consumer Staples momentum ✓, Cyber Monday catalyst ✓, low rate-sensitivity. Would be 2nd Consumer Staples position (acceptable given sector strength). Gate: VIX must CLOSE <22 today. Rate-sensitive: LOW. If gate opens → assess Dec 2 entry.
+3. **NVDA — WATCHLIST-DEFERRED:** GTC Conference + congressional questioning Dec 1 + Senate hearing Dec 3 = regulatory overhang. Options pricing 9.4% move this week. Rate-sensitive: HIGH (1/2 rate-limit). Best entry opportunity after Dec 3 hearing conclusion — if no adverse export-control surprise. Do not enter before Dec 4.
+
+### Risk Factors
+1. **WMT stop proximity (3.8%)** — single biggest intraday risk; GTC auto-ratchet stops watch HWM $133.19 (current price well below, no auto-ratchet)
+2. **NVDA regulatory risk** — House committee questioning could surface negative export-control findings; broad tech/AI sentiment impact
+3. **Oil surge (Iran/Hormuz)** — WTI +$0.75-$1.75 from Mon settlement; inflation narrative revived; Energy sector BANNED, no direct exposure
+4. **VIX close risk** — intraday <22 but could close above; ISM/JOLTS data at 10 AM could spike VIX if misses; gate remains closed until confirmed close
+5. **Dec 4 NFP** — if jobs strong, rate hike probability rises, rate-sensitive names (NVDA) sell off
+
+### Decision: **HOLD**
+- VIX gate: 20.49 intraday (promising), but gate requires CLOSE <22 — no new entries today
+- WMT: Hold. Monitor stop proximity. Close if Cyber Monday miss confirmed or buffer drops below 2.5%.
+- COST watchlist active if VIX closes below 22 tonight → evaluate Dec 2 entry
+- NVDA: defer until after Dec 3 Senate hearing
+- **Week 33 trades:** 0/3 — 3 fresh slots, patience warranted
+- S&P 500 Nov closed −3.1% (3rd losing month); December seasonality historically positive; tone improving
+
+**Week 33 trades:** 0/3 | **Open positions:** 1/6 | **Daytrade count:** 0
+**Key watch (Dec 1):** WMT stop $123.87 (3.8% buffer, dangerously tight). ISM Mfg 10 AM. VIX close: <22 opens gate for COST Dec 2. NVDA: avoid until after Dec 3 hearing.
