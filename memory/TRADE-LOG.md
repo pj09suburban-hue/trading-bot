@@ -8074,3 +8074,17 @@ No action taken at midday → no Slack per notification rule.
 
 **Week 33 trades:** 0/3 | **Open positions:** 1/6 (WMT) | **Daytrade count:** 0
 **Key watch:** WMT stop $123.87 (3.08% buffer — tight; threshold for manual close = buffer <2.5%). VIX ~19.65 intraday; if closes <22 tonight → COST entry tomorrow (Dec 2). NVDA: defer until after Dec 3 Senate hearing.
+
+---
+
+### Dec 01 — EOD Snapshot (Day 158, Week 33 Day 2 — VIX Gate Opens)
+**Portfolio:** $104,872.69 | **Cash:** $84,011.07 (80.1%) | **Day P&L:** −$463.30 (−0.44%) | **Phase P&L:** +$4,872.69 (+4.87%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| WMT | 164 | $124.73 | $127.22 | −2.16% | +$408.36 (+2.00%) | $123.87 (7% trail, HWM $133.19, GTC 6d94bb64) |
+
+**Notes:** Day 158 (Week 33 Day 2). No trades today. WMT closed $127.22 (−2.16%), third consecutive down day from HWM $133.19 (cumulative −4.49% from peak). Stop buffer 2.63% — above manual-close threshold of 2.5% but tight; monitor at open tomorrow. VIX closed 19.47 (−11.34%, from 21.96) — **entry gate NOW OPEN** for first time in weeks. Week 33: 0/3 trades used. Phase P&L +$4,872.69 (+4.87%) vs $100k start. Tomorrow (Wed Dec 2): COST is best new-entry candidate (Consumer Staples momentum, Cyber Monday tailwind, VIX <22 confirmed). WMT stop $123.87 (7% trail, HWM $133.19); tighten to 7% at +15% ($143.44), to 5% at +20% ($149.68). 3 fresh trade slots available this week.
+
+**Week 33 trades:** 0/3 | **Open positions:** 1/6 (WMT) | **Daytrade count:** 0
+**Key watch (Wed Dec 2):** Entry gate OPEN (VIX 19.47). COST top candidate — pre-market catalyst check required. WMT stop $123.87 (buffer 2.63% — tight; manual-close if buffer drops below 2.5%). VIX trend: 28.29→23.81→23.00→21.96→19.47.
