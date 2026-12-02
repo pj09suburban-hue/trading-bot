@@ -11468,3 +11468,99 @@ Consumer Staples: best sector Mon AND Tue (pre-market), driven by WMT/TGT cataly
 - Current price: $127.81 | Stop: $123.87 | Buffer: 3.08%
 - Pre-market contingency: manual close if buffer < 2.5% → $127.81 × (1 - 0.025) = $124.61 is the trigger price
 - Not triggered yet. Monitor closely at market open Dec 2.
+
+---
+
+## 2026-12-02 — Pre-Market Research (Day 159, Week 33 Day 3 — VIX Gate Open / ADP Day)
+
+### Account Snapshot
+- **Equity:** $105,071.95 | **Cash:** $84,011.07 (80.0%) | **Long MV:** $21,060.88 (20.0%)
+- **Phase P&L:** +$5,071.95 (+5.07%) vs $100k start
+- **Open positions:** 1/6 (WMT) | **Week 33 trades:** 0/3 | **Daytrade count:** 0
+- **Deployment:** 80% cash — well below 75–85% target; 1–3 new positions needed
+
+### Positions
+| Ticker | Shares | Entry | Alpaca Current | Unrealized P&L | Stop (GTC) | HWM | Buffer |
+|---|---|---|---|---|---|---|---|
+| WMT | 164 | $124.73 | $128.42 | +$605.16 (+2.96%) | 7% trail Order 6d94bb64, $123.87 | $133.19 | 3.54% |
+
+**WMT pre-market note:** 3 consecutive down days from HWM $133.19 (peak Nov 27). Manual-close trigger = buffer <2.5% (≈$126.74 trigger price at current stop). Buffer 3.54% is above threshold — monitor intraday. Analyst avg target $136.80–$140.18 (Buy consensus, 44 analysts).
+
+### Market Context
+| Indicator | Level | Notes |
+|---|---|---|
+| S&P 500 futures | ~7,394–7,400 (−0.2 to −0.4%) | Tech-led pullback; Nasdaq 100 −1.0%; MRVL −5–8% post-earnings |
+| VIX | **19.47** (Dec 1 close) / ~19.48–19.86 (intraday) | **ENTRY GATE OPEN** — first confirmed close <22 in weeks ✓ |
+| WTI crude | ~$86–87/bbl (+0.09–1.4%) | Rising on Iran/Hormuz; Energy sector BANNED |
+| Brent crude | ~$93–96/bbl (+0.18–1.5%) | Elevated geopolitical supply premium |
+| 10Y yield | ~5.0–5.05% | Elevated; FOMC Dec 8–9 rate decision |
+| ISM Mfg (Dec 1) | 55.4 (beat 55.0) | Economic expansion confirmed ✓ |
+
+### Today's Economic Calendar
+- **8:15 AM ET:** ADP private payrolls (Nov) — consensus 78–80K, prior 86K. Pre-NFP read; labor cooling signal if miss. Fed catalyst: soft print → more dovish → rate-sensitive names supported.
+- **AMC today:** Salesforce (CRM), Snowflake (SNOW), Zscaler (ZS) — cloud/AI demand read-through
+- **4:15 PM ET:** Costco November monthly sales report — BINARY event for COST thesis
+- **Tomorrow Dec 3:** ISM Services PMI at 10 AM ET (est 54.6, prior 54.5); NVDA Senate Banking Committee hearing
+- **Friday Dec 4:** NFP jobs report (consensus 92K, prior 165K). Last major data before FOMC Dec 8–9.
+- **BMO today:** Macy's (M) est EPS −$0.18 (retail read); no holdings affected
+
+### Sector Momentum (YTD through Dec 1)
+| Sector | YTD | 1-Month | Status |
+|---|---|---|---|
+| Energy | +36–43% | +6.2% | **BANNED** (2 consecutive losses) |
+| Consumer Staples | +18–21.5% | +3.8–6.2% | **LEADING — IN MOMENTUM ✓** |
+| Industrials | +7.5–15.7% | −1.4 to −2% | Positive YTD, weakening monthly |
+| Information Technology | +7.5–27.6% | −8.3 to −13.6% | **WEAKENING — avoid new entries** |
+| Health Care | ~+14.5% | stable | Watchlist |
+
+### WMT Thesis Update
+- Q3 FY2027: revenue $188.8B (+5.2%), US e-comm +23%, raised FY EPS to $2.84–$2.89 ✓
+- Analyst: 44 analysts Buy, avg target $136.80–$140.18; Freedom Capital downgraded to Hold (PT $130) — lone bear
+- 10-Q includes Iran-related disclosure (not material to core business) + appeals court ruling — both not thesis-breaking
+- WMT dividend ex-date Dec 11 ($0.248/sh = $40.67 yield on 164 shares)
+- **Stop buffer 3.54%** — above 2.5% manual-close threshold; monitor intraday; GTC Order 6d94bb64 managing
+- **Action: HOLD**
+
+### Trade Ideas
+
+**#1 — COST (Costco): TRADE-conditional — defer to Dec 3 pending today's Nov sales report**
+- Catalyst: Consumer Staples IN MOMENTUM ✓; holiday spending (Black Friday/Cyber Monday); COST Nov monthly sales released TODAY at 4:15 PM ET
+- Rate classification: Consumer Staples — rate-uncorrelated. Would be 2nd Consumer Staples position (acceptable)
+- Concern: Put/call ratio spiked to 3.74 today (bearish options positioning pre-sales-report) — elevated binary risk
+- Fiscal Q1 earnings: Dec 10 (8 days) — standard 10% trailing stop applies on Dec 3 entry (not within 3 days of earnings)
+- Entry plan: Monitor 4:15 PM Nov sales report. If strong → enter Dec 3 at market open. If miss → skip.
+- Sizing: ~19 shares at ~$1,077 = ~$20,463 (19.4% equity — within 20% cap ✓)
+- Target: $1,292 (+20%); Stop: $969 (10% trail from entry)
+- **Decision: TRADE-conditional (Nov sales report gate)**
+
+**#2 — NVDA: WATCHLIST-DEFERRED**
+- House general counsel questioned today + Senate Banking Committee hearing Dec 3
+- Options pricing 9.4% move this week; regulatory overhang; down 2.4% pre-market
+- Rate classification: AI infra/data center — HIGH rate sensitivity (1 of 2 rate-sensitive slots available)
+- Plan: Assess AFTER Dec 3 Senate hearing conclusion. Best entry Dec 4+ if no adverse export-control surprise.
+- **Decision: DEFER until after Dec 3**
+
+**#3 — Health Care: WATCHLIST**
+- YTD +14.5%, stable momentum — potential 3rd position to restore deployment
+- Needs fresh catalyst research before entry
+- ETFSector December outlook overweights Health Care (+6.64 pp)
+- **Decision: Research further at midday if COST Nov sales strong**
+
+### Risk Factors
+1. **WMT stop proximity (3.54%)** — 3 consecutive down sessions from HWM $133.19; manual close if buffer < 2.5% (~$126.74)
+2. **COST Nov sales report (4:15 PM)** — put/call 3.74 suggests downside risk; binary event; do not enter before this
+3. **ADP payrolls (8:15 AM)** — if strong (>100K), rate hike expectations rise; Nasdaq/tech pressure (already weak)
+4. **Nasdaq weakness** — MRVL −5–8%, NVDA −2.4%; tech-led selling could drag consumer staples via broad risk-off
+5. **10Y yield at 5%** — FOMC Dec 8–9; NFP Friday is last major input; elevated rate headwind for rate-sensitive names
+6. **Under-deployment** — 80% cash; 3 trade slots available; patience > forcing deployment into risky setups
+
+### Decision: **TRADE-conditional**
+- **WMT:** HOLD. Buffer 3.54%, above 2.5% manual-close threshold. GTC manages. Watch intraday.
+- **COST:** DEFER to Dec 3. Wait for 4:15 PM November sales report today. Strong → enter Dec 3. Miss → reassess.
+- **NVDA:** Defer until after Dec 3 Senate hearing.
+- **Health Care:** Research as optional 3rd position candidate after COST decision clears.
+- Pre-ADP (8:15 AM): Hold all cash, no new entries.
+- Post-ADP: If benign (soft, no inflation signal) → COST thesis strengthens (holiday spend + Fed dovish).
+
+**Week 33 trades:** 0/3 | **Open positions:** 1/6 | **Daytrade count:** 0
+**Key watch (Dec 2):** ADP 8:15 AM. WMT manual-close trigger $126.74 (buffer <2.5%). COST Nov sales 4:15 PM (gate for Dec 3 entry). VIX: 19.47 close, gate OPEN — do not let intraday spike close gate.
