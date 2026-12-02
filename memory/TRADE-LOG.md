@@ -8120,3 +8120,17 @@ No action taken at midday → no Slack per notification rule.
 
 **Week 33 trades:** 0/3 | **Open positions:** 1/6 (WMT) | **Daytrade count:** 0
 **Key watch:** WMT manual-close trigger $126.74 (buffer <2.5%). COST Nov sales 4:15 PM ET — if strong → enter Dec 3; if miss → reassess. VIX gate open (19.47 — must remain <22 at close to hold entry gate). NFP Friday Dec 4 at 8:30 AM ET (consensus 92K).
+
+---
+
+### Dec 02 — EOD Snapshot (Day 159, Week 33 Day 3 — VIX Gate Open)
+**Portfolio:** $104,907.97 | **Cash:** $84,011.07 (80.1%) | **Day P&L:** +$11.50 (+0.01%) | **Phase P&L:** +$4,907.97 (+4.91%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| WMT | 164 | $124.73 | $127.42 | +0.06% | +$441.18 (+2.16%) | $123.87 (7% trail, HWM $133.19, GTC 6d94bb64) |
+
+**Notes:** Day 159 (Week 33 Day 3). No trades today. WMT closed $127.42 (+0.06%), stabilizing after three consecutive down days from HWM $133.19. Stop buffer 3.02% — above 2.5% manual-close threshold; GTC managing. VIX gate open (19.47 Dec 1 confirmed <22). COST Nov monthly sales released 4:15 PM ET — results TBD at snapshot time; if strong → COST entry Thursday Dec 3. Week 33: 0/3 trades used. Phase P&L +$4,907.97 (+4.91%) vs $100k start. NFP Friday Dec 4 at 8:30 AM ET (consensus 92K).
+
+**Week 33 trades:** 0/3 | **Open positions:** 1/6 (WMT) | **Daytrade count:** 0
+**Key watch (Thu Dec 3):** COST entry gate open if Nov sales strong (4:15 PM ET — check pre-market). WMT stop $123.87 (buffer 3.02%). VIX must remain <22. NFP Dec 4 (consensus 92K).
