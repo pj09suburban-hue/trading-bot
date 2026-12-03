@@ -8177,3 +8177,39 @@ If PDT-blocked, use fixed stop 10% below fill price.
 **Midday scan (Dec 3) must verify COST trailing stop is in place.**
 
 **Week 33 trades:** 1/3 | **Open positions:** 2/6 (WMT, COST pending) | **Daytrade count:** 0
+
+---
+
+## 2026-12-03 — Midday Scan (Day 160, Week 33 Day 4)
+
+**Positions at scan time (~11:11 AM ET):**
+
+| Ticker | Shares | Entry | Current | Unrealized P&L | Unrealized % | Intraday | Stop |
+|---|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,098.33 | +$71.95 | +0.35% | +0.74% | 10% trail GTC Order a963a647 (PLACED THIS SCAN) |
+| WMT | 164 | $124.73 | $125.92 | +$195.16 | +0.95% | −0.57% | $123.87 (7% trail, HWM $133.19, GTC 6d94bb64) |
+
+**STEP 3 — Cut losers (≤ −7%):** None. COST +0.35%, WMT +0.95% from entry. No cuts.
+
+**STEP 4 — COST trailing stop (critical action):**
+- Market-open order 7a963f35 for COST trailing stop was NOT present in Alpaca orders at scan time.
+- **ACTION: Placed new 10% trailing stop GTC — Order a963a647, stop $987.98, HWM $1,097.755, expires 2027-03-03.**
+- COST is now protected. 10% trail = initial stop $987.98 (~10% below fill $1,094.54).
+
+**STEP 4 — WMT stop tightening check:**
+- +0.95% from entry → neither +15% ($143.44) nor +20% ($149.68) threshold met. No tightening.
+- WMT stop buffer: (125.92 − 123.87) / 125.92 = **1.63%** — BELOW 2.5% watch level. GTC stop managing.
+- Note: HWM $133.19 is from Nov 25 high; price has pulled back significantly. Buffer will only increase when price sets new HWM above $133.19.
+
+**STEP 5 — Thesis check:**
+- **COST:** +0.35% intraday; Nov sales +11.9% beat catalyst intact; Consumer Staples IN MOMENTUM. No thesis break. HOLD.
+- **WMT:** Sector rotation (defensive → growth), shelf registration overhang (known/priced), CTO insider sale (secondary sentiment). No new fundamental catalyst. Q3 beat+raise ✓; Consumer Staples sector intact ✓; holiday season ✓. **Thesis INTACT.** GTC stop managing tight buffer. HOLD.
+
+**STEP 6 — Intraday research (WMT investigation):**
+- Perplexity: WMT -2.06% intraday driven by sector rotation out of consumer staples into growth, shelf registration overhang, post-Cyber Monday profit-taking, slight hawkish Fed concerns. CTO insider sale (Nov 27, $4.39M) adding secondary sentiment pressure. No new fundamental break.
+- No COST-specific intraday negative found.
+
+**STEP 7 — Slack notification sent** (action taken — COST stop placed).
+
+**Week 33 trades:** 1/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
+**Key watch (rest of Dec 3):** WMT stop $123.87 (buffer 1.63% — tight); COST stop $987.98 (10% trail active). NFP Friday Dec 4 (consensus 92K). VIX gate: must remain <22 at close.

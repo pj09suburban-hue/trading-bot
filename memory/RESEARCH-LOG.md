@@ -11639,3 +11639,15 @@ Consumer Staples: best sector Mon AND Tue (pre-market), driven by WMT/TGT cataly
 
 **Week 33 trades:** 0/3 | **Open positions:** 1/6 (WMT) | **Daytrade count:** 0
 **Key watch (Dec 3 open):** WMT open price vs stop $123.87 (buffer alert). VIX direction after open (ISM 10 AM). COST entry gate: VIX <22 + calm open.
+
+### 2026-12-03 — Afternoon Addendum (Midday Scan ~11:11 AM ET)
+
+**COST intraday:** +0.35% ($1,094.54 → $1,098.33). No negative catalyst. Nov sales beat thesis intact.
+
+**WMT intraday investigation (Perplexity):**
+- -0.57% from yesterday close ($126.64 → $125.92)
+- Causes: sector rotation (defensive → growth), shelf registration overhang (priced in), post-Cyber Monday profit-taking, CTO insider sale ($4.39M Nov 27), mild hawkish Fed concerns
+- No new fundamental catalyst. Q3 beat+raise intact. Consumer Staples sector momentum intact.
+- **Thesis INTACT.** GTC stop $123.87 managing (buffer 1.63%).
+
+**Critical action:** COST trailing stop was missing post-fill. Placed 10% GTC stop, Order a963a647, stop $987.98.
