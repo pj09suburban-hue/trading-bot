@@ -8213,3 +8213,18 @@ If PDT-blocked, use fixed stop 10% below fill price.
 
 **Week 33 trades:** 1/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
 **Key watch (rest of Dec 3):** WMT stop $123.87 (buffer 1.63% — tight); COST stop $987.98 (10% trail active). NFP Friday Dec 4 (consensus 92K). VIX gate: must remain <22 at close.
+
+---
+
+### Dec 03 — EOD Snapshot (Day 160, Week 33 Day 4 — Thursday)
+**Portfolio:** $104,783.32 | **Cash:** $63,214.75 (60.3%) | **Day P&L:** +$3.29 (+0.003%) | **Phase P&L:** +$4,783.32 (+4.78%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,097.92 | +0.70% | +$64.16 (+0.31%) | $990.49 (10% trail GTC a963a647, HWM $1,100.55) |
+| WMT | 164 | $124.73 | $126.285 | −0.28% | +$255.02 (+1.25%) | $123.87 (7% trail GTC 6d94bb64, HWM $133.19) |
+
+**Notes:** Day 160 (Week 33 Day 4). Bought COST today — 19 shares @ $1,094.54 on Nov sales +11.9% YoY beat catalyst; 10% trailing stop GTC placed at midday ($990.49, HWM $1,100.55). COST reached intraday HWM $1,100.55 before closing at $1,097.92 (+0.70% day, +0.31% from entry). WMT retreated -0.28% intraday to $126.285; stop buffer tight at 1.92% ($126.285 vs $123.87) — GTC managing. Portfolio effectively flat on the day (+$3.29) as COST gains (+$64) offset WMT's intraday drift (-$58). Now 39.7% deployed (2/6 positions) — below 75-85% target band; held due to NFP Friday Dec 4 binary risk (consensus 92K). Post-NFP, assess adding 3rd position. Phase P&L +$4,783.32 (+4.78%). Trades today: 1 (COST BUY). Week 33: 1/3 trades used.
+
+**Week 33 trades:** 1/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
+**Key watch (Fri Dec 4):** NFP 8:30 AM ET (consensus 92K) — binary risk; COST stop $990.49 (10% trail, 9.78% buffer); WMT stop $123.87 (7% trail, 1.92% buffer — tight). Post-NFP: deploy 3rd position if momentum intact, VIX <22.
