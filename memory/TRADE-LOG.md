@@ -8134,3 +8134,46 @@ No action taken at midday → no Slack per notification rule.
 
 **Week 33 trades:** 0/3 | **Open positions:** 1/6 (WMT) | **Daytrade count:** 0
 **Key watch (Thu Dec 3):** COST entry gate open if Nov sales strong (4:15 PM ET — check pre-market). WMT stop $123.87 (buffer 3.02%). VIX must remain <22. NFP Dec 4 (consensus 92K).
+
+---
+
+## 2026-12-03 — Market-Open Execution (Day 160, Week 33 Day 4)
+
+**COST — BUY 19 shares — Market Order Placed (Pending Fill at 9:30 AM ET Open)**
+
+| Date | Ticker | Side | Shares | Entry Price | Stop Level | Thesis | Target | R:R |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-03 | COST | BUY | 19 | PENDING (~$1,029) | 10% trail GTC (to place post-fill, Order ID: 7a963f35) | Nov sales +11.9% YoY beat; Consumer Staples IN MOMENTUM; holiday season | ~$1,235 (+20%) | 2:1 |
+
+**Entry Checklist:**
+- Specific catalyst: COST Nov monthly sales $26.45B (+11.9% YoY); US comps +10.9%; digital +18.2%; Q1 FY27 net sales $74.36B (+12.7%) ✓
+- Sector in momentum: Consumer Staples +18.3% YTD, +7.18% 3-month ✓
+- Stop: 10% trailing stop GTC (to be placed immediately post-fill at open) ✓
+- Target: +20% from entry (~$1,235); minimum 2:1 R:R ✓
+- VIX gate: prior close 18.38 (<22) — OPEN ✓
+- Rate classification: Consumer Staples — rate-uncorrelated ✓ (2nd CS position, OK per Rule 13)
+- Pre-market VIX: 20.87 (below 22, gate holds) ✓
+
+**Buy-Side Gate Checks:**
+- Positions after fill: 2/6 ✓
+- Trades this week: 1/3 ✓
+- Position cost (~$19,548 at ~$1,029/sh) ≤ 20% equity ($20,900) ✓
+- Position cost ≤ available cash ($84,011) ✓
+- PDT count: 0 < 3 ✓
+- Catalyst in RESEARCH-LOG: ✓ (Dec 3 pre-market)
+- Stock only ✓
+
+**WMT Status at Open:**
+- Current: ~$124.93 | Stop: $123.87 (7% trail, GTC 6d94bb64) | Buffer: ~0.84%
+- Buffer < 2.5% threshold (manual-close review zone); above $124.80 manual-close trigger
+- Thesis intact (no new breaking news); GTC stop managing → HOLD
+
+**⚠️ ACTION REQUIRED at 9:30 AM ET fill:**
+Trailing stop 10% GTC must be placed immediately post-fill:
+```bash
+bash scripts/alpaca.sh order '{"symbol":"COST","qty":"19","side":"sell","type":"trailing_stop","trail_percent":"10","time_in_force":"gtc"}'
+```
+If PDT-blocked, use fixed stop 10% below fill price.
+**Midday scan (Dec 3) must verify COST trailing stop is in place.**
+
+**Week 33 trades:** 1/3 | **Open positions:** 2/6 (WMT, COST pending) | **Daytrade count:** 0
