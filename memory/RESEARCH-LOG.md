@@ -11564,3 +11564,78 @@ Consumer Staples: best sector Mon AND Tue (pre-market), driven by WMT/TGT cataly
 
 **Week 33 trades:** 0/3 | **Open positions:** 1/6 | **Daytrade count:** 0
 **Key watch (Dec 2):** ADP 8:15 AM. WMT manual-close trigger $126.74 (buffer <2.5%). COST Nov sales 4:15 PM (gate for Dec 3 entry). VIX: 19.47 close, gate OPEN — do not let intraday spike close gate.
+
+## 2026-12-03 — Pre-Market Research (Day 160, Week 33 Day 4 — COST Entry Day?)
+
+**Account Snapshot:**
+- Portfolio: $104,527.47 | Cash: $84,011.07 (80.4%) | Long MV: $20,516.40 (19.6%)
+- Phase P&L: +$4,527.47 (+4.53%) vs $100k start
+- WMT: 164 sh | Entry $124.73 | Pre-mkt ~$125.75 | Unreal +$174 (+0.84%) | Stop $123.87 (7% trail, HWM $133.19, GTC 6d94bb64) | **Buffer ~1.5% — BELOW 2.5% MANUAL-CLOSE THRESHOLD**
+- Week 33 trades: 0/3 | Positions: 1/6 | Daytrade count: 0
+
+### Market Context
+| Indicator | Level | Notes |
+|---|---|---|
+| S&P 500 futures | ~7,369 (−0.62%) | Broad risk-off; Huang Senate hearing weighing on tech |
+| VIX | 18.38 close (Dec 2) / 20.87 intraday today | **Gate OPEN per prior close; intraday spike to 21.19 — watch today's close** |
+| WTI crude | ~$87/bbl (+1.2%) | Hormuz naval mine risks; Energy sector BANNED |
+| 10Y yield | ~5.0–5.05% | Elevated; FOMC Dec 9; dollar at 20-month high |
+
+### Today's Economic Calendar
+- 8:30 AM ET: Initial jobless claims (est 195K, prior 189K)
+- 10:00 AM ET: **ISM Services PMI Nov** (est 54.5–54.6, prior 54.5)
+- 10:00 AM ET: Factory orders Oct
+- BMO: KR (Kroger, est $1.16 EPS, $34.58B rev), DG (Dollar General, est $1.41) — Consumer Staples read-through
+- **Tomorrow Dec 4: NFP 8:30 AM ET (est 92K, prior 165K)**
+- **Dec 9: FOMC rate decision**
+
+### Sector Momentum (YTD through Dec 2)
+| Sector | YTD | 3-Month | Status |
+|---|---|---|---|
+| Energy | +43% | +6.2% | **BANNED** (2 consecutive losses) |
+| Consumer Staples | +18.3% | +7.18% | **IN MOMENTUM ✓** |
+| Info Technology | +10.4% | −10.64% | Weakening — avoid |
+
+### WMT Thesis Update
+- Pre-market: ~$125.75 (−0.6% from $126.64 close Dec 2)
+- Stop: $123.87 | HWM $133.19 | GTC 6d94bb64 | Expires 2027-02-17
+- **Buffer: ~1.5% — BELOW 2.5% manual-close threshold set in prior research. Formal −7% from entry cut = $116.00 (NOT triggered).**
+- Thesis: Q3 beat+raise ✓; Consumer Staples +7.18% 3-month ✓; no thesis-breaking news found
+- 9 negative WMT headlines (Pulsarium) but no new catalyst — shelf reg (old news), Flipkart CEO change (operational)
+- Action: **HOLD — GTC stop managing. Market-open routine must monitor WMT open price vs $123.87 stop. If WMT opens ≤$124.80 (buffer approaching 0.75%), consider manual close review.**
+
+### Trade Ideas
+
+**#1 — COST (Costco): TRADE-conditional — primary**
+- **Nov sales BEAT: $26.45B (+11.9% YoY); US comps +10.9%; digital +18.2%** ✓
+- Q1 FY27 net sales $74.36B (+12.7%) — strong holiday momentum confirmed ✓
+- Sector: Consumer Staples IN MOMENTUM ✓; rate-uncorrelated ✓; 2 CS positions OK per rule 13
+- COST earnings: Dec 10 (7 days) — not in 3-day post-earnings window (rule 12 N/A); standard 10% stop
+- **Gate conditions (must verify at market-open):**
+  - VIX must NOT close today ≥22 (rule 14: a pre-market VIX <22 that closes ≥22 = gate CLOSED for session)
+  - Intraday VIX currently 20.87 (up +13.5% from 18.38 close) — approaching gate; watch ISM at 10 AM
+  - COST price action at open must be calm/stable (no gap-up beyond 20% equity limit)
+- Sizing: 19 sh × ~$1,077 = ~$20,463 ≤ 20% of equity (~$20,905) ✓ — verify via `bash scripts/alpaca.sh quote COST` before placing
+- Stop: 10% trail GTC from fill price | Target: +20% (2:1 R:R) ✓
+- Entry checklist: catalyst ✓ | sector ✓ | stop defined ✓ | target ✓ | rate-uncorrelated ✓
+- **Decision: TRADE-conditional — VIX gate + COST open confirmation required at market-open**
+
+**#2 — NVDA: DEFER**
+- Jensen Huang testifying Senate Banking Committee today (AI chip export controls)
+- NVDA pre-market −3%; options pricing 9.4% weekly move; regulatory risk acute
+- **Decision: Defer until after Dec 3 hearing conclusion**
+
+### Risk Factors
+1. **WMT stop proximity (~1.5% buffer)** — GTC managing at $123.87; thesis intact; market-open to monitor
+2. **VIX spike (20.87 intraday today, high 21.19)** — if closes ≥22 → entry gate CLOSES; watch ISM 10 AM
+3. **NFP tomorrow (Dec 4, est 92K)** — if entering COST today, holding through Friday jobs report
+4. **NVDA Senate hearing** — tech pressure; COST/WMT less correlated, but broad risk-off possible
+5. **10Y at 5%, dollar at 20-month high** — macro headwinds into FOMC Dec 9
+
+### Decision: **TRADE-conditional (COST)**
+- WMT: HOLD (GTC manages; thesis intact; buffer tight — market-open monitor priority)
+- COST: TRADE-conditional — Nov sales confirmed strong ✓; execute at market-open if VIX gate holds and price action calm
+- NVDA: DEFER post-hearing
+
+**Week 33 trades:** 0/3 | **Open positions:** 1/6 (WMT) | **Daytrade count:** 0
+**Key watch (Dec 3 open):** WMT open price vs stop $123.87 (buffer alert). VIX direction after open (ISM 10 AM). COST entry gate: VIX <22 + calm open.
