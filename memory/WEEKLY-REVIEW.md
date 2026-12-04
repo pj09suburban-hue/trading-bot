@@ -2080,3 +2080,68 @@ None.
 *Week 31 — portfolio −0.94% vs S&P −6.44% (+5.50% outperformance). Best relative-performance week in the phase since Week 7 (+10.03% vs S&P Week 7). S&P 500 now −1.44% from phase start date; bot holds +5.12% — phase alpha +6.56%, highest since Week 11. UNH trailing stop executed without override through a −6.29% gap open; WMT entry disciplined and immediately constructive (+3.20% in 2 days). VIX gate held throughout extreme volatility (22.9→29.87). Healthcare ban fires (Rule 10: LLY + UNH = 2 consecutive fails) — permanently eliminates the phase's #2 YTD sector. B+ reflects exceptional relative performance and mechanical execution discipline through the market's worst week in 18 months, offset by the Healthcare ban removing a key alpha source, all-time profit factor declining to 1.24, and the 22nd consecutive week below 75–85% deployment target.*
 
 ---
+
+## Week ending 2026-12-04
+
+### Stats
+
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $105,826.35 |
+| Ending portfolio | $104,960.32 |
+| Week return | −$866.03 (−0.82%) |
+| S&P 500 week | +0.78% (7,297.49 → 7,354.40) |
+| Bot vs S&P | −1.60% |
+| Phase return | +$4,960.32 (+4.96% from $100k baseline) |
+| Phase bot vs S&P | +2.32% (bot +4.96% vs S&P +2.64% from Apr 24 start 7,165.08) |
+| Trades | 1 new COST (W:0 / L:0 / open:2) |
+| Win rate | N/A — no closed trades (28.0% all-time, 7/25 closed) |
+| Best trade | WMT +1.52% unrealized (+$311.60) |
+| Worst trade | COST +0.88% unrealized (+$183.57) |
+| Profit factor | 1.24 all-time (unchanged; no closed trades) |
+
+### Closed Trades
+
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No closed trades this week |
+
+### Open Positions at Week End
+
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| WMT | $124.73 | $126.63 | +$311.60 (+1.52%) | $123.87 (7% trail, HWM $133.19, GTC 6d94bb64, exp 2027-02-17) — +15% trig $143.44 |
+| COST | $1,094.54 | $1,104.21 | +$183.57 (+0.88%) | $1,006.61 (10% trail, HWM $1,118.45, GTC a963a647, exp 2027-03-03) — ⚠️ Dec 10 earnings in 6 days |
+
+### What Worked
+- VIX gate opened correctly Dec 1 (closed 19.47 — first confirmed close below 22 in weeks); COST entry Dec 3 executed as planned
+- COST entry disciplined: Nov sales +11.9% YoY beat catalyst, all buy-side gates passed, 10% trailing stop placed at midday scan when market-open order missed
+- Consumer Staples resilience: both COST and WMT outperformed on NFP −6,000 shock; rate-cut thesis benefiting both holdings as expected
+- NFP miss reaffirmed the thesis: Consumer Staples (rate-uncorrelated, defensive) outperforming on bad economic news — correct sector call
+- WMT stop buffer recovered to 2.19% (Thursday) → 3.08% (Friday) on Flipkart buy-back news; thesis intact after 3-week pullback from HWM
+
+### What Didn't Work
+- Portfolio −0.82% vs S&P +0.78% = −1.60% underperformance; S&P held weekly gains while bot was dragged by WMT continued decline early in the week
+- Phase alpha compressed sharply: +3.98% (Week 32) → +2.32% (Week 33) — worst single-week phase-alpha compression since Week 31; bot has underperformed S&P two weeks running
+- Deployment at 39.8% (2/6 positions) — 24th consecutive week below 75–85% target; only 1 trade placed despite VIX gate opening; NFP uncertainty correctly deferred a 3rd position but chronic underdeployment persists
+- COST trailing stop was not placed at market-open (order 7a963f35 missing); midday scan caught the gap and placed order a963a647; execution oversight required the safety net — not a rule violation but an operational miss
+- WMT continued to underperform from its HWM of $133.19 (Nov 24–25) — now +1.52% from entry vs +6.63% unrealized just 2 weeks ago; 3+ week pullback eroding unrealized P&L and tightening stop buffer
+
+### Key Lessons
+- COST trailing stop gap at open: market-open order 7a963f35 was listed as "ACTION REQUIRED at fill" but was not confirmed present in Alpaca; midday scan is the safety net but execution checklists must include a live stop verification immediately post-fill — not deferred to midday
+- VIX gate normalization flow worked exactly as anticipated: VIX trended 28.29→23.81→23.00→21.96→19.47→18.46 (Dec 2 research noted 18.46) — gate opened Dec 1 and COST was entered Dec 3; this confirms the gate is a timing mechanism, not a barrier
+- NFP −6,000 vs 90K: the worst jobs print since 2020 (est.); Consumer Staples outperforming is the correct mechanical behavior when rate-cut expectations surge — both COST and WMT acted as designed; sector selection is working
+- COST Dec 10 earnings in 6 days: options-implied move ~3.6%; per prior phase history, bot is 0-for-4 on holding positions through earnings (CEG, NVDA, AVGO all produced realized losses holding through; NOC pre-earnings exit at +2.31% was the best outcome); pre-plan COST management by Dec 7
+- Phase alpha compression: two consecutive weeks of underperformance (+3.98% → +2.32%) while deployed at 39-40% — if S&P continues rising through the holiday season at current deployment, phase alpha will be fully eroded; deployment is now the highest-priority structural fix
+
+### Adjustments for Next Week
+- **COST (Dec 10 earnings — ⚠️ critical):** Dec 10 is FOMC week (Dec 9 rate decision) + earnings; two binary events in 24 hours. Pre-plan by Dec 7 close: (a) if COST ≥ +5% unrealized → exit pre-earnings (lock gain, avoid sell-the-news); (b) if COST +1–5% → rule choice: pre-earnings exit OR hold with 7% post-earnings stop replacement; (c) if COST < 0% → exit before earnings (thesis broken). Never hold into an earnings print without a documented pre-plan
+- **WMT:** Hold; GTC managing; stop $123.87 (7% trail, HWM $133.19); buffer was 2.19% Thursday, recovered to 3.08% Friday; +15% trig $143.44 ($16.78 / +13.3% away); verify GTC 6d94bb64 active Monday pre-market
+- **3rd position (primary Week 34 objective):** VIX gate open (19.6 intraday, gates remains open if close below 22); Monday Dec 7 priority — research BJ Wholesale (Consumer Staples, COST/WMT read-through), or Healthcare defensive name; require documented catalyst, 2:1+ R:R, sector momentum confirmation; 2 trade slots available
+- **Sector tracking:** Energy = BANNED; AI/Tech = avoid (OpenAI revenue miss + NFP); Consumer Staples = IN MOMENTUM (WMT open, COST open); Healthcare = positive 18-21% YTD — first entry candidate after Consumer Staples
+- **Deployment imperative (Dec primary objective):** 24 consecutive weeks below 75-85% target; deploy 3rd and 4th positions this week if VIX permits; FOMC Dec 9 is a binary — pre-plan entries for Mon-Tue before FOMC, or Thu-Fri after, depending on context
+
+### Overall Grade: C
+*Week 33 — portfolio −0.82% vs S&P +0.78% (−1.60% underperformance). COST entry Dec 3 was disciplined and correct; VIX gate opened as anticipated and was used. Consumer Staples thesis intact and performing well on NFP miss. But phase alpha compressed from +3.98% to +2.32% (second consecutive week of underperformance vs S&P); deployment at 39.8% for the 24th consecutive week below target; and COST faces a Dec 10 earnings binary in 6 days. C reflects correct execution on the trade placed, offset by chronic deployment shortfall, phase-alpha compression, and a live earnings-week risk that requires a pre-plan by Monday.*
+
+---
