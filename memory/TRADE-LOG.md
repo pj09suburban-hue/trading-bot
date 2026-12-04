@@ -8228,3 +8228,36 @@ If PDT-blocked, use fixed stop 10% below fill price.
 
 **Week 33 trades:** 1/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
 **Key watch (Fri Dec 4):** NFP 8:30 AM ET (consensus 92K) — binary risk; COST stop $990.49 (10% trail, 9.78% buffer); WMT stop $123.87 (7% trail, 1.92% buffer — tight). Post-NFP: deploy 3rd position if momentum intact, VIX <22.
+
+---
+
+## 2026-12-04 — Midday Scan (Day 161, Week 33 Day 5 — NFP Friday)
+
+**Positions at scan time:**
+
+| Ticker | Shares | Entry | Current | Unrealized P&L | Unrealized % | Intraday | Stop |
+|---|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,111.93 | +$330.35 | +1.59% | +1.52% | 10% trail GTC a963a647 (auto-trailed: HWM $1,118.45, stop $1,006.61) |
+| WMT | 164 | $124.73 | $127.81 | +$505.12 | +2.47% | +1.40% | 7% trail GTC 6d94bb64 (HWM $133.19, stop $123.87, buffer 3.08%) |
+
+**NFP Context:** November NFP −6,000 (vs consensus 90K miss); unemployment 4.0%; wage growth slowing. Initial S&P −0.7%, Nasdaq −1.3% at open. Consumer Staples rallied on rate-cut expectations. VIX near 19.6 (intraday high 21.5; gate remains OPEN).
+
+**STEP 3 — Cut losers (≤ −7%):** None. Both positions above entry. No cuts.
+
+**STEP 4 — Stop tightening:** Neither COST (+1.59%) nor WMT (+2.47%) has reached +15% or +20% threshold. No manual tightening.
+- COST GTC auto-trailed: HWM $1,100.55 → $1,118.45; stop $990.49 → $1,006.61 (automatic, no action needed).
+- WMT: HWM $133.19 unchanged; stop $123.87 unchanged.
+
+**STEP 5 — Thesis check:**
+- **COST:** +1.52% intraday despite weak NFP — Consumer Staples benefiting from rate-cut expectations. Nov sales +11.9% thesis intact. COST Dec 10 earnings in 6 days — monitor. HOLD.
+- **WMT:** +1.40% intraday. Flipkart catalyst intact; sector momentum intact. Buffer improved to 3.08% from 1.92% at yesterday's close. HOLD.
+
+**STEP 6 — Intraday research addendum:**
+- NFP −6,000 vs 90K consensus: surprising miss driven by continued tech/services layoffs; unemployment 4.0% (unemployment declined despite job losses — labor force shrinkage). Fed pivot expectations now stronger → Consumer Staples, bond-proxy names outperform. VIX 19.6 (below 22 gate). FOMC Dec 9 now expected to hold or cut.
+- Both holdings are Consumer Staples — rate-uncorrelated, performing as expected in this risk-off + rate-cut-expectation environment.
+- Watch: VIX must close below 22 to keep gate open for Monday 3rd-position entry.
+
+**STEP 7 — No action taken. No Slack notification sent** (per protocol: midday → only if action taken).
+
+**Week 33 trades:** 1/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
+**Key watch (rest of Dec 4):** VIX close vs 22 gate (currently 19.6, gate OPEN). COST Dec 10 earnings (6 days). Monday: evaluate 3rd position (BJ or Healthcare) if VIX <22 at Friday close.
