@@ -8261,3 +8261,19 @@ If PDT-blocked, use fixed stop 10% below fill price.
 
 **Week 33 trades:** 1/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
 **Key watch (rest of Dec 4):** VIX close vs 22 gate (currently 19.6, gate OPEN). COST Dec 10 earnings (6 days). Monday: evaluate 3rd position (BJ or Healthcare) if VIX <22 at Friday close.
+
+---
+
+### Dec 04 — EOD Snapshot (Day 161, Week 33 Day 5 — NFP Friday)
+**Portfolio:** $104,947.76 | **Cash:** $63,214.74 (60.2%) | **Day P&L:** +$164.44 (+0.16%) | **Phase P&L:** +$4,947.76 (+4.95%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,103.29 | +0.73% | +$166.09 (+0.80%) | $1,006.61 (10% trail GTC a963a647, HWM $1,118.45) |
+| WMT | 164 | $124.73 | $126.65 | +0.48% | +$314.88 (+1.54%) | $123.87 (7% trail GTC 6d94bb64, HWM $133.19) |
+
+**Notes:** Day 161 (Week 33 Day 5 — NFP Friday). November NFP −6,000 (massive miss vs 90K consensus), unemployment 4.0%. Consumer Staples outperformed on rate-cut expectations — both COST and WMT held gains into EOD. No trades today. Portfolio up +$164.44 (+0.16%) on the day, 39.8% deployed (2/6 positions). COST: HWM $1,118.45, stop $1,006.61 (8.76% buffer — comfortable). WMT: HWM $133.19, stop $123.87 (2.19% buffer from $126.65 — tight, GTC managing). VIX ~19.6 intraday (gate remains OPEN). Week 33: 1/3 trades used. Phase P&L +$4,947.76 (+4.95%). Monday plan: evaluate 3rd position (BJ or Healthcare) if VIX closes <22; COST Dec 10 earnings in 6 days — monitor closely.
+
+**Week 33 trades:** 1/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
+**Key watch (Mon Dec 7):** VIX open vs 22 gate. COST Dec 10 earnings in 6 days. 3rd-position entry if momentum intact.
+
