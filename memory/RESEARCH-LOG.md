@@ -11651,3 +11651,100 @@ Consumer Staples: best sector Mon AND Tue (pre-market), driven by WMT/TGT cataly
 - **Thesis INTACT.** GTC stop $123.87 managing (buffer 1.63%).
 
 **Critical action:** COST trailing stop was missing post-fill. Placed 10% GTC stop, Order a963a647, stop $987.98.
+
+---
+
+### 2026-12-04 — Pre-Market Research (Day 161, Week 33 Day 5 — NFP Friday)
+
+#### Account Snapshot
+| Metric | Value |
+|---|---|
+| Equity | $105,107.22 |
+| Cash | $63,214.74 |
+| Long Market Value | $41,892.48 |
+| Deployed | 39.9% (2/6 positions) |
+| Day Trades (rolling 5d) | 0 |
+| Week 33 Trades | 1/3 (COST buy Dec 3) |
+| Phase P&L | +$5,107.22 (+5.11%) vs $100k start |
+
+#### Positions
+| Ticker | Shares | Entry | Premarket | Unr P&L | Stop | Buffer |
+|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,088.99 (−0.12%) | +$145 / +0.70% | $990.49 (10% trail GTC a963a647) | 9.0% |
+| WMT | 164 | $124.73 | $128.03 (+1.58%) | +$495 / +2.42% | $123.87 (7% trail GTC 6d94bb64) | 3.25% |
+
+COST $30 special dividend payable today (declared Nov 10, record Nov 24, ex-date ~Nov 20). We did not own shares at ex-date — no dividend received. No stop adjustment required.
+
+#### Market Context
+| Indicator | Level | Notes |
+|---|---|---|
+| S&P 500 futures | 7,360.75 (−0.74%) | Broad risk-off; Nasdaq −2% on OpenAI revenue miss |
+| Nasdaq 100 futures | 27,132 (−1.90%) | AI fears: OpenAI missing Q4 internal revenue targets (WSJ) |
+| VIX | 20.95 (+13.49%) | Opened 21.49; range 20.93–21.53. Prior close 18.46. **Gate: OPEN (prior close) — intraday elevated; watch close** |
+| WTI crude | ~$82.83/bbl (−1.5%) | Rising US inventories offsetting Middle East supply concerns |
+| Brent crude | ~$90.99/bbl (−2.0%) | Same drivers |
+| 10Y yield | ~5.09% | Rising pre-NFP; FOMC Dec 9 |
+| US Dollar | 21-month high | Hawkish Fed positioning |
+
+#### Today's Economic Calendar
+- **8:30 AM ET: November NFP (est 92K, ADP 76K, prior 165K, Nowflation +117K)** — primary binary risk
+- 10:00 AM ET: University of Michigan Consumer Sentiment (prelim Dec)
+- Dec 9: FOMC rate decision
+- **Dec 10: COST Q1 FY27 earnings — 6 days away**
+
+#### Earnings (Pre-Market)
+No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
+
+#### Sector Momentum (YTD through Dec 3)
+| Sector | YTD | 3-Month | Status |
+|---|---|---|---|
+| Energy | +43–45% | +6% | **BANNED** (2 consecutive losses) |
+| Consumer Staples | +18–23% | +7.9–10% | **IN MOMENTUM ✓** |
+| Healthcare | +18–21% | +5.8% | Positive YTD; 1-month slightly soft |
+| Info Technology | +10–27% | Weakening | AI uncertainty; avoid |
+
+#### WMT Thesis Update
+- Pre-market $128.03 (+1.58% from $126.04 close). 4 consecutive down sessions ended.
+- Catalyst: Walmart offering to buy back Flipkart employee shares (IPO delayed → capital return positive signal).
+- Stop $123.87 (buffer 3.25%), HWM $133.19 — GTC managing. Thesis INTACT. HOLD.
+
+#### COST Thesis Update
+- Pre-market $1,088.99 (−0.12% from $1,095.26 close). Slight softness in broad risk-off.
+- Nov sales +11.9% beat catalyst intact; Consumer Staples IN MOMENTUM.
+- **Earnings Dec 10 (6 days) — holding into earnings is risk; close if thesis breaks pre-Dec 10.**
+- Stop $990.49 (buffer 9.0%), HWM $1,100.55 — GTC managing. Thesis INTACT. HOLD.
+
+#### Trade Ideas
+**#1 — BJ's Wholesale Club (BJ): DEFERRED**
+- Sector: Consumer Staples IN MOMENTUM ✓; holiday season read-through from COST/WMT results
+- Zacks highlighted alongside COST/WMT; no specific catalyst identified today
+- Rate classification: Consumer Staples — rate-uncorrelated ✓
+- Decision: DEFERRED — research Monday Dec 7 post-NFP clarity; would be 3rd position (3/6)
+
+**#2 — Healthcare defensive name (sector TBD): DEFERRED**
+- Healthcare +18–21% YTD, +5.8% 3-month — positive trend, sector intact
+- No specific catalyst or stock identified today; need individual name + catalyst research
+- Decision: DEFERRED — research Monday Dec 7
+
+**#3 — Post-NFP reassessment (conditional)**
+- NFP ~90-100K + VIX closes <22 → evaluate BJ or Healthcare Monday, 3rd position
+- NFP hot (>115K) → yields/dollar spike, VIX risk >22, gate could close → HOLD
+- NFP very weak (<50K) → recession fear, risk-off, broad decline → HOLD
+
+#### Risk Factors
+1. **NFP binary risk (8:30 AM ET)**: Hot print → rates spike, VIX >22, gate closes. Weak print → recession fear.
+2. **VIX proximity to gate**: 20.95 intraday (opened 21.49). OpenAI + NFP uncertainty could push close >22.
+3. **COST earnings Dec 10**: Holding 19 shares into earnings (6 days). Options imply ~3.6% move. Close if thesis breaks pre-Dec 10.
+4. **OpenAI revenue miss**: Nasdaq −2%; COST/WMT less correlated but broad risk-off possible.
+5. **WMT stop proximity**: Buffer 3.25% at pre-market (improved from 1.9% yesterday). Still below 5% comfort zone.
+6. **FOMC Dec 9**: Rate-decision uncertainty; deployed positions are rate-uncorrelated (Consumer Staples).
+7. **Deployment gap**: 39.9% deployed vs 75-85% target. Acceptable given NFP uncertainty + VIX elevation.
+
+#### Decision: **HOLD**
+- No new trades today (NFP binary risk + VIX near 22 gate)
+- WMT: HOLD — Flipkart news positive, recovering; GTC managing
+- COST: HOLD — Nov sales thesis intact; watch Dec 10 earnings; GTC managing
+- Post-NFP: If benign print + VIX stays <22 → evaluate BJ or Healthcare on Monday for 3rd position
+
+**Week 33 trades:** 1/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
+**Key watch (Dec 4 market hours):** NFP 8:30 AM ET → watch VIX close vs 22 gate. COST Dec 10 earnings proximity. Post-NFP: 3rd position research if conditions clear.
