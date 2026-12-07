@@ -11756,3 +11756,87 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 - **COST:** +1.52% intraday at midday ($1,111.93); GTC stop auto-trailed to $1,006.61 (HWM $1,118.45). Thesis intact. Dec 10 earnings watch.
 - **WMT:** +1.40% intraday ($127.81); buffer improved to 3.08%. Thesis intact.
 - **Conclusion:** No action needed. Monitor VIX close for gate determination into Monday. Both positions performing well in rate-cut environment.
+
+---
+
+## 2026-12-07 — Pre-Market Research (Day 162, Week 34 Day 1)
+
+#### Account Snapshot
+- **Equity:** $105,387.08 | **Cash:** $63,214.74 (60.0%) | **Deployed:** $42,172.34 (40.0%)
+- **Positions:** 2/6 (COST, WMT) | **Week 34 trades:** 0/3 | **Daytrade count:** 0
+- **Phase P&L:** +$5,387.08 (+5.39%)
+
+#### Positions
+| Ticker | Shares | Entry | Premarket | Unrealized | Stop | Buffer |
+|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,113.00 | +$350.68 (+1.69%) | $1,006.61 (10% trail, HWM $1,118.45) | 9.6% |
+| WMT | 164 | $124.73 | $128.20 | +$569.62 (+2.79%) | $123.87 (7% trail, HWM $133.19) | 3.4% |
+
+#### Market Context
+- **WTI:** $84.38 (+1.48%), **Brent:** $93.01 (+1.51%) — Middle East supply concerns rebounding
+- **S&P 500 E-mini:** 7,299 (−0.08% to −0.45%) — choppy, defensive start to week
+- **VIX:** 21.88 (prior close 21.67; **TODAY OPENED 22.24** — at/above gate). 10Y Treasury ~4.46%
+- **Sector rotation today:** Health Care +1.59%, Consumer Staples +0.80% leading. Tech −3.87% (AI fears: Nvidia delayed 10-Q, OpenAI growth concerns)
+- **Market tone:** Defensive. AI complex under pressure. Consumer Staples/Healthcare acting as safe havens.
+
+#### Economic Calendar (High-Impact)
+- **Mon Dec 7:** NY Fed Inflation Expectations; Employment Trends. No major releases.
+- **Tue Dec 8:** FOMC meeting begins; US Trade Balance (Oct); NFIB Small Business Optimism
+- **Wed Dec 9:** **FOMC rate decision 2:00 PM ET — 25bps HIKE expected to 4.00–4.25%; SEP/dot plot; press conference 2:30 PM**
+- **Thu Dec 10:** **November CPI 8:30 AM ET** + **COST Q1 FY27 earnings AFTER MARKET CLOSE (call 5:00 PM ET)**
+- **Fri Dec 11:** WMT ex-dividend ($0.248/share = $40.67 capture on 164 shares). No major releases.
+
+#### Holdings Thesis Check
+
+**COST — Thesis INTACT, HIGH SCRUTINY**
+- Pre-market $1,113.00; Baird PT $1,200 (Outperform), RBC $1,003 (Sector Perform)
+- Earnings Dec 10 AFTER CLOSE: Consensus revenue ~$74.4B (+11% YoY), EPS ~$4.90 vs $4.50 prior year
+- Nov net sales $26.45B (+11.9% YoY) already reported and largely priced in. Near 52-week high.
+- Risk: sell-the-news if report meets consensus (high bar set by prior performance). Gap-down risk overnight.
+- Stop $1,006.61 (9.6% buffer from $1,113) — GTC managing. No action needed today.
+- **Decision: HOLD into earnings. Exit if thesis breaks pre-market Thursday morning. Stop protecting downside.**
+
+**WMT — Thesis INTACT, STOP WATCH**
+- Pre-market $128.20 (+0.45% PM). Week of Dec 1–5: WMT fell 4.8% from ~$133 to $126.76 — recent weakness.
+- Flipkart buyback offer (14% eligible shares, annually if targets met, no IPO date) — neutral signal.
+- Symbotic automation expansion: constructive long-term. Analyst target $138.90 (+8.4% upside from $127).
+- Ex-dividend Dec 11: $0.248/share × 164 = $40.67 capture incentive for holding through Friday.
+- Consumer Staples sector IN MOMENTUM (+19.2% YTD, +0.80% today). Thesis intact.
+- Stop $123.87 (3.4% buffer from $128.20, HWM $133.19) — improved from 2.27% at Friday close.
+- **Decision: HOLD. GTC managing. Dividend capture Dec 11.**
+
+#### Trade Ideas
+**#1 — BJ's Wholesale Club (BJ): DEFERRED post-FOMC**
+- Catalyst: Consumer Staples momentum; holiday read-through from COST/WMT results; peer comp.
+- Sector: Consumer Staples IN MOMENTUM ✓; rate-uncorrelated ✓
+- Entry zone: ~$75–77; Stop: 10% trail (~$67–69); Target: 2:1 R:R (~$83–85)
+- Gate blocker: VIX >22 at open + FOMC Wednesday binary risk
+- Decision: DEFERRED — evaluate Thursday/Friday if VIX closes <22 post-FOMC and COST earnings constructive
+
+**#2 — Healthcare defensive (LLY or MCK): DEFERRED**
+- Sector: Healthcare +20.1% YTD, +1.59% today — leading sector ✓; rate-uncorrelated ✓
+- No specific catalyst identified today. Need individual name + catalyst.
+- Decision: DEFERRED — research specific name post-FOMC
+
+**#3 — Post-COST earnings opportunistic (if beats Dec 10)**
+- If COST beats and sells off (sell-the-news), opportunity to add Consumer Staples or reassess.
+- Rule 12: any entry within 3 days of earnings date → use 7% trail (not 10%)
+- Decision: MONITOR for Thursday/Friday window
+
+#### Risk Factors
+1. **VIX gate CRITICAL:** Opened 22.24 (>gate), currently 21.88. If VIX CLOSES >22 today → gate CLOSED for new entries.
+2. **FOMC Wednesday binary (25bps hike expected):** Rate hike = higher rates pressure. Consumer Staples relatively protected.
+3. **COST earnings Thursday after close:** Binary risk while holding +1.69% unrealized. Options imply ~3–4% move. Gap risk overnight.
+4. **CPI Thursday same day:** Double binary — CPI print + COST earnings overnight. Hot CPI → yields spike → VIX spike.
+5. **WMT stop proximity:** 3.4% buffer (improved). GTC managing.
+6. **Deployment gap:** 40% deployed vs 75–85% target. Acceptable given event calendar this week.
+7. **AI complex selloff:** Nasdaq −3.87% today (Nvidia 10-Q delay, OpenAI concerns). Both holdings non-AI-exposed; benefiting from rotation.
+
+#### Decision: **HOLD**
+- No new trades today: VIX opened >22 (gate approaching) + FOMC Wednesday + double binary Thursday (CPI + COST earnings)
+- COST: Hold; stop $1,006.61 protecting; monitor heading into Thursday
+- WMT: Hold; Consumer Staples IN MOMENTUM; GTC managing; dividend capture Friday
+- Entry window: Thursday–Friday post-FOMC/CPI/COST clarity if VIX closes <22
+
+**Week 34 trades:** 0/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
+**Key watch (Dec 7):** VIX close vs 22 gate (opened 22.24). COST Dec 10 earnings. WMT stop $123.87 (buffer 3.4%).
