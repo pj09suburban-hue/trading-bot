@@ -8314,3 +8314,19 @@ If PDT-blocked, use fixed stop 10% below fill price.
 
 **Week 34 trades:** 0/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
 **Key watch (rest of Dec 7):** VIX close vs 22 gate (currently 22.37 — gate likely closed today). COST Dec 10 earnings. WMT stop $123.87 (buffer 2.15%). No new entries while VIX above gate.
+
+---
+
+### Dec 07 — EOD Snapshot (Day 162, Week 34 Day 1 — Monday)
+**Portfolio:** $104,751.01 | **Cash:** $63,214.74 (60.3%) | **Day P&L:** −$248.13 (−0.24%) | **Phase P&L:** +$4,751.01 (+4.75%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,100.96 | −0.37% | +$121.87 (+0.59%) | $1,006.61 (10% trail GTC a963a647, HWM $1,118.45, buf 8.6%) |
+| WMT | 164 | $124.73 | $125.73 | −0.82% | +$163.18 (+0.80%) | $123.87 (7% trail GTC 6d94bb64, HWM $133.19, buf 1.5%) |
+
+**Notes:** Day 162 (Week 34 Day 1 — Monday Dec 7). Both positions pulled back modestly; COST −0.37%, WMT −0.82%. Portfolio down −$248.13 (−0.24%) on the day. VIX was 22.37 midday (above 22 gate — gate closed, no new entries). No trades today. COST Dec 10 earnings in 3 days (Thu AH) — decision needed by Wed on whether to hold through. WMT stop buffer very tight at 1.5% ($125.73 current vs $123.87 stop) — GTC managing, cannot lower stop. 60.3% cash deployed (2/6 positions). Week 34: 0/3 trades used. Phase P&L +4.75%.
+
+**Week 34 trades:** 0/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
+**Key watch (Tue Dec 8):** VIX vs 22 gate. WMT stop $123.87 (1.5% buffer — stop risk). COST earnings Dec 10 AH — monitor pre-earnings IV/options signal for hold-or-exit decision.
+
