@@ -11840,3 +11840,72 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 
 **Week 34 trades:** 0/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
 **Key watch (Dec 7):** VIX close vs 22 gate (opened 22.24). COST Dec 10 earnings. WMT stop $123.87 (buffer 3.4%).
+
+---
+
+## 2026-12-08 — Pre-Market Research (Day 163, Week 34 Day 2 — Tuesday)
+
+#### Account Snapshot
+- **Equity:** $104,541.74 | **Cash:** $63,214.74 (60.4%) | **Deployed:** $41,327 (39.5%)
+- **Positions:** 2/6 (WMT, COST) | **Week 34 trades:** 0/3 | **Daytrade count:** 0
+- **Phase P&L:** +$4,541.74 (+4.54%) vs $100k start
+
+| Ticker | Shares | Entry | Pre-mkt Price | Unrealized P&L | Stop | Buffer |
+|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,094.00 | −$10 (−0.05%) | $1,006.61 (10% trail GTC a963a647, HWM $1,118.45) | 7.99% |
+| WMT | 164 | $124.73 | $125.25 | +$85 (+0.42%) | $123.87 (7% trail GTC 6d94bb64, HWM $133.19) | 1.1% ⚠ |
+
+#### Market Context
+- **Oil:** WTI $81.15 (−0.54%), Brent $89.50 (−0.43%) — 4th straight down day; supply improvement outweighing Hormuz risk
+- **S&P 500 futures:** +0.22–0.30% (tech rebound after Monday −3.87% Nasdaq selloff)
+- **VIX:** 22.29–22.39 (prior close 23.26) — **ABOVE 22 — gate CLOSED for new entries**
+- **Sector:** Consumer Staples +24.0% YTD, +12.3% 3-month IN MOMENTUM; Healthcare +36.0% YTD — both outperforming S&P (+5.75% YTD)
+
+#### Economic Calendar — Dec 8
+- 6:00 AM ET: NFIB Small Business Optimism November (forecast 98.5, prior 97.8)
+- 8:30 AM ET: Trade Balance October (forecast −$119.3B, prior −$105.0B)
+- 8:30 AM ET: Nonfarm Productivity Q3 final (forecast 4.5%)
+- 1:00 PM ET: 10-year Treasury auction
+- **No major catalyst today** — FOMC Day 1 only (decision WEDNESDAY Dec 9, 25bps hike expected to 4.25%)
+
+#### Key Events This Week
+- **Wed Dec 9:** FOMC rate decision 2:00 PM ET (+25bps to 4.25% expected; SEP/dot plot; press conf 2:30 PM)
+- **Thu Dec 10:** November CPI 8:30 AM ET + **COST Q1 FY27 earnings after close** (consensus EPS ~$4.90–$5.01, rev ~$74.4–74.8B; options imply 3.6% move)
+- **Fri Dec 11:** WMT ex-dividend ($0.248 × 164 = $40.67 capture)
+
+#### Holdings Thesis Check
+
+**COST — Thesis INTACT, HIGH SCRUTINY**
+- Pre-market ~$1,094 (essentially flat from entry $1,094.54)
+- Earnings Thu Dec 10 AH: Consensus EPS $4.90–$5.01, rev $74.4–74.8B; Nov comps +11.9% already priced in
+- Risk: sell-the-news if report meets consensus (high bar); gross margin −5bps concern (BofA); BTIG target $1,275, Evercore $1,170, Truist Hold at current valuation
+- Options imply ~3.6% move — stop $1,006.61 (7.99% buffer) contains a 3.6% downside move
+- **Decision: HOLD into earnings. Stop $1,006.61 protecting downside. If pre-market Thursday shows negative guidance pre-announcement, re-evaluate.**
+
+**WMT — Thesis INTACT, STOP WATCH ⚠**
+- Pre-market $125.25; stop $123.87 — buffer **1.1%** (below 2.5% watch threshold)
+- Strong analyst consensus: 28 Buy / 2 Hold; avg target $138.28 (+10.2%); TD Cowen $147, Telsey $145, Jefferies $145
+- Ex-dividend FRIDAY Dec 11 ($40.67 capture on 164 shares)
+- Consumer Staples IN MOMENTUM; Flipkart thesis intact
+- **Decision: HOLD. GTC stop managing. 1.1% buffer is tight but price must pierce $123.87 for stop to trigger; analyst support and upcoming dividend are holding incentives. Cannot lower the stop.**
+
+#### Trade Ideas
+**None today.** VIX gate CLOSED (22.29–22.39, prior close 23.26). FOMC Day 1. Event-heavy week (FOMC/CPI/COST earnings). No new entries while VIX above 22.
+
+#### Risk Factors
+1. **VIX gate CLOSED (22.29–22.39):** No new entries until VIX closes below 22
+2. **WMT stop proximity (1.1% buffer):** Any intraday selloff ~$1.38 from current price triggers stop
+3. **COST earnings binary (Thu AH):** Options imply 3.6% move; gross margin concern; sell-the-news risk
+4. **FOMC 25bps hike tomorrow:** Rate hike = yield spike risk; Consumer Staples relatively protected but not immune
+5. **CPI Thursday:** Hot print → yields spike → VIX spike → potential stop cascade
+6. **Government shutdown risk Dec 12:** Broad risk-off catalyst if resolution not found
+7. **Deployment at 39.5%:** Well below 75–85% target; acceptable given event-driven week
+
+#### Decision: **HOLD**
+- VIX gate closed → no new entries
+- COST: Hold; stop $1,006.61 protecting; monitoring heading into Thursday earnings
+- WMT: Hold; dividend capture Friday; GTC managing tight buffer
+- Entry window: Thursday–Friday post-FOMC/CPI/COST clarity if VIX closes <22
+
+**Week 34 trades:** 0/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
+**Key watch (Dec 8):** WMT stop $123.87 (buffer 1.1% — stop risk). VIX close vs 22. FOMC tomorrow. COST earnings Thursday AH.
