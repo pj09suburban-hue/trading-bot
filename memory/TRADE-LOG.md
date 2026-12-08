@@ -8363,3 +8363,20 @@ If PDT-blocked, use fixed stop 10% below fill price.
 
 **Week 34 trades:** 0/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
 **Key watch (rest of Dec 8):** WMT stop $123.87 (buffer 1.90% — stop risk; any −$2.39 move from current $126.26 triggers). VIX close vs 22 (currently 22.47 — gate likely CLOSED today). FOMC tomorrow 2:00 PM ET. COST earnings Thu Dec 10 AH.
+
+
+---
+
+### Dec 08 — EOD Snapshot (Day 163, Week 34 Day 2 — Tuesday)
+**Portfolio:** $104,477.39 | **Cash:** $63,214.74 (60.5%) | **Day P&L:** −$193.30 (−0.18%) | **Phase P&L:** +$4,477.39 (+4.48%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,084.83 | −1.09% | −$184.55 (−0.89%) | $1,006.61 (10% trail GTC a963a647, HWM $1,118.45, buf 7.21%) |
+| WMT | 164 | $124.73 | $125.92 | +0.16% | +$195.16 (+0.95%) | $123.87 (7% trail GTC 6d94bb64, HWM $133.19, buf 1.63% ⚠) |
+
+**Notes:** Day 163 (Week 34 Day 2 — Tuesday Dec 8). COST pulled back −1.09% (broad tech/FOMC anxiety ahead of tomorrow's rate decision); no company-specific news. WMT held +0.16%, modest outperformance. Portfolio down −$193.30 (−0.18%). VIX gate closed all day (above 22); no new entries. Trades today: none. FOMC tomorrow 2:00 PM ET — 25bps hike expected; volatility risk. COST earnings Thursday Dec 10 AH — final hold/exit decision needed by Wednesday close. WMT stop buffer ⚠ 1.63% ($125.92 vs stop $123.87); single −$2.05 move from here triggers. Week 34: 0/3 trades. Phase P&L +4.48%.
+
+**Week 34 trades:** 0/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
+**Key watch (Wed Dec 9):** FOMC 2:00 PM ET decision. WMT stop $123.87 (1.63% buffer — stop-trigger risk). COST: decide by Wed close whether to exit before Thursday earnings.
+
