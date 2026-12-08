@@ -11909,3 +11909,11 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 
 **Week 34 trades:** 0/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
 **Key watch (Dec 8):** WMT stop $123.87 (buffer 1.1% — stop risk). VIX close vs 22. FOMC tomorrow. COST earnings Thursday AH.
+
+#### Afternoon Addendum — Midday Scan Dec 8
+
+- **VIX:** 22.47 intraday (prior close 23.26) — slightly improved but gate REMAINS CLOSED (>22). Gate CLOSED for new entries.
+- **COST:** −0.853% intraday ($1,087.375); no company-specific negative; tracking broad market. Stop $1,006.61 (7.43% buffer). Thesis intact. HOLD.
+- **WMT:** +0.429% intraday ($126.26); stop buffer improved from 1.1% to 1.90%. Thesis intact. Ex-dividend Friday. HOLD.
+- **Options context:** Market pricing ~0.9% move today, 2.1% through Friday; premium concentrated in Wed (FOMC) and Thu (CPI + COST earnings).
+- **No trades today.** Gate closed. Next entry window: Thu/Fri post-FOMC/CPI/COST clarity, if VIX <22 at close.

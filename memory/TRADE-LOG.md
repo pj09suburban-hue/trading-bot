@@ -8330,3 +8330,36 @@ If PDT-blocked, use fixed stop 10% below fill price.
 **Week 34 trades:** 0/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
 **Key watch (Tue Dec 8):** VIX vs 22 gate. WMT stop $123.87 (1.5% buffer — stop risk). COST earnings Dec 10 AH — monitor pre-earnings IV/options signal for hold-or-exit decision.
 
+
+---
+
+## 2026-12-08 — Midday Scan (Day 163, Week 34 Day 2)
+
+**Positions at scan time (~midday ET):**
+
+| Ticker | Shares | Entry | Current | Unrealized P&L | Unrealized % | Intraday | Stop |
+|---|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,087.375 | −$136.20 | −0.655% | −0.853% | 10% trail GTC a963a647 (stop $1,006.61, HWM $1,118.45, buf 7.43%) |
+| WMT | 164 | $124.73 | $126.2599 | +$250.90 | +1.23% | +0.429% | 7% trail GTC 6d94bb64 (stop $123.87, HWM $133.19, buf 1.90% ⚠) |
+
+**STEP 3 — Cut losers (≤ −7%):** None. COST −0.655%, WMT +1.23%. No cuts.
+
+**STEP 4 — Stop tightening:** Neither position at +15% or +20% threshold. No tightening.
+- COST: 10% trail GTC a963a647 auto-managing (HWM $1,118.45, stop $1,006.61, 7.43% buffer). No manual action.
+- WMT: 7% trail GTC 6d94bb64 managing (HWM $133.19, stop $123.87, 1.90% buffer — improved from pre-market 1.1%). No action; cannot lower stop.
+
+**STEP 5 — Thesis check:**
+- **COST:** −0.853% intraday, tracking S&P broad pullback (S&P −0.13%). VIX 22.47 (prior close 23.26). No COST-specific negative. Nov comps +11.9% catalyst intact. Consumer Staples defensive relative to tech. Earnings Thu Dec 10 AH — stop $1,006.61 (7.43% buffer) contains options-implied 3.6% move. **HOLD.**
+- **WMT:** +0.429% intraday. Buffer improved from 1.1% (pre-market) to 1.90%. Flipkart thesis intact, sector in momentum. Ex-dividend FRIDAY Dec 11 ($40.67 capture on 164 shares). GTC stop managing. **HOLD.**
+
+**STEP 6 — Intraday research:**
+- VIX 22.47 intraday (prior close 23.26; slightly improved but still above 22 gate — gate CONFIRMED CLOSED).
+- S&P −0.13% intraday (mild continuation of Monday's −1.02%); tech/AI selloff persisting (Nvidia, Tesla).
+- COST pullback market-driven, no company-specific news. Defensive Consumer Staples outperforming tech.
+- FOMC Day 1 (25bps hike to 4.25% Wed Dec 9 expected, 95% market probability).
+- Double binary Thu Dec 10: CPI 8:30 AM ET + COST earnings AH. Options pricing ~0.9% for today, 2.1% through Friday.
+
+**STEP 7 — No action taken. No Slack notification sent** (per protocol: midday → only if action taken).
+
+**Week 34 trades:** 0/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
+**Key watch (rest of Dec 8):** WMT stop $123.87 (buffer 1.90% — stop risk; any −$2.39 move from current $126.26 triggers). VIX close vs 22 (currently 22.47 — gate likely CLOSED today). FOMC tomorrow 2:00 PM ET. COST earnings Thu Dec 10 AH.
