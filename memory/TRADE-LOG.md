@@ -8380,3 +8380,44 @@ If PDT-blocked, use fixed stop 10% below fill price.
 **Week 34 trades:** 0/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
 **Key watch (Wed Dec 9):** FOMC 2:00 PM ET decision. WMT stop $123.87 (1.63% buffer — stop-trigger risk). COST: decide by Wed close whether to exit before Thursday earnings.
 
+
+---
+
+## 2026-12-09 — Midday Scan (Day 164, Week 34 Day 3 — Wednesday — FOMC DAY)
+
+**Positions at scan time (~midday ET, pre-FOMC):**
+
+| Ticker | Shares | Entry | Current | Unrealized P&L | Unrealized % | Intraday | Stop |
+|---|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,076.78 | −$337.50 | −1.62% | −0.84% | 10% trail GTC a963a647 (stop $1,006.605, HWM $1,118.45, buf **6.52%**) |
+| WMT | 164 | $124.73 | $124.61 | −$19.68 | −0.10% | −1.35% | 7% trail GTC 6d94bb64 (stop $123.867, HWM $133.19, buf **0.60% ⚠️ CRITICAL**) |
+
+**Market context (Dec 9 midday):**
+- S&P 500 slightly positive early (+0.2%), mixed intraday; Nasdaq −0.44% at open
+- VIX prior close (Dec 8): 21.83 (BELOW 22 — gate technically open based on prior close); pre-market was 22.78
+- FOMC rate decision 2:00 PM ET — 25bps hike to 4.00%–4.25% (95% probability). Press conference 2:30 PM ET.
+- Broad pre-FOMC repositioning; Consumer Staples slightly defensive vs tech
+
+**STEP 3 — Cut losers (≤ −7%):** None. COST −1.62%, WMT −0.10%. No cuts.
+
+**STEP 4 — Stop tightening:** Neither position at +15%/+20%. No tightening.
+- COST: 10% trail GTC a963a647 auto-managing. HWM $1,118.45, stop $1,006.605 (6.52% buffer — adequate). No action.
+- WMT: 7% trail GTC 6d94bb64 managing. HWM $133.19, stop $123.867 (0.60% buffer ⚠️). Cannot move stop down per rules.
+
+**STEP 5 — Thesis check:**
+- **COST:** −0.84% intraday. Broad market pre-FOMC selling; no COST-specific negative. Nov comps +11.9% intact. Consumer Staples defensive. Earnings Thu Dec 10 AH — stop $1,006.605 handles 3.6% implied move (6.52% buffer). Pre-market plan: HOLD locked. **HOLD.**
+- **WMT:** −1.35% intraday. Broad sell, not WMT-specific. Buffer $0.74 above GTC stop (0.60%). Flipkart + Consumer Staples momentum intact. Dividend capture Friday Dec 11 ($40.67) incentivizes hold. Thesis NOT broken. GTC stop managing — cannot lower stop. **HOLD.** ⚠️ HIGH probability FOMC vol triggers stop at 2 PM ET.
+
+**STEP 6 — Intraday research addendum:**
+- VIX 21.83 close Dec 8 (gate technically open) but FOMC-day intraday vol elevated; market awaiting 2:00 PM signal.
+- Base case FOMC: +25bps + muted dot plot → muted market reaction, focus shifts to CPI Dec 10.
+- Hawkish scenario: +25bps + aggressive 2027 path → yield spike → broad drop → WMT stop ($123.867) almost certainly triggered.
+- WMT at $124.61 = only $0.74 above stop. Even 0.60% adverse move activates GTC. FOMC press conference is binary trigger.
+- COST stop buffer 6.52% — FOMC-driven move of 3.6% (options implied) would still leave buffer of ~3%.
+- No abnormal movement in COST or WMT beyond broad market; no company-specific news detected.
+- AVGO reports AMC tonight — semiconductor/AI read-across; not direct to holdings.
+
+**STEP 7 — No action taken. No Slack notification sent** (per protocol: midday → only if action taken).
+
+**Week 34 trades:** 0/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
+**Key watch (rest of Dec 9):** FOMC 2:00 PM ET → WMT stop $123.867 (0.60% buffer — CRITICAL FOMC trigger risk). VIX close vs 22 gate (determines Thursday entry window for BJ). COST stop $1,006.605 (6.52% buffer — adequate). AVGO AMC tonight (AI sector read). CPI tomorrow 8:30 AM ET + COST earnings Thursday AH.

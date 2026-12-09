@@ -12000,3 +12000,13 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 
 **Week 34 trades:** 0/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
 **Key watch (Dec 9):** FOMC 2:00 PM ET; VIX close vs 22 gate (prior close 21.83); WMT stop $123.87 (2.27% buffer — FOMC vol risk); COST stop $1,006.605 (7.74% buffer). AVGO AMC tonight.
+
+### Dec 09 — Midday Addendum (pre-FOMC)
+**FOMC not yet announced (2:00 PM ET).** S&P slightly positive early (+0.2%); COST −0.84% intraday ($1,076.78), WMT −1.35% intraday ($124.61 — stop $123.867, buffer **0.60% ⚠️**).
+
+- Broad pre-FOMC repositioning driving both down; no company-specific negatives
+- **WMT stop-trigger risk HIGH**: $0.74 above GTC stop; any FOMC hawkish surprise = likely stop-out
+- VIX: prior close 21.83 (gate open by prior-close logic); today's close post-FOMC = key read for Thursday BJ entry window
+- Base case: +25bps + muted dot plot → muted reaction; hawkish = yield spike → WMT stop triggered, VIX >22
+- Thesis intact for both; no thesis breaks detected; no manual action taken
+- GTC stops managing both positions per rules
