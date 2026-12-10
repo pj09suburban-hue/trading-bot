@@ -12010,3 +12010,94 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 - Base case: +25bps + muted dot plot → muted reaction; hawkish = yield spike → WMT stop triggered, VIX >22
 - Thesis intact for both; no thesis breaks detected; no manual action taken
 - GTC stops managing both positions per rules
+
+---
+
+## 2026-12-10 — Pre-Market Research (Day 164+1, Week 34 Day 4 — CPI + COST Earnings Day)
+
+### Account Snapshot
+- **Portfolio:** $104,248.50 | **Cash:** $63,214.74 | **Deployed:** 39.3% (below 75–85% target)
+- **Equity:** $104,248.50 | **Phase P&L:** +$4,248.50 (+4.25%)
+- **Week 34 trades:** 0/3 | **Open positions:** 2/6 | **Daytrade count:** 0
+
+| Ticker | Shares | Entry | Pre-Market | Unrealized P&L | Stop | Buffer |
+|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,076.84 | -$336.36 (-1.62%) | $1,006.605 (10% trail GTC a963a647, HWM $1,118.45) | 6.52% |
+| WMT | 164 | $124.73 | $125.45 | +$118.08 (+0.58%) | $123.867 (7% trail GTC 6d94bb64, HWM $133.19) | 1.26% ⚠ |
+
+### Market Context
+- **WTI:** ~$81.74–82.01/bbl (falling — US crude inventory build +2.4Mb, stronger dollar, Hormuz ceasefire holding)
+- **Brent:** ~$89.60–89.76/bbl (below $90 — oversupply concerns for 2027; no sustained Hormuz premium)
+- **S&P 500 futures:** 7,213.75 (-0.70%) — declining ahead of CPI; tech/semi weakness (NVDA 10-Q delay/controls issue)
+- **VIX:** 21.39 intraday (prior close Dec 9: **20.73** — gate OPEN based on prior close); intraday range 20.97–22.16
+- **FOMC:** +25bps hike to 4.00%–4.25% confirmed Dec 9; signaled additional 2027 tightening (hawkish) → elevated rate pressure
+- **Broadcom (AVGO):** Fiscal Q4 $35.44B revenue beat; AI upside → semiconductor/AI sector positive read-through
+
+### Today's Key Events
+1. **CPI Nov 2026 — 8:30 AM ET (T-74 min):** Consensus -0.1% m/m, +3.7% y/y; Core +0.2% m/m, +2.87% y/y. Hot print → yield spike → VIX above 22 → gate closed + WMT stop risk. Soft print → rate pressure eases → Consumer Staples supportive.
+2. **COST earnings AH tonight (~5:00 PM ET):** Consensus ~$4.93 EPS (+9.6% YoY), $74.8B revenue. 14 upward revisions, 0 downward. Beat 4/4 last quarters (+1.2% avg surprise). Risk: 48× FY27 EPS valuation — high bar; sell-the-news possible. Stop $1,006.605 (6.52% buffer) handles implied 3.6% move.
+3. **$22B 30-year Treasury reopening:** Rate pressure catalyst; could steepen yield curve, pressure equity duration.
+4. **Weekly jobless claims — 8:30 AM ET:** Additional labor-market read for Fed.
+
+### Sector Momentum (YTD as of Dec 9 close)
+| Rank | Sector | YTD |
+|---|---|---|
+| 1 | Energy | +42.3% |
+| 2 | Consumer Staples | +20.9% |
+| 3 | Health Care | +20.7% |
+| 4 | Real Estate | +14.0% |
+| 5 | Materials | +13.9% |
+| 11 | Comm Services | -8.8% |
+
+### Position Thesis Check
+**COST — HOLD (earnings binary tonight):**
+- Pre-market $1,076.84; stop $1,006.605 buffer 6.52% — handles 3.6% options-implied move adequately
+- 14 analyst upward revisions; Evercore ISI Outperform/$1,170, BTIG $1,275. But 48× FY27 EPS = high bar
+- AVGO beat (AI infra positive) may lift sentiment broadly going into COST report
+- **Decision: HOLD through earnings. No exit pre-open.**
+
+**WMT — HOLD (stop watch ⚠):**
+- Pre-market $125.45; stop $123.867 buffer 1.26% (improved from 0.41% at Dec 9 close)
+- Positive news: $500M energy storage investment (Base Power), Pay by Bank / Fiserv partnership
+- **CPI risk: hot print → yield spike → Consumer Staples selloff → $1.58 from $125.45 triggers stop**
+- Dividend capture tomorrow Dec 11: $40.67 (164 sh × $0.248) — incentivizes hold
+- **Decision: HOLD. GTC stop managing. CPI at 8:30 AM is binary trigger.**
+
+### Trade Ideas
+**#1 — BJ Wholesale (BJ): DEFERRED — evaluate tomorrow morning**
+- Pre-market ~$103.25 (+0.95% intraday); Consumer Staples momentum ✓; rate-uncorrelated ✓; 3rd position slot open
+- Entry zone ~$103–105; Stop: 10% trail ~$93; Target ~$124 (+20%); R:R 2:1
+- Entry pre-reqs NOT met yet: (a) COST earnings result tonight (read-through catalyst pending); (b) VIX close tonight vs 22 gate
+- Catalyst condition: COST beat + guidance lift = strong BJ read-through catalyst; miss = avoid
+- One analyst has $92.87 target (below entry) — minority view; Consumer Staples sector momentum is primary driver
+- **Decision: DEFERRED — evaluate tomorrow IF COST beats + VIX closes <22 tonight**
+
+**#2 — Healthcare (LLY or MCK): DEFERRED**
+- Healthcare +20.7% YTD #3 sector; rate-uncorrelated ✓; would satisfy Rule 13
+- No specific catalyst identified today. Need a named catalyst before entry.
+- **Decision: DEFERRED — research specific name tomorrow**
+
+### VIX Gate Status
+- Dec 9 VIX CLOSE: **20.73** (BELOW 22 — gate OPEN by rule)
+- Dec 10 intraday VIX: 21.39 (range 20.97–22.16) — elevated, running near gate
+- CPI at 8:30 AM: Benign print → VIX may ease; Hot print → VIX spike above 22 possible
+- **No new entries today regardless: CPI binary + COST earnings binary = too many uncertainties. Gate for tomorrow pending tonight's VIX close.**
+
+### Risk Factors
+1. **CPI hot print (>3.7% y/y):** Yield spike → rate-sensitive selloff → WMT stop triggered; VIX above 22 → gate closed
+2. **WMT stop proximity (1.26%):** $1.58 adverse move from $125.45 activates GTC; CPI is single-event trigger
+3. **COST earnings miss (< $4.76 EPS or margin compression):** Gap-down through stop $1,006.605 risk (6.52% buffer holds 3.6% implied; a 7%+ gap would breach)
+4. **Hawkish FOMC dot-plot read-through:** 30Y Treasury reopening ($22B) could steepen curve and pressure equities
+5. **WMT dividend ex-date tomorrow Dec 11:** Dividend capture ($40.67) incentivizes hold; but stock often dips ex-div
+6. **Deployment 39.3%:** Far below 75–85% target; acceptable given event-dense day; BJ entry tomorrow pending triggers
+7. **NVDA internal control weakness (10-Q delay):** Could restart AI/tech selloff if scrutiny widens
+
+### Decision: **HOLD**
+- No new entries today: CPI binary 8:30 AM + COST earnings binary AH + VIX still near gate
+- COST: Hold through earnings; stop $1,006.605 (6.52% buffer) manages binary risk
+- WMT: Hold; GTC stop managing 1.26% buffer; dividend capture Dec 11 incentivizes hold through CPI
+- BJ entry deferred to Friday morning IF: COST beats AND VIX closes <22 tonight
+
+**Week 34 trades:** 0/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
+**Key watch (Dec 10):** CPI 8:30 AM ET (WMT stop risk); VIX close vs 22 gate (determines BJ entry Friday); COST earnings AH (~5 PM ET).
+
