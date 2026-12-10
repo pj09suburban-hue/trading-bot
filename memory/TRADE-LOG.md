@@ -8436,3 +8436,47 @@ If PDT-blocked, use fixed stop 10% below fill price.
 
 **Week 34 trades:** 0/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
 **Key watch (Thu Dec 10):** CPI 8:30 AM ET (critical for all consumer/rate-sensitive names). COST earnings AH — exit before open OR hold through. WMT stop $123.867 (0.41% buffer — single bad tick triggers). VIX close vs 22.
+
+---
+
+## 2026-12-10 — Midday Scan (Day 165, Week 34 Day 4 — CPI + COST Earnings Day)
+
+**WMT STOP-OUT (GTC triggered ~10:05 AM ET):**
+
+| Ticker | Side | Shares | Entry | Exit | P&L | Hold | Reason |
+|---|---|---|---|---|---|---|---|
+| WMT | SELL (GTC stop) | 164 | $124.73 | $123.86 | −$142.68 (−0.70%) | Nov 19 – Dec 10 (21 days) | GTC trailing stop triggered; CPI-day broad selloff breached stop |
+
+**WMT exit details:** Order 6d94bb64 filled 2026-12-10 10:05:16 ET at $123.86. Stop was set at $123.867 (7% trail from HWM $133.19). CPI printed in-line (+3.7% y/y, −0.1% m/m) but market sold hard (S&P −1.5%, Dow −800pts) on "not-good-enough" inflation + 80% probability of Jan 2027 rate hike priced in. WMT fell through stop level in first 35 minutes of trading. Discipline followed; stop did its job.
+
+**Consumer Staples sector record:** WMT = 1st closed CS loss. COST still open. If COST closes at a loss → 2 consecutive CS failures → Rule 10 activates (but no remaining CS positions to exit at that point).
+
+**COST — current state:**
+
+| Ticker | Shares | Entry | Current | Unrealized P&L | Unrealized % | Intraday | Stop |
+|---|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,071.355 | −$440.58 | −2.12% | −0.915% | 10% trail GTC a963a647 (stop $1,006.605, HWM $1,118.45, buf **6.04%**) |
+
+**STEP 3 — Cut losers (≤ −7%):** None. COST −2.12%. No cuts.
+
+**STEP 4 — Stop tightening:** COST not at +15%/+20%. No tightening.
+
+**STEP 5 — Thesis check:**
+- **COST:** −0.915% intraday; broad market selling on CPI reaction (S&P −1.5%, VIX spiked to 23.41). No COST-specific negative. Nov comps +11.9% catalyst intact; earnings AH tonight. Stop $1,006.605 (6.04% buffer) — handles 3.6% options-implied move; worst-case 10%+ gap would breach. Thesis NOT broken. **HOLD.**
+
+**STEP 6 — Intraday research addendum:**
+- **CPI Nov 2026:** −0.1% m/m, +3.7% y/y (all in-line). Core +0.2% m/m, +2.9% y/y. Not hot, but NOT a relief rally catalyst.
+- **Market reaction:** "Not good enough" sell; S&P −1.5%, Dow −800pts. 80% probability Jan 2027 +25bps rate hike priced in.
+- **VIX spike: 20.73 (Dec 9 close) → 23.41 intraday (10:23 AM ET).** VIX gate NOW CONFIRMED CLOSED (above 22 by significant margin). BJ entry deferred again — VIX must close below 22.
+- **WMT:** Stop triggered at open by CPI-day selloff. Consumer Staples weakness broad, not WMT-specific. Stop discipline followed. 1st Consumer Staples closed loss.
+- **COST:** Dipping ahead of AH earnings; broad sector drag. 14 analyst upward revisions intact. AVGO beat yesterday positive read-across. Stop $1,006.605 managing binary risk.
+- **No new entries:** VIX 23.41 (above 22 gate) + COST earnings binary tonight = no new buys.
+
+**STEP 7 — Action taken: WMT stop-out. Slack notification sent.**
+
+**Portfolio state:**
+- **Portfolio:** $103,883.53 | **Cash:** $83,527.78 (80.4%) | **Day P&L:** −$575.04 (−0.55%) | **Phase P&L:** +$3,883.53 (+3.88%)
+- **Open positions:** 1/6 (COST only) | **Week 34 trades:** 0/3 (stop-outs don't count vs. buy-side limit) | **Daytrade count:** 0
+
+**Key watch (rest of Dec 10):** COST earnings AH tonight (~5 PM ET); stop $1,006.605 managing. VIX close vs 22 gate (currently 23.41 — almost certainly closes above 22). No new entries today.
+

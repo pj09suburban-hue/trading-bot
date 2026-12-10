@@ -12101,3 +12101,11 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 **Week 34 trades:** 0/3 | **Open positions:** 2/6 (WMT, COST) | **Daytrade count:** 0
 **Key watch (Dec 10):** CPI 8:30 AM ET (WMT stop risk); VIX close vs 22 gate (determines BJ entry Friday); COST earnings AH (~5 PM ET).
 
+
+### Dec 10 — Midday Addendum (CPI Day)
+**WMT stop-out 10:05 AM ET at $123.86.** CPI printed in-line (+3.7% y/y, −0.1% m/m) — not hot but market sold off anyway (S&P −1.5%, Dow −800pts). "Not good enough" reaction; 80% Jan 2027 rate hike probability. VIX spiked to **23.41** (from 20.73 close Dec 9) — gate NOW CLOSED (well above 22).
+
+- COST −0.915% intraday ($1,071.36); holding into AH earnings. Stop $1,006.605 (6.04% buffer). Thesis intact.
+- BJ entry further deferred — VIX gate closed. Need VIX to close <22 before any new entry window.
+- No new entries today: VIX 23.41 + COST earnings binary tonight.
+
