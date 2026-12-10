@@ -8480,3 +8480,19 @@ If PDT-blocked, use fixed stop 10% below fill price.
 
 **Key watch (rest of Dec 10):** COST earnings AH tonight (~5 PM ET); stop $1,006.605 managing. VIX close vs 22 gate (currently 23.41 — almost certainly closes above 22). No new entries today.
 
+
+---
+
+### Dec 10 — EOD Snapshot (Day 165, Week 34 Day 4 — Thursday — CPI + WMT Stop-Out + COST Earnings AH)
+**Portfolio:** $103,889.32 | **Cash:** $83,527.78 (80.4%) | **Day P&L:** −$569.25 (−0.55%) | **Phase P&L:** +$3,889.32 (+3.89%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,071.66 | −0.887% | −$434.78 (−2.09%) | $1,006.605 (10% trail GTC a963a647, HWM $1,118.45, buf 6.07%) |
+
+**WMT exit (earlier today):** 164 shares sold at $123.86 (stop GTC triggered ~10:05 AM ET). P&L: −$142.68 (−0.70%). Hold: Nov 19 – Dec 10 (21 days). Reason: CPI-day selloff breached stop.
+
+**Notes:** CPI printed in-line (+3.7% y/y) but market sold hard (S&P −1.5%, Dow −800pts) on "not good enough" inflation + 80% Jan 2027 rate hike probability. WMT stop-out triggered at open; discipline followed. COST held at −0.887% intraday (stop buffer 6.07% adequate). No new entries: VIX 23.41 (above 22 gate) + COST earnings binary tonight. COST AH earnings: decision pending (pre-market tomorrow will assess vs Nov comps +11.9% catalyst). Week 34: 0/3 buy-side trades. Cash 80.4% — heavy deployment opportunity pending if VIX recedes below 22. Consumer Staples sector: 1 closed loss (WMT), 1 open (COST) — if COST closes at loss = 2 consecutive CS failures → Rule 10 activates.
+
+**Week 34 trades:** 0/3 | **Open positions:** 1/6 (COST only) | **Daytrade count:** 0
+**Key watch (Fri Dec 11):** COST earnings AH tonight — assess pre-market reaction. If stop-out overnight/at open: COST = 2nd consecutive CS loss → Rule 10 (exit all CS positions — none remaining, rule satisfied automatically). VIX close vs 22 gate. Weekly review Friday afternoon.
