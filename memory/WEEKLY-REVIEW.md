@@ -2145,3 +2145,66 @@ None.
 *Week 33 — portfolio −0.82% vs S&P +0.78% (−1.60% underperformance). COST entry Dec 3 was disciplined and correct; VIX gate opened as anticipated and was used. Consumer Staples thesis intact and performing well on NFP miss. But phase alpha compressed from +3.98% to +2.32% (second consecutive week of underperformance vs S&P); deployment at 39.8% for the 24th consecutive week below target; and COST faces a Dec 10 earnings binary in 6 days. C reflects correct execution on the trade placed, offset by chronic deployment shortfall, phase-alpha compression, and a live earnings-week risk that requires a pre-plan by Monday.*
 
 ---
+
+## Week ending 2026-12-11
+
+### Stats
+
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $104,999.14 |
+| Ending portfolio | $103,700.51 |
+| Week return | −$1,298.63 (−1.24%) |
+| S&P 500 week | −3.40% (≈ 7,297 → 7,049) |
+| Bot vs S&P | +2.16% |
+| Phase return | +$3,700.51 (+3.70% from $100k baseline) |
+| Phase bot vs S&P | +5.32% (bot +3.70% vs S&P −1.62% from Apr 24 start 7,165.08) |
+| Trades | 0 new buys; 1 stop-out (W:0 / L:1 / open:1 COST) |
+| Win rate | 0% this week (0/1 closed); 26.9% all-time (7/26 closed) |
+| Best trade | N/A — only closed trade was WMT stop-out −0.70% |
+| Worst trade | WMT −0.70% realized |
+| Profit factor | 1.23 all-time (≈$23,410 / $19,043) |
+
+### Closed Trades
+
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| WMT | $124.73 | $123.86 | −$142.68 (−0.70%) | GTC trailing stop triggered Dec 10 at ~10:05 AM ET; CPI-day selloff breached stop; 21-day hold (Nov 19–Dec 10); 7% trail from HWM $133.19; order 6d94bb64 |
+
+### Open Positions at Week End
+
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| COST | $1,094.54 | $1,061.75 | −$623.17 (−3.00%) | $1,006.605 (10% trail GTC a963a647, HWM $1,118.45, 5.19% buf) — earnings confirmed comps +11% ✓ |
+
+### What Worked
+- VIX gate held all week (22.37–26.23 range) — no new entries placed; prevented deploying into the worst S&P week in months (−3.40%)
+- Portfolio outperformed S&P by +2.16% (−1.24% vs −3.40%) — defensive cash positioning was correct for FOMC +25bps + CPI "not good enough" + AI valuation fear week
+- WMT GTC stop executed mechanically at $123.86 on CPI-day selloff — zero override, loss contained at −0.70%
+- COST held above −7% cut all week; stop buffer 5.19% intact; earnings confirmed comps +11% thesis ✓
+- Phase alpha +5.32% maintained over 34 weeks — genuine alpha vs S&P since Apr 24 start
+
+### What Didn't Work
+- WMT stop-out: 7% trail locked from HWM $133.19 (set Nov 24–25); by Dec 10 WMT was $124–126, leaving only 1–2% buffer; CPI selloff breached stop first intraday opportunity after tight proximity developed; entering in a 2-week FOMC + CPI window left insufficient time for HWM to ratchet higher
+- COST post-earnings sell-the-news: core EPS in-line ($4.93 vs $4.93 est); stock −3.00% on gross margin −9bps + fading tariff-refund tailwind — 4th instance of post-earnings softness pattern (CEG, NVDA, AVGO, COST)
+- Consumer Staples sector risk building: 1 closed loss (WMT), 1 open loss (COST −3.00%); if COST closes at realized loss → Rule 10 (2 consecutive CS failures) activates; CS sector banned going forward
+- VIX whipsaw: gate opened Dec 9 (20.73 close) then slammed shut Dec 10 (26.23) in a single CPI session — the entry window lasted <24 hours; cloud-routine architecture cannot react within a single day
+- 25th consecutive week below 75–85% deployment target — all relative outperformance continues to come from holding cash, not from invested positions generating alpha
+
+### Key Lessons
+- Tight trailing stops in a 2-week FOMC/CPI window: WMT's 7% trail from a stale HWM ($133.19, set Nov 24) provided only ~1.5% buffer when it mattered most; entering a trailing-stop position within 2 weeks of a known Fed binary requires confirming that the stop cushion can absorb the event's implied vol range before placing the order
+- COST sell-the-news is the 4th consecutive post-earnings position to suffer near-term softness (CEG −9.06%, NVDA −7.62%, AVGO −6.34%, now COST −3.00% unrealized); the GTC stop is correctly managing this, but the pattern confirms that post-earnings holds require the same elevated-vol buffer awareness as Rule 12 entries
+- VIX single-day reversal (+26.5% in one session: 20.73 → 26.23) is a known structural limitation; the gate rule (confirmed close < 22) is correct but means intraday windows can open and close between routine cycles; this is accepted behavior — do not change the rule
+- Phase alpha +5.32% over 34 weeks survived the worst S&P week in months (−3.40%) without large drawdown — the defensive cash-heavy stance is delivering exactly as designed during high-vol periods; the opportunity cost argument (25 weeks underdeployed) is real, but so is the capital preservation argument
+- FOMC + CPI double-binary weeks are lethal for tight stops: both Dec 9 (FOMC +25bps) and Dec 10 (CPI) produced major selloffs; entering or holding tight-stop positions in the 2 sessions before a Fed meeting requires explicit event-vol buffer review
+
+### Adjustments for Next Week
+- **COST:** Hold; stop $1,006.605 (5.19% buf — $55 cushion); if thesis break (gross margin deterioration, sector rotation, Consumer Staples sector ban triggers) → close per sell-side rules; +15% tighten trigger at $1,258.72 is 18.5% away; GTC a963a647 auto-managing
+- **VIX gate:** 26.23 (Dec 10 close) — FOMC week Dec 15–17 almost guarantees elevated VIX through end of next week at minimum; plan for no new entries before Dec 18 earliest; do not force entries into FOMC vol
+- **Consumer Staples tracking:** WMT = 1st CS closed loss; COST open with −3.00% unrealized; if COST exits at realized loss → Rule 10 (CS ban) activates; next entries must be in pre-vetted non-CS names once VIX gate opens: Industrials/Defense (GD, NOC) or Healthcare non-LLY/non-UNH
+- **Deployment imperative:** 80.5% cash — 25th consecutive week below 75–85% target; realistic earliest window for 2–3 new entries is week of Dec 21+ when FOMC vol has had 1–2 weeks to settle; do not force deployment into FOMC week
+
+### Overall Grade: B−
+*Week 34 — portfolio −1.24% vs S&P −3.40% (+2.16% outperformance). Fed hiked +25bps, CPI "not good enough," AI valuation fears drove the worst S&P week in months. Bot held 80.5% cash by VIX gate discipline — the defensive posture was correct. WMT GTC stop executed mechanically (−0.70%). COST earnings confirmed comps +11% thesis; stock down on sell-the-news gross margin nuance. Zero rule violations. B− reflects the strongest relative performance in several weeks (+2.16%) and clean execution, offset by: 25th consecutive underdeployment week, WMT stop-out loss, COST post-earnings softness building toward Consumer Staples Rule 10 risk, and FOMC week Dec 15–17 that will almost certainly keep the VIX gate closed all of next week. Phase alpha +5.32% (bot +3.70% vs S&P −1.62% from Apr 24 start) is the phase's strongest reading in 2 weeks.*
+
+---
