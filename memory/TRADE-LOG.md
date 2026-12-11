@@ -8533,3 +8533,17 @@ If PDT-blocked, use fixed stop 10% below fill price.
 
 **Week 34 trades:** 0/3 | **Open positions:** 1/6 (COST) | **Daytrade count:** 0
 **Key watch (rest of Dec 11):** Fed Waller 2PM + Cook 2:15PM (hawkish risk). VIX close vs 22 gate (25.12 pre-market — gate almost certainly stays closed today). COST stop $1,006.605 (4.83% buffer). Weekly review this afternoon.
+
+---
+
+### Dec 11 — EOD Snapshot (Day 166, Week 34 Day 5 — Friday — Post-COST Earnings + Fed Speakers)
+**Portfolio:** $103,700.51 | **Cash:** $83,527.35 (80.5%) | **Day P&L:** −$86.92 (−0.08%) | **Phase P&L:** +$3,700.51 (+3.70%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,061.75 | −0.43% | −$623.17 (−3.00%) | $1,006.605 (10% trail GTC a963a647, HWM $1,118.45, buf 5.19%) |
+
+**Notes:** COST posted solid earnings (EPS $5.66 vs ~$4.95 est., comps +11%) but stock dipped on gross margin −9bps + fading tariff-refund tailwind — classic "sell the news" reaction. VIX gate firmly closed: Dec 10 close 26.23, Dec 11 pre-market 25.12 — far above 22 threshold. Fed Waller (2PM) + Cook (2:15PM) added hawkish rate-vol risk. COST holding well above −7% cut level (−3.00%); stop at $1,006.605 with 5.19% buffer. No new entries today: VIX gate closed + heavy cash position. Week 34 ends: 0/3 buy-side trades. Cash 80.5% awaiting VIX normalization below 22. Consumer Staples sector watch: 1 closed loss (WMT), COST open — if COST closes at a loss = Rule 10 activates (2 consecutive CS failures), no remaining CS positions to exit so rule satisfied automatically.
+
+**Week 34 trades:** 0/3 | **Open positions:** 1/6 (COST) | **Daytrade count:** 0
+**Key watch (Mon Dec 14):** VIX must close below 22 before any new entry. COST stop $1,006.605 (5.19% buffer). FOMC week starts (rate decision Wed Dec 17 — expect high vol). Weekly review pending.
