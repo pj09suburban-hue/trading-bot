@@ -12181,3 +12181,10 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 
 **Week 34 trades:** 0/3 | **Open positions:** 1/6 (COST) | **Daytrade count:** 0
 **Key watch (Dec 11):** U of Michigan 10AM; Fed Waller 2PM + Cook 2:15PM; VIX close vs 22 gate; COST price action vs stop $1,006.605.
+
+
+### Dec 11 — Midday Addendum
+- COST $1,057.65; stop $1,006.605 (4.83% buffer). Loss −3.37% (above −7% trigger). HOLD.
+- Post-earnings "sell the news": gross margin −9bps + tariff-refund concerns. Comps +11% thesis intact.
+- VIX ~25 (pre-market 25.12); gate CLOSED. No new entries today.
+- Fed Waller 2PM + Cook 2:15PM — hawkish tone risk. No action anticipated.

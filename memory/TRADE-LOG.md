@@ -8496,3 +8496,40 @@ If PDT-blocked, use fixed stop 10% below fill price.
 
 **Week 34 trades:** 0/3 | **Open positions:** 1/6 (COST only) | **Daytrade count:** 0
 **Key watch (Fri Dec 11):** COST earnings AH tonight — assess pre-market reaction. If stop-out overnight/at open: COST = 2nd consecutive CS loss → Rule 10 (exit all CS positions — none remaining, rule satisfied automatically). VIX close vs 22 gate. Weekly review Friday afternoon.
+
+
+---
+
+## 2026-12-11 — Midday Scan (Day 166, Week 34 Day 5 — Friday — Post-COST Earnings)
+
+**Positions at scan time (~midday ET):**
+
+| Ticker | Shares | Entry | Current | Unrealized P&L | Unrealized % | Intraday | Stop |
+|---|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,057.65 | −$700.97 | −3.37% | −0.81% | 10% trail GTC a963a647 (stop $1,006.605, HWM $1,118.45, buf **4.83%**) |
+
+**Account:** $103,622.51 | Cash: $83,527.35 (80.6%) | Day P&L: −$164.92 (−0.16%) | Phase P&L: +$3,622.51 (+3.62%)
+
+**Market context (Dec 11 midday):**
+- VIX Dec 10 close: 26.23 — gate FIRMLY CLOSED. Pre-market 25.12 — still far above 22.
+- Broad risk-off continuing from yesterday's S&P −1.5%; CPI-driven + Fed hawkish path.
+- COST post-earnings muted: EPS $5.66 vs ~$4.95 (beat), comps +11% (confirmed); gross margin −9bps + tariff-refund benefits fading → "good results, limited upside" reaction.
+- COST intraday range: $1,053.21–$1,073.50; trading ~$1,057.
+
+**STEP 3 — Cut losers (≤ −7%):** None. COST −3.37%. No cuts.
+
+**STEP 4 — Stop tightening:** COST not at +15%/+20%. No tightening.
+
+**STEP 5 — Thesis check:**
+- **COST:** Earnings confirmed comps +11% thesis. Gross margin −9bps is a nuance, not a thesis-breaker. Stock -0.81% intraday (market-driven drag). No COST-specific negative. Consumer Staples still sector #2 YTD. Loss −3.37%, well above −7% cut. GTC stop managing at 4.83% buffer. **HOLD.**
+
+**STEP 6 — Intraday research addendum:**
+- VIX ~25 (above 22 gate); gate remains CLOSED. No new entries.
+- COST "sell the news" on margin nuance + diminishing tariff-refund visibility. Fundamental comps growth intact.
+- Fed speakers: Waller 2PM + Cook 2:15PM — hawkish tone risk (rate vol).
+- No COST-specific negative news beyond post-earnings digest.
+
+**STEP 7 — No action taken. No Slack notification sent** (per protocol: midday → only if action taken).
+
+**Week 34 trades:** 0/3 | **Open positions:** 1/6 (COST) | **Daytrade count:** 0
+**Key watch (rest of Dec 11):** Fed Waller 2PM + Cook 2:15PM (hawkish risk). VIX close vs 22 gate (25.12 pre-market — gate almost certainly stays closed today). COST stop $1,006.605 (4.83% buffer). Weekly review this afternoon.
