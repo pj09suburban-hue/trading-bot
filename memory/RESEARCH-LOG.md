@@ -12109,3 +12109,75 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 - BJ entry further deferred — VIX gate closed. Need VIX to close <22 before any new entry window.
 - No new entries today: VIX 23.41 + COST earnings binary tonight.
 
+
+---
+
+## 2026-12-11 — Pre-Market Research (Day 166, Week 34 Day 5 — Friday — Post-COST Earnings)
+
+### Account Snapshot
+- Equity: $103,919.48 | Cash: $83,527.35 (80.4%) | Buying Power: $93,723.41
+- Open positions: 1/6 (COST only) | Week 34 trades: 0/3 | Daytrade count: 0
+- Phase P&L: +$3,919.48 (+3.92%)
+
+### Market Context
+- **Oil:** WTI $77.97 −4.8% | Brent $86.00 −4.6% — risk-off + US House Iran vote eases supply fears
+- **S&P 500 futures:** ~flat (+0.05%) after S&P fell ~3% yesterday (Dow −1,600pts)
+- **VIX Dec 10 CLOSE: 26.23 (+26.5%) — gate FIRMLY CLOSED (well above 22)**
+- **VIX Dec 11 pre-market: 25.12 — still far above gate**
+- **Dec 10 selloff drivers:** Fed +25bps + hawkish 2027 signal + Nscale AI data center pause (financing stress) + AI valuation fears. Broad: 467 of 496 S&P stocks lower.
+- **Economic calendar today:** 10AM U of Michigan Consumer Sentiment; 2PM Fed Gov Waller speech (FOMC voter); 2:15PM Fed Gov Cook speech; 1PM Baker Hughes rig count
+
+### Sector Momentum (YTD through Dec 10)
+1. Energy: +35–40% (leader)
+2. Consumer Staples: +14–19% (strong — COST's sector)
+3. Health Care: +17–18% (strong)
+4. Real Estate: +12%
+5. Industrials: +8–13%
+6. IT/Financials/Comm Svcs: weak to lagging
+
+### COST Earnings Assessment (Q1 FY2027, Dec 10 AH)
+- Headline EPS $5.66 vs $4.92 expected — beat, but $489M tariff refunds inflated result
+- Core EPS $4.93 vs $4.93 expected — in-line
+- Revenue $75.77B vs $74.9B (beat); comps +11% (+7.7% ex-gas/FX) — thesis catalyst confirmed ✓
+- No guidance; AH reaction muted (+0.2–0.9%); pre-market +0.65% at $1,073.27
+- Market read as: in-line, not a beat. Holding well relative to broad risk-off.
+
+### Position Thesis Check
+**COST — HOLD:**
+- Pre-market $1,073.27; stop $1,006.605 (buffer 6.21% = $66.67 from current)
+- Comps +11% thesis confirmed; Consumer Staples #2 YTD sector momentum intact
+- Loss −1.94% (well above −7% cut trigger); no company-specific negatives
+- Broad selloff context: COST holding better than market — defensive characteristic confirmed
+- **Decision: HOLD. GTC stop a963a647 managing.**
+
+### Trade Ideas
+**#1 — BJ Wholesale (BJ): DEFERRED**
+- VIX 26.23 gate closed; core COST EPS in-line (not a true organic beat)
+- Both pre-conditions for entry fail; watch for VIX close below 22 (ETA: 2–3+ days minimum)
+
+**#2 — Healthcare (LLY/MCK): DEFERRED**
+- VIX gate closed. No entry window today.
+
+**No new trade ideas today — VIX gate constraint overrides all setups.**
+
+### VIX Gate Status
+- Dec 10 close: **26.23 — GATE CLOSED (far above 22)**
+- Dec 11 pre-market: 25.12 — still well above 22
+- Gate re-opens only on a confirmed CLOSE below 22; Fed hawkish environment makes quick recovery unlikely
+
+### Risk Factors
+1. VIX 26.23: Elevated fear; broad selloff momentum may persist into day session
+2. AI sector contagion: Nscale pause signals financing stress; could spread to tech/semis
+3. Fed hawkish path: Higher-for-longer entrenched; rate-sensitive names vulnerable
+4. COST stop proximity: 6.21% buffer; broad selling could test $1,006.605 GTC
+5. Fed speakers 2PM/2:15PM (Waller + Cook): Hawkish tone would add volatility
+6. Oil −4.8%: Risk-off signal; demand concerns
+
+### Decision: **HOLD**
+- No new entries: VIX 26.23 gate closed — dominant constraint
+- COST: Hold; comps thesis confirmed; stop GTC a963a647 managing
+- BJ/Healthcare entries: Deferred pending VIX close below 22
+- Weekly review: This afternoon
+
+**Week 34 trades:** 0/3 | **Open positions:** 1/6 (COST) | **Daytrade count:** 0
+**Key watch (Dec 11):** U of Michigan 10AM; Fed Waller 2PM + Cook 2:15PM; VIX close vs 22 gate; COST price action vs stop $1,006.605.
