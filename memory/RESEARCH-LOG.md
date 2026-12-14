@@ -12270,3 +12270,11 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 
 **Week 35 trades:** 0/3 | **Open positions:** 1/6 (COST) | **Daytrade count:** 0
 **Key watch today:** Oracle earnings AH; VIX close vs 22 gate; COST price action vs stop $1,006.605.
+
+### Dec 14 — Midday Addendum (Day 169, Week 35 Day 1)
+- **VIX intraday (midday ET):** 22.38–22.94 — trending down from 23.25 Dec 11 close but gate STILL CLOSED. Must close below 22 before any new entry.
+- **COST specific catalyst today:** Jefferies downgraded COST Buy → Hold (target $1,100) at 7:42 AM ET. Rationale: valuation — stock's ~25% YTD gain already captured growth potential; balanced risk/reward. CFO Millerchip's tariff-refund fade ($489M → Q2 drag) and special dividend ($420–470M interest income reduction through FY2027) cited as EPS quality headwinds. NOT an operational thesis break.
+- **Counterweight:** Oppenheimer reiterated Outperform at $1,200 (AH Dec 14) after beauty pilot store visit.
+- **COST thesis evaluation:** Jefferies downgrade = valuation concern, not fundamental. Comps +11% intact. Consumer Staples #2 YTD sector momentum intact. Tariff-refund concern was already flagged post-earnings (Dec 10/11). **Thesis NOT broken.**
+- **COST stop buffer: 2.89%** — critically thin. Current $1,036.50 vs stop $1,006.605. Any further −2.9% move triggers GTC stop. Near-term stop-out risk elevated.
+- **No new entries:** VIX gate closed. No new setups actioned.

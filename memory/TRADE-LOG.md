@@ -8547,3 +8547,38 @@ If PDT-blocked, use fixed stop 10% below fill price.
 
 **Week 34 trades:** 0/3 | **Open positions:** 1/6 (COST) | **Daytrade count:** 0
 **Key watch (Mon Dec 14):** VIX must close below 22 before any new entry. COST stop $1,006.605 (5.19% buffer). FOMC week starts (rate decision Wed Dec 17 — expect high vol). Weekly review pending.
+
+---
+
+## 2026-12-14 — Midday Scan (Day 169, Week 35 Day 1 — Monday — Jefferies COST downgrade)
+
+**Positions at scan time (~midday ET):**
+
+| Ticker | Shares | Entry | Current | Unrealized P&L | Unrealized % | Intraday | Stop |
+|---|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,036.50 | −$1,102.82 | −5.30% | −1.18% | 10% trail GTC a963a647 (stop $1,006.605, HWM $1,118.45, buf **2.89%**) |
+
+**Account:** $103,384.63 est. | Cash: $83,527.35 (80.7%) | Phase P&L: +$3,384.63 (+3.38%)
+
+**Market context (Dec 14 midday):**
+- VIX intraday: 22.38–22.94 (down from 23.25 Dec 11 close). Gate STILL CLOSED — needs confirmed close below 22.
+- Jefferies downgraded COST Buy → Hold ($1,100 target) at 7:42 AM ET — valuation concern, not operational.
+- Broad market: S&P futures +0.2–0.8% (fragile rebound after −3.2% last week). Oracle earnings AH tonight.
+
+**STEP 3 — Cut losers (≤ −7%):** None. COST −5.30%. No cuts.
+
+**STEP 4 — Stop tightening:** COST not at +15%/+20%. No tightening.
+
+**STEP 5 — Thesis check:**
+- **COST:** Jefferies downgrade = valuation concern (25% YTD gain "priced in"), NOT an operational thesis break. Comps +11% confirmed; Consumer Staples #2 YTD sector intact. Tariff-refund fade and dividend interest drag (already known post-earnings Dec 10). Oppenheimer reiterated $1,200 target. Loss −5.30% — well above −7% cut trigger. **Stop buffer 2.89% — critically thin; GTC stop a963a647 managing risk.** HOLD.
+
+**STEP 6 — Intraday research addendum:**
+- VIX ~22.38–22.94 (intraday); gate closed. PPI tomorrow (Tue Dec 15, 8:30 AM ET) is key: soft print → potential VIX normalization below 22 → reopens entry window.
+- Jefferies downgrade negative but counterbalanced by Oppenheimer $1,200 reiteration.
+- Oracle earnings tonight = AI confidence/demand read-across; market awaiting.
+- COST stop buffer 2.89% — stop may trigger intraday or near-term if selling accelerates.
+
+**STEP 7 — No action taken. No Slack notification sent** (protocol: midday → only if action taken).
+
+**Week 35 trades:** 0/3 | **Open positions:** 1/6 (COST) | **Daytrade count:** 0
+**Key watch (rest of Dec 14):** Oracle earnings AH; VIX close vs 22 gate; COST price action vs stop $1,006.605 (buffer 2.89%). PPI tomorrow (soft = VIX relief).
