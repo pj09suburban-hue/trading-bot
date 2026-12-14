@@ -8582,3 +8582,17 @@ If PDT-blocked, use fixed stop 10% below fill price.
 
 **Week 35 trades:** 0/3 | **Open positions:** 1/6 (COST) | **Daytrade count:** 0
 **Key watch (rest of Dec 14):** Oracle earnings AH; VIX close vs 22 gate; COST price action vs stop $1,006.605 (buffer 2.89%). PPI tomorrow (soft = VIX relief).
+
+---
+
+### Dec 14 — EOD Snapshot (Day 169, Week 35 Day 1 — Monday — COST approaching −7% cut level)
+**Portfolio:** $103,206.98 | **Cash:** $83,527.35 (80.9%) | **Day P&L:** −$249.09 (−0.24%) | **Phase P&L:** +$3,206.98 (+3.21%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,035.77 | −1.25% | −$1,116.69 (−5.37%) | $1,006.605 (10% trail GTC a963a647, HWM $1,118.45, buf 2.82%) |
+
+**Notes:** COST continued to slide following Jefferies downgrade (Buy → Hold, $1,100 target, valuation concern) issued pre-market. Stock closed −1.25% intraday, extending unrealized loss to −5.37% from entry. Stop buffer has narrowed to 2.82% — critically thin. The −7% mandatory cut trigger sits at $1,017.92 (entry $1,094.54 × 0.93); COST must hold above that level or the position is closed immediately per rule, regardless of stop placement. VIX gate remains closed (last close 23.25; needs confirmed close below 22). No new entries: VIX gate closed + heavy cash (80.9%). PPI tomorrow 8:30 AM ET — soft print could relieve rate-vol, normalize VIX below 22, reopen buy-side gate. Oracle earnings AH today (AI demand read-across; broader market sentiment read). FOMC rate decision Wed Dec 17 — expect elevated volatility all week. Zero trades this week (0/3).
+
+**Week 35 trades:** 0/3 | **Open positions:** 1/6 (COST) | **Daytrade count:** 0
+**Key watch (Tue Dec 15):** PPI 8:30 AM ET (soft = VIX relief, potential entry gate reopens); COST price action — stop $1,006.605 (buf 2.82%), cut trigger $1,017.92 (−7%); FOMC Wed vol ramp.
