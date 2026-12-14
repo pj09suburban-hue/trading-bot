@@ -12188,3 +12188,85 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 - Post-earnings "sell the news": gross margin −9bps + tariff-refund concerns. Comps +11% thesis intact.
 - VIX ~25 (pre-market 25.12); gate CLOSED. No new entries today.
 - Fed Waller 2PM + Cook 2:15PM — hawkish tone risk. No action anticipated.
+
+---
+
+## 2026-12-14 — Pre-Market Research (Day 169, Week 35 Day 1 — Monday — FOMC passed, Oracle tonight)
+
+### Account Snapshot
+- Equity: $103,384.63 | Cash: $83,527.35 (80.7%) | Buying Power: $389,709.78 (4x margin)
+- Open positions: 1/6 (COST only) | Week 35 trades: 0/3 | Daytrade count: 0
+- Phase P&L: +$3,384.63 (+3.38%)
+
+### Market Context
+- **Oil:** WTI $77.94 +0.96% | Brent $83.87-$85 +0.7-1.5% — rebounding from 4-month lows; Houthi attacks on Saudi Arabia + Iran ceasefire uncertainty driving supply fears
+- **S&P 500 futures (pre-market):** +0.2–0.8% (fragile rebound) — first day of last full trading week of 2026; S&P fell −3.2% last week
+- **VIX Dec 11 close: 23.25 — gate CLOSED (above 22 threshold)**
+- **VIX Dec 14 pre-market: ~23.3–23.8 — gate STILL CLOSED**
+- VIX trend: declining (26.23 Dec 10 → 27.95 intraday high Dec 11 → 23.25 Dec 11 close → ~23.3 today)
+- **FOMC update:** Fed met Dec 8–9 and raised to 4.00–4.25% (+25bps). **No FOMC this week.** Next meeting January 2027. Jan 2027 hike probability ~77% (Polymarket).
+
+### Economic Calendar This Week
+- **Tue Dec 15, 8:30 AM ET — PPI (Nov):** Headline est. −0.2% m/m, +5.8% y/y; core est. +0.2% m/m, +5.0% y/y. Fed Bowman speaks twice; Williams speaks.
+- **Wed Dec 16, 8:30 AM ET — Retail Sales (Nov):** est. 0.0% m/m (prior +0.6%). Industrial Production + S&P Global PMI.
+- **Thu Dec 17:** Micron (MU) + Nike (NKE) + Jabil (JBL) earnings.
+- **Fri Dec 18:** Triple witching (quarterly futures/options expiration). Elevated vol risk.
+- **Tonight (Mon Dec 14 AH):** Oracle (ORCL) earnings — AI infra / cloud demand read-across.
+
+### Sector Momentum (YTD through Dec 11)
+1. Energy: +33–38% (leader — oil supply risk + Middle East)
+2. Consumer Staples: +18% (COST sector — holding strong despite broad selloff)
+3. Health Care: +14–30%
+4. Real Estate: +12%
+5. Materials: +10%
+6. Industrials: +9–12%
+7. IT: +5–21% (wide; tech under pressure from AI valuation reset)
+8. Financials: +0–3%
+9. Utilities: −0.4%
+10. Consumer Discretionary: −2.5%
+11. Communication Services: −5 to −10%
+
+### COST Position Thesis Check
+**Current:** 19 shares, entry $1,094.54, Dec 11 close $1,049.40 (Alpaca last: $1,045.12)
+- Unrealized P&L: −$939.04 (−4.52%) — well above −7% cut trigger
+- GTC trailing stop: a963a647 — stop $1,006.605 (HWM $1,118.45, 10% trail)
+- **Stop buffer: ~3.7% from $1,045.12 — tightest since entry**
+- Q1 FY2027: net sales +12.7% YoY, comps +11%; EPS beat (inflated by tariff refunds)
+- Analyst consensus: Buy; avg target $1,109–$1,132 (+6% implied); UBS $1,275; GS $1,175; Oppenheimer $1,200
+- "Worst week since May" headline — but no thesis breach; market-driven + post-earnings digest
+- Consumer Staples sector #2 YTD → momentum intact
+- **COST: HOLD. GTC stop a963a647 managing.**
+
+### Trade Ideas
+
+**#1 — Energy Setup (Watch, do NOT enter — VIX gate closed):**
+- Catalyst: Houthi attacks on Saudi Arabia + Iran ceasefire uncertainty → supply risk premium returning. Energy #1 sector YTD (+33–38%). Oil rebounding from 4-month lows.
+- VIX gate must close below 22 before entry. Rate-sensitivity check: energy income names = rate-sensitive (Rule 13). 0 rate-sensitive positions currently → 1 energy entry allowed.
+- Tracking: XOM (up +26.76% YTD — leading); CVX. Need entry/stop/target confirmed when gate opens.
+
+**#2 — BJ Wholesale (BJ): Deferred — VIX gate closed**
+- Pre-conditions (VIX close below 22 + COST thesis verified) both blocked. Watch PPI Tue for inflation relief.
+
+**#3 — LLY / Healthcare: Deferred — VIX gate closed**
+- Health Care #3 YTD (+14–30%). No entry without VIX normalization.
+
+**No new entries today — VIX gate is the dominant constraint.**
+
+### Risk Factors
+1. **VIX gate: 23.25 (Dec 11 close) — well above 22. Gate CLOSED.**
+2. **Oracle (ORCL) earnings tonight:** ORCL down 60% since June. AI demand / data-center financing stress read-across could move entire AI-adjacent sector.
+3. **COST stop proximity:** Buffer ~3.7% from last price; broad fragility + triple witching Fri could test $1,006.605.
+4. **PPI Tue:** Hot print (above +6.5% y/y prior) would re-ignite rate vol and push VIX higher. Soft print (−0.2% m/m inline) = relief, potential VIX normalization.
+5. **Multiple Fed speakers this week:** Bowman + Williams Tue reinforce hawkish path.
+6. **Triple witching Fri Dec 18:** Max volatility event at year-end; $7.7 trillion in options expire.
+7. **Middle East:** Houthi attacks + Iran uncertainty creating oil vol; could shift broad sentiment rapidly.
+
+### Decision: **HOLD**
+- No new entries: VIX 23.25 gate CLOSED → dominant constraint overrides all setups
+- COST: Hold; comps thesis intact; GTC stop a963a647 managing
+- Energy / BJ / LLY: All deferred pending VIX close below 22
+- Watch triggers: PPI Tue (soft print = VIX relief) + Oracle AH tonight (AI confidence)
+- If VIX closes below 22 on Tue or Wed → reassess energy XOM and BJ setups for Wed/Thu entry
+
+**Week 35 trades:** 0/3 | **Open positions:** 1/6 (COST) | **Daytrade count:** 0
+**Key watch today:** Oracle earnings AH; VIX close vs 22 gate; COST price action vs stop $1,006.605.
