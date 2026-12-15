@@ -8596,3 +8596,43 @@ If PDT-blocked, use fixed stop 10% below fill price.
 
 **Week 35 trades:** 0/3 | **Open positions:** 1/6 (COST) | **Daytrade count:** 0
 **Key watch (Tue Dec 15):** PPI 8:30 AM ET (soft = VIX relief, potential entry gate reopens); COST price action — stop $1,006.605 (buf 2.82%), cut trigger $1,017.92 (−7%); FOMC Wed vol ramp.
+
+---
+
+## 2026-12-15 — Midday Scan (Day 170, Week 35 Day 2 — PPI Day / 50-DMA Breach)
+
+**Positions at scan time (~midday ET):**
+
+| Ticker | Shares | Entry | Current | Unrealized P&L | Unrealized % | Intraday | Stop |
+|---|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,021.91 | −$1,380.03 | −6.64% | −$278.35 (−1.41%) | 10% trail GTC a963a647 (stop $1,006.605, HWM $1,118.45, buf **1.50%**) |
+
+**Account:** $102,943.64 | **Cash:** $83,527.35 (81.1%) | **Phase P&L:** +$2,943.64 (+2.94%)
+
+**-7% mandatory cut trigger:** $1,017.92 | **Distance to cut trigger:** $3.99 (0.39%)
+
+**Market context (Dec 15 midday):**
+- PPI Nov: headline −0.1% m/m (vs −0.2% expected, slight miss on softness); core +0.4% (2× expected — services +0.5%). Mixed: headline soft on gasoline −15.6%, underlying demand-driven inflation sticky.
+- VIX: opened 23.74 (Oracle boost), pared to 24.73 on hot core PPI. Intraday range 22.82–25.57. Gate **STILL CLOSED** — needs confirmed close below 22, not happening today.
+- S&P futures initially +1.69% (Oracle AI cloud +80% beat) but trimmed after PPI core. Broad market fragile.
+- COST: slipped below 50-day moving average today — Guggenheim reiterated Neutral (high valuation). Intraday range $1,021.73–$1,038.69.
+
+**STEP 3 — Cut losers (≤ −7%):** −6.64%. NOT yet at cut trigger. No cut.
+
+**STEP 4 — Stop tightening:** COST not at +15%/+20%. No tightening.
+
+**STEP 5 — Thesis check:**
+- **COST:** Selloff entirely valuation-driven. Guggenheim Neutral reiteration + Jefferies downgrade (yesterday) = rating/valuation concern, NOT operational thesis breach. Comps +11% confirmed Dec 10; Consumer Staples #2 YTD sector intact. 50-day MA breach adds technical pressure but is not a strategy exit trigger. Analyst consensus remains Moderate Buy, avg target $1,118. Oppenheimer $1,200. **Thesis NOT broken.**
+- **Critical warning:** $3.99 from mandatory -7% cut. Stop buffer 1.50%. One bad intraday tick could trigger either. GTC stop a963a647 managing exit.
+- **Decision: HOLD.** Per rules: no cut until ≤ −7% or thesis broken. Neither condition met.
+
+**STEP 6 — Intraday research addendum:**
+- PPI core hot (+0.4% vs +0.2% est.) killed VIX relief rally. Gate will not close below 22 today.
+- FOMC tomorrow (Dec 16 — no, wait: retail sales + industrial production Wed Dec 16, FOMC was Dec 8–9 already concluded). Fed speakers (Bowman 7AM + 10AM ET, Cook 2:15PM) reinforce hawkish path.
+- No COST-specific catalyst to change thesis.
+- VIX range today (22.82–25.57) — gate closed for entirety of today.
+
+**STEP 7 — No action taken. No Slack notification sent** (protocol: midday → only if action taken).
+
+**Week 35 trades:** 0/3 | **Open positions:** 1/6 (COST) | **Daytrade count:** 0
+**Key watch (rest of Dec 15):** VIX close vs 22 gate (not expected to close below 22 today). COST stop $1,006.605 (buf 1.50%), cut trigger $1,017.92 (0.39% away — EXTREME proximity). Fed speakers Cook 2:15 PM. Triple witching Fri Dec 18.

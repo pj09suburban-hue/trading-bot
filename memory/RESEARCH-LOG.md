@@ -12358,3 +12358,12 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 
 **Week 35 trades:** 0/3 | **Open positions:** 1/6 (COST) | **Daytrade count:** 0
 **Key watch today:** PPI 8:30 ET (soft = VIX relief); COST price action vs stop $1,006.605 / cut trigger $1,017.92; VIX close vs 22 gate.
+
+### Dec 15 — Midday Addendum (Day 170, Week 35 Day 2)
+- **PPI result (8:30 AM ET):** Headline −0.1% m/m (vs −0.2% expected — slight miss on softness). Core ex-food/energy +0.4% (2× expected +0.2%). Services +0.5%. Gasoline −15.6% dragged headline down. **Bottom line: headline soft but core hot — no VIX relief.**
+- **VIX (midday):** 24.73, intraday range 22.82–25.57. Dec 14 close 24.61. Hot core PPI reversed initial Oracle-driven relief rally. Gate **FIRMLY CLOSED** — will not close below 22 today.
+- **COST specific (midday):** $1,021.91, −6.64% unrealized. Intraday low $1,021.73 — only $3.78 above mandatory cut trigger $1,017.92. Guggenheim reiterated Neutral (high valuation); 50-day MA breached today (technical negative). No operational thesis break. Analyst consensus Moderate Buy, avg target $1,118. GTC stop a963a647 at $1,006.605 (buf 1.50%). **HOLD — $3.99 from -7% cut trigger.**
+- **Oracle beat read-across:** ORCL cloud +80% (vs declining trend) → AI infra demand stronger than feared. Brief +1.69% S&P futures surge → pared by hot core PPI. Net positive for AI energy demand thesis (XOM setup still valid when gate opens).
+- **No new entries:** VIX gate closed. Zero trades this week.
+- **Fed:** Bowman 7AM + 10AM ET, Cook 2:15PM — all hawkish path expected. Rate vol elevated.
+- **Revised key watches for Wed Dec 15 close → Dec 16:** Retail Sales (Nov, 8:30 AM Wed), Industrial Production (Wed), Micron earnings (Thu), triple witching (Fri Dec 18). VIX close below 22 required before any entry — not expected this week given FOMC-week vol profile.
