@@ -12278,3 +12278,83 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 - **COST thesis evaluation:** Jefferies downgrade = valuation concern, not fundamental. Comps +11% intact. Consumer Staples #2 YTD sector momentum intact. Tariff-refund concern was already flagged post-earnings (Dec 10/11). **Thesis NOT broken.**
 - **COST stop buffer: 2.89%** — critically thin. Current $1,036.50 vs stop $1,006.605. Any further −2.9% move triggers GTC stop. Near-term stop-out risk elevated.
 - **No new entries:** VIX gate closed. No new setups actioned.
+
+---
+
+## 2026-12-15 — Pre-Market Research (Day 170, Week 35 Day 2 — PPI Day / Oracle Beat)
+
+### Account Snapshot
+- **Equity:** $103,275.38 | **Cash:** $83,527.35 (80.9%) | **Phase P&L:** +$3,275.38 (+3.28%)
+- **Open positions:** 1/6 (COST) | **Trades this week:** 0/3 | **Daytrade count:** 0
+
+| Ticker | Shares | Entry | Pre-mkt Price | Unrealized P&L | Stop |
+|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | ~$1,040.92 | ~−$1,017 (−4.9%) | $1,006.605 GTC a963a647 (HWM $1,118.45, buf ~3.3%) |
+
+**-7% cut trigger:** $1,017.92 | **Stop buffer:** ~3.3% | **Cut distance:** ~2.2%
+
+### Market Context
+- **S&P 500 futures:** +0.4–0.6% pre-market (Oracle cloud revenue +80% beat easing AI infra concern)
+- **WTI:** ~$76.65–77.43/bbl (down ~1% on global supply surplus concerns; Houthi/Saudi tensions partially offsetting)
+- **Brent:** ~$83–84/bbl (similar dynamic)
+- **VIX:** ~24.03 pre-market (Dec 14 close: 24.61 — trending down but gate FIRMLY CLOSED. Needs confirmed close below 22.)
+- **10Y Treasury:** ~4.87% (still elevated; rate-vol environment)
+- **China data:** Missed forecasts — drag on industrial/luxury/semiconductor names
+
+### Today's Key Events
+- **8:30 AM ET — PPI (November):** Prior: +0.3% m/m / +6.5% y/y. Consensus ~+0.2% m/m inline. PIVOTAL: soft print → potential VIX relief → watch for gate reopening. Hot print (+0.4%+) → VIX spikes higher, COST at risk.
+- **8:30 AM ET — Empire State Manufacturing (Dec)**
+- **FOMC:** Already concluded Dec 8–9 (no decision today). Bowman speaks 7 AM + 10 AM ET; Cook 2:15 PM ET.
+- **This week:** Micron earnings, Anthropic lockup expiration, triple witching Fri Dec 18
+
+### Sector Momentum (YTD as of Dec 14 close)
+| Rank | Sector | YTD |
+|---|---|---|
+| 1 | Energy | +32% |
+| 2 | Consumer Staples | +18% (COST) |
+| 3 | Health Care | +17% |
+| 4 | Real Estate | +12% |
+| 5 | Materials | +8% |
+| 6 | Industrials | +8% |
+| 7 | Info Technology | +3% |
+| 8 | Utilities | +1% |
+| 9 | Financials | −1% |
+| 10 | Consumer Discretionary | −2% |
+| 11 | Communication Services | −11% |
+
+### COST Update
+- Pre-market $1,040.92 (+0.42%) after $1,036.56 close. Stop buffer ~3.3%; cut trigger $1,017.92 (2.2% below pre-mkt).
+- Analyst consensus: Overweight, avg target $1,133–1,137 (~9% upside). Bears: RBC Sector Perform $1,003, Guggenheim Neutral.
+- No new COST-specific negative catalysts today. Jefferies downgrade (yesterday) is fully digested.
+- Next COST catalyst: December sales report ~Jan 6, 2027.
+- **Thesis:** Consumer Staples #2 YTD sector intact; comps +11% from Dec 10 earnings confirmed. Downgrade = valuation concern only. HOLD.
+
+### Trade Ideas (all gated by VIX)
+
+**#1 — Energy / XOM (Watch — VIX gate blocked):**
+- **Catalyst:** Energy #1 YTD (+32%). Houthi attacks on Saudi infrastructure + Iran ceasefire uncertainty → supply risk premium. Oracle beat → AI infra confidence read-across (data centers drive energy demand).
+- **Rate-sensitivity:** Energy income name = rate-sensitive (Rule 13). 0 rate-sensitive positions currently → 1 energy entry allowed.
+- **Entry condition:** VIX confirmed close below 22. XOM tracking ~$122 range. Entry ~$121–122, stop 10% (~$109–110), target $140+ (2:1 R:R).
+- **Status:** DEFERRED. VIX gate closed.
+
+**#2 — Healthcare / LLY (Watch — VIX gate blocked):**
+- **Catalyst:** HC #3 YTD (+17%). GLP-1 demand structural tailwind intact. Rate-uncorrelated = good diversifier if energy slot filled.
+- **Status:** DEFERRED. VIX gate closed. Need specific catalyst entry point.
+
+### Risk Factors
+1. **VIX gate: 24.03 pre-market — gate CLOSED.** Dominant constraint. Trending down (24.61 → 24.03) but needs confirmed close below 22.
+2. **PPI at 8:30 AM ET:** Hot print → VIX spikes, COST selloff, stop may trigger. Soft print → possible gate reopening.
+3. **COST stop proximity:** Buffer ~3.3% ($1,040 pre-mkt vs stop $1,006.605); cut trigger $1,017.92 is only 2.2% below.
+4. **Triple witching Fri Dec 18:** Max vol event; $7.7T options expire; broad amplification risk.
+5. **Micron earnings this week:** Memory/AI demand read; can whipsaw tech and AI-adjacent.
+6. **Anthropic lockup expiration:** AI sector sentiment overhang.
+
+### Decision: **HOLD**
+- VIX gate closed (24.03 pre-market) → all new entries blocked
+- PPI at 8:30 ET is the swing variable today: soft = gate could move toward reopening; hot = more pain
+- COST: Thesis intact; GTC stop managing risk; no action
+- Energy XOM + LLY: Watching; both deferred pending VIX normalization
+- If VIX closes below 22 today (possible if PPI soft) → reassess XOM for Wed entry
+
+**Week 35 trades:** 0/3 | **Open positions:** 1/6 (COST) | **Daytrade count:** 0
+**Key watch today:** PPI 8:30 ET (soft = VIX relief); COST price action vs stop $1,006.605 / cut trigger $1,017.92; VIX close vs 22 gate.
