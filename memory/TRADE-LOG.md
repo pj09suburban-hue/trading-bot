@@ -8636,3 +8636,17 @@ If PDT-blocked, use fixed stop 10% below fill price.
 
 **Week 35 trades:** 0/3 | **Open positions:** 1/6 (COST) | **Daytrade count:** 0
 **Key watch (rest of Dec 15):** VIX close vs 22 gate (not expected to close below 22 today). COST stop $1,006.605 (buf 1.50%), cut trigger $1,017.92 (0.39% away — EXTREME proximity). Fed speakers Cook 2:15 PM. Triple witching Fri Dec 18.
+
+---
+
+### Dec 15 — EOD Snapshot (Day 170, Week 35 Day 2 — Tuesday — COST mandatory -7% cut executed)
+**Portfolio:** $102,848.83 | **Cash:** $102,848.83 (100%) | **Day P&L:** −$373.16 (−0.36%) | **Phase P&L:** +$2,848.83 (+2.85%)
+
+| Ticker | Shares | Entry | Exit | Day Chg | Realized P&L | Stop |
+|---|---|---|---|---|---|---|
+| COST | 19 | $1,094.54 | $1,016.92 (closed) | −1.90% | −$1,474.78 (−7.09%) | — (position closed) |
+
+**Notes:** COST breached the mandatory −7% cut trigger intraday at 2:14 PM ET ($1,017.12 vs $1,017.92 trigger). The trailing stop (GTC a963a647, stop $1,006.605) was cancelled and a market sell order was submitted for all 19 shares; filled at $1,016.92. Total realized loss: −$1,474.78 (−7.09%). Account is now 100% cash. The COST thesis (Costco consumer staples momentum) was intact but price action overrode it — mandatory cut rule is non-negotiable. Catalyst chain: Jefferies downgrade Dec 14 → PPI core hot (+0.4%) Dec 15 → 50-DMA breach → stop gap narrowed to 1.50% → trigger hit. VIX closed above 22 all day (gate never opened). Zero new entries this week. Phase P&L stands at +2.85% vs S&P benchmark.
+
+**Week 35 trades:** 0/3 new entries | **Open positions:** 0/6 | **Daytrade count:** 0 (forced close ≠ day trade — entered Dec 3)
+**Key watch (Wed Dec 16):** Retail sales + industrial production 8:30 AM ET; Fed speakers; VIX close vs 22 gate to reopen buy-side. Triple witching Fri Dec 18 — vol may remain elevated. Sector rotation watch: Consumer Staples COST = 1st failed trade in sector (not 2 consecutive yet). Screen fresh catalyst in momentum sectors.
