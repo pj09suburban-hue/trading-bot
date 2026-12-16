@@ -12367,3 +12367,76 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 - **No new entries:** VIX gate closed. Zero trades this week.
 - **Fed:** Bowman 7AM + 10AM ET, Cook 2:15PM — all hawkish path expected. Rate vol elevated.
 - **Revised key watches for Wed Dec 15 close → Dec 16:** Retail Sales (Nov, 8:30 AM Wed), Industrial Production (Wed), Micron earnings (Thu), triple witching (Fri Dec 18). VIX close below 22 required before any entry — not expected this week given FOMC-week vol profile.
+
+## 2026-12-16 — Pre-Market Research (Day 171, Week 35 Day 3 — Retail Sales / VIX Gate Watch)
+
+### Account Snapshot
+- **Equity:** $102,848.42 | **Cash:** $102,848.42 (100%) | **Phase P&L:** +$2,848.83 (+2.85%)
+- **Open positions:** 0/6 | **Daytrade count:** 0 | **Trades this week:** 0/3
+
+### Market Context
+- **Oil:** WTI ~$76.83–77.06 (+~1%), Brent ~$82.59–84.26 (+~1%) — rebounding from 4-month lows; US-Iran ceasefire holds but Gulf shipping threats persist; US crude inventory draw reported
+- **S&P 500 futures:** ~6,988–7,014 (+0.41–0.78%) — tentative rebound after Tue -1.30% close (6,893.46); AI/chip stocks leading; Nasdaq futures +0.77–1.06%
+- **VIX:** ~24.38–24.66 pre-market (-3.15% from prior close 25.40) — **GATE STILL CLOSED** (needs confirmed close below 22, not today)
+- **10Y yield:** 4.848% — elevated; rate-vol environment persists
+- **Key drivers:** Trump praised Nvidia CEO Jensen Huang; Xinhua report of potential US chip export relaxation to China → semis ripping; Pfizer -5% on negative 2027 outlook
+
+### Economic Calendar (ET)
+- **8:30 AM — Retail Sales (Nov):** Forecast 0.0% (prev +0.2%); core -0.1% (prev +0.6%) — if soft or inline → VIX relief, if hot → spike
+- **9:00 AM — Bowman speaks:** Monetary policy (hawkish path expected)
+- **9:15 AM — Industrial Production (Nov):** Forecast 0.0% (prev -0.4%)
+- **10:30 AM — EIA crude inventories**
+- **After close — Nike (NKE) earnings:** EPS est $0.39 | Rev est $11.21B — consumer demand read-across
+- **Thu — Micron earnings:** AI memory demand read (chip sector catalyst)
+- **Fri Dec 18 — Triple witching:** $7.7T+ options expiry; elevated vol all week
+
+### Sector Momentum (YTD as of Dec 15)
+| Rank | Sector | YTD | Status |
+|---|---|---|---|
+| 1 | Energy | +27–35% | Strong; oil +1% today |
+| 2 | Health Care | +13–28% | Strong |
+| 3 | Consumer Staples | +13–18% | COST = 1 failed trade (not 2 consec) |
+| 4 | Real Estate | +6–12% | Moderate |
+| 5 | Industrials | +5–10% | Moderate |
+| 6 | Info Tech | +1–20% | Mixed; semis leading, broad IT weak |
+| 7 | Utilities | ~flat | Flat |
+| 8 | Financials | ~flat | Flat |
+| 9 | Consumer Discretionary | ~−2% | Weak |
+| 10 | Communication Services | −8 to −12% | Avoid |
+
+### Trade Ideas (all gated by VIX)
+
+**#1 — Energy / XOM (Primary Setup — VIX gate blocked):**
+- **Catalyst:** Energy #1 YTD (+27–35%). Oil rebounding +1% from 4-month lows; Gulf shipping threats re-emerging. AI infra data center energy demand structural tailwind (Oracle +80% AI cloud beat read-across). US inventory draw confirmed.
+- **Rate-sensitivity:** Rate-sensitive (Rule 13) — 0 rate-sensitive positions → energy entry allowed when gate opens.
+- **Entry:** VIX confirmed close below 22. XOM pre-market ~$77 range. Entry ~$76–78, stop 10% (~$68–70), target $90+ (2:1+ R:R).
+- **Status:** DEFERRED — VIX gate closed. Watch Retail Sales 8:30 ET as potential catalyst for VIX normalization path.
+
+**#2 — Semiconductors / NVDA (Watch — VIX gate blocked):**
+- **Catalyst:** Potential US chip export relaxation to China (Xinhua report); Trump support for Jensen Huang; AI demand recovery (Oracle +80% AI cloud). NVDA +1–2% pre-market.
+- **Rate-sensitivity:** Rate-uncorrelated — good diversifier alongside XOM.
+- **Entry:** VIX confirmed close below 22. NVDA ~$120–121 pre-market. Entry near support, stop 10%, target $140+ (2:1 R:R).
+- **Status:** DEFERRED — VIX gate closed. China policy risk (Xinhua reports can be reversed) is added risk factor vs XOM.
+
+**#3 — Health Care / LLY (Watch — VIX gate blocked):**
+- **Catalyst:** HC #2 YTD sector. GLP-1 structural tailwind intact. Rate-uncorrelated — portfolio diversifier.
+- **Status:** DEFERRED — VIX gate closed. No specific intraday catalyst; needs cleaner entry trigger.
+
+### Risk Factors
+1. **VIX gate: ~24.6 pre-market — CLOSED.** Zero new entries allowed. Needs confirmed close below 22.
+2. **Triple witching Fri Dec 18:** Max vol event; broad amplification. Gate unlikely to close this week.
+3. **Retail Sales 8:30 ET:** Soft print (forecast already 0%) could be VIX relief; hot print → more pain.
+4. **Micron Thu / Nike AH:** AI demand + consumer demand reads — could move semis and broader market.
+5. **China chip policy:** Xinhua report catalyst is real but reversible; adds gap risk to semis.
+6. **10Y at 4.848%:** Rate vol elevated; cap ex / AI infra names (rate-sensitive) under pressure.
+
+### Decision: **HOLD**
+- VIX gate closed (~24.6 pre-market) — all new entries blocked per Rule 14
+- 100% cash, 0 positions — no stop management required
+- XOM and NVDA are the top setups when gate reopens; XOM is preferred (momentum sector + rate-sensitive slot open)
+- Earliest realistic gate-open: next week if triple witching vol clears and VIX normalizes
+- If Retail Sales is soft AND VIX reacts below 22 → reassess intraday, but do not enter without confirmed CLOSE below 22
+
+**Week 35 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+**Key watch today:** Retail Sales 8:30 ET; VIX close vs 22 gate; Nike AH (consumer); Micron Thu; triple witching Fri.
+
