@@ -8696,3 +8696,39 @@ No open positions.
 **Week 35 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
 **Key watch (Thu Dec 17):** Micron earnings AH (AI memory demand catalyst); VIX close vs 22 gate; triple witching Friday vol risk. Top setups when gate reopens: XOM (Energy #1 YTD), NVDA (semis leading).
 
+
+---
+
+## 2026-12-17 — Midday Scan (Day 172, Week 35 Day 4 — VIX Gate Breaking Below 22 / Pre-Micron Rally)
+
+**Positions at scan time:** None — 100% cash
+
+**Account:** $102,848.42 | **Cash:** $102,848.42 (100%) | **Phase P&L:** +$2,848.42 (+2.85%)
+
+**Market context (Dec 17 midday):**
+- **VIX: 21.16–21.58** (intraday range 21.12–22.76; prev close 23.77 = −10.98% intraday) — **APPROACHING GATE OPEN** for first time since late Nov (Week 32)
+- S&P 500: 7,118.06 (+2.06%); Nasdaq +2.7%; DJIA 48,456 (+0.43%)
+- XOM: $147.69 (+0.54% from $146.90 close)
+- NVDA: +4.5–5.45% intraday (semis leading ahead of Micron AH)
+- WTI: ~$79.65 (+1.67%); Brent ~$87
+- 10Y: ~4.86% (unchanged)
+- Broad tech/semi-led relief rally on Lutnick testimony + pre-Micron positioning
+
+**STEP 3 — Cut losers (≤ −7%):** N/A — no positions.
+
+**STEP 4 — Stop tightening:** N/A — no positions.
+
+**STEP 5 — Thesis check:** N/A — no positions.
+
+**STEP 6 — Intraday research addendum:**
+- **VIX gate status (CRITICAL):** VIX trading 21.16–21.58 intraday — well below 22. If confirmed close below 22 today, **gate opens for the first time since Week 32** (late November). First credible entry window in ~3 weeks.
+- **Gate rule reminder:** Gate uses CLOSING VIX — not intraday. A close below 22 opens the gate; a spike above by close keeps it closed. Lutnick testimony + Micron AH = dual headline risks that could move VIX either direction into close.
+- **XOM (PRIMARY SETUP — gate-conditional):** $147.69, Energy #1 YTD sector (+29.6%), WTI +1.67% on tanker attacks. If gate opens Dec 17 close → entry Dec 18 open. Caution: triple witching Fri Dec 18 adds vol. Apply 10% trailing stop immediately on fill.
+- **NVDA (SECONDARY WATCH — Micron-conditional):** +4.5–5.45% intraday. Micron AH tonight is the read-across. If Micron beats → NVDA thesis strengthened → potential second position next week. If Micron misses → semis gap down → NVDA entry deferred.
+- **Triple witching risk (Dec 18):** $7.7T+ options expiry. Entry on a triple witching day is elevated risk. If gate opens Dec 17, XOM entry Dec 18 is permissible but trail stop must be placed immediately and must not be tightened within 3% of price on day of entry.
+- **Rate-sensitivity check:** XOM = rate-sensitive (Rule 13). Currently 0 rate-sensitive positions → entry allowed. Would bring rate-sensitive count to 1/2 max.
+
+**STEP 7 — No action taken. No Slack notification sent** (protocol: midday → only if action taken).
+
+**Week 35 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+**Key watch (rest of Dec 17):** VIX CLOSING LEVEL (gate trigger — needs confirmed close below 22); Micron AH earnings (AI memory demand + VIX impact); triple witching Fri vol risk on Dec 18 entry.
