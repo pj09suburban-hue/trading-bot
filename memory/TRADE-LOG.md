@@ -8732,3 +8732,15 @@ No open positions.
 
 **Week 35 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
 **Key watch (rest of Dec 17):** VIX CLOSING LEVEL (gate trigger — needs confirmed close below 22); Micron AH earnings (AI memory demand + VIX impact); triple witching Fri vol risk on Dec 18 entry.
+
+---
+
+### Dec 17 — EOD Snapshot (Day 172, Week 35 Day 4 — 100% Cash / VIX Gate Watch)
+**Portfolio:** $102,848.42 | **Cash:** $102,848.42 (100%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** +$2,848.42 (+2.85%)
+
+No open positions.
+
+**Notes:** Account held 100% cash all session. No trades executed (0/3 this week). VIX traded 21.12–22.76 intraday (midday 21.16–21.58) — below 22 gate for the first time since Week 32. Gate uses confirmed CLOSING VIX; intraday breach alone does not open it. Micron reports AH tonight (key AI memory demand catalyst; semis read-across for NVDA thesis). Triple witching Friday Dec 18 adds vol risk. If VIX confirmed close below 22 today → XOM entry Dec 18 open becomes primary setup (Energy #1 YTD, WTI +1.67%). If Micron beats → NVDA thesis strengthened for entry post-triple-witching next week.
+
+**Week 35 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+**Key watch (Fri Dec 18):** VIX confirmed close vs 22 gate; Micron AH reaction (semis); triple witching expiry vol risk; XOM entry if gate open.
