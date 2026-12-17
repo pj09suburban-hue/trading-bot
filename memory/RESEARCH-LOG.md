@@ -12440,3 +12440,74 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 **Week 35 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
 **Key watch today:** Retail Sales 8:30 ET; VIX close vs 22 gate; Nike AH (consumer); Micron Thu; triple witching Fri.
 
+
+---
+
+## 2026-12-17 — Pre-Market Research (Day 172, Week 35 Day 4 — VIX Gate Watch / Oil Tanker Spike)
+
+**Account snapshot:**
+- Equity: $102,848.42 | Cash: $102,848.42 (100%) | Phase P&L: +$2,848.42 (+2.85%)
+- Open positions: 0/6 | Trades this week: 0/3 | Daytrade count: 0
+
+**Market context:**
+- VIX: 21.89 pre-market (↓7.91% from 23.77 Dec 16 close). Gate still **CLOSED** — Dec 16 close was 23.77. Gate opens only on confirmed close below 22.
+- S&P 500 futures: 7,121.50 (+1.26%) — chip/tech led rebound day 2 (Nasdaq +1.2%)
+- WTI: ~$79.32 (+1.77%) | Brent: ~$87 (+2.1%) — fresh Middle East tanker attacks: Strait of Hormuz, Gulf of Aden, Basra port
+- 10Y: ~4.86%
+
+**Economic calendar (ET):**
+- 8:30 AM: Jobless claims (195K est), Housing Starts, Building Permits, Philly Fed (12.0 est)
+- 9:00 AM: Lutnick Senate testimony — chip export controls / NVDA
+- Today: BoE rate decision (25bp cut expected), ECB rate decision (25bp cut expected)
+- After close: Micron (MU) Q1 2027 earnings — EPS est $39.39 (AI memory demand read)
+- After close: Nike (NKE) earnings — consumer demand read
+
+**Pre-market earnings (BMO Dec 17):**
+- Accenture (ACN): EPS est $3.94 / Rev est $19.3B — IT services bellwether
+- General Mills (GIS): EPS est $0.94 / Rev est $4.7B — Consumer Staples read
+- Cintas (CTAS), CarMax (KMX), FactSet (FDS) also reporting
+
+**Sector momentum (YTD as of Dec 16):**
+| Rank | Sector | YTD |
+|---|---|---|
+| 1 | Energy | +29.6% |
+| 2 | Health Care | +15.9–26.1% |
+| 3 | Consumer Staples | +13–18% |
+| 4 | Information Technology | +4.6–9.1% (recovering) |
+| 5 | Financials | -1.8 to -3.2% |
+| 6 | Communication Services | -11% |
+
+**Trade ideas:**
+
+**#1 — XOM (Energy) — PRIMARY SETUP (gate-conditional):**
+- **Catalyst:** WTI +1.77% / Brent +2.1% on fresh tanker attacks across Middle East shipping lanes. AI data center energy demand structural tailwind. Energy #1 YTD sector (+29.6%). Oil extending gains for second session.
+- **Rate-sensitivity:** Rate-sensitive (Rule 13) — 0 rate-sensitive positions currently → entry allowed when gate opens.
+- **Quote (AH Dec 16 close):** Bid $138.88 / Ask $154.34 — wide after-hours spread; verify at market open.
+- **Entry (gate-conditional):** Market open Dec 18 if Dec 17 VIX closes below 22. Est. entry ~$140–150. Stop 10% below entry (~$126–135). Target ~$168–175 (2:1+ R:R).
+- **Position size:** 20% of $102,848 = ~$20,570 → ~137–147 shares at $140–150.
+- **Status:** DEFERRED — gate closed. Watch Dec 17 VIX close.
+
+**#2 — NVDA (Semis) — SECONDARY WATCH (gate-conditional):**
+- **Catalyst:** Chip rebound (+4.39% pre-mkt); Lutnick testimony could clarify export policy; Micron AH beat would validate AI memory demand.
+- **Quote (AH Dec 16):** Bid $117.91 / Ask $130.14 — verify at open.
+- **Rate-sensitivity:** Rate-uncorrelated — good portfolio diversifier alongside XOM.
+- **Risk:** Lutnick testimony adds intraday uncertainty. Prefer NVDA entry AFTER Micron AH print tonight to avoid earnings gap risk.
+- **Status:** DEFERRED — gate closed + Micron earnings risk.
+
+**Risk factors:**
+1. **VIX gate:** Dec 16 close 23.77 → all entries blocked today. Pre-market 21.89 — first potential close below 22 in weeks; not guaranteed.
+2. **Triple witching Fri Dec 18:** $7.7T+ options expiry. If gate opens today, Dec 18 entry is into elevated vol. Apply strict 10% trailing stop immediately.
+3. **Micron AH today:** Beat = risk-on (gate stays open, NVDA setup strengthens). Miss = VIX spike (gate may close again).
+4. **Lutnick testimony 9 AM:** NVDA chip export controls — headline risk all session for semis.
+5. **BoE + ECB decisions:** Both 25bp cuts expected; any hawkish surprise = bond/dollar ripple.
+6. **10Y at 4.86%:** Rate vol elevated; XOM (rate-sensitive) may face pressure but energy sector momentum intact.
+
+### Decision: **HOLD** (gate closed) → **TRADE-CONDITIONAL**
+- VIX gate closed for today (Dec 16 close 23.77 > 22). Zero new entries.
+- Pre-market VIX 21.89 → first possible gate-open close in weeks. If Dec 17 VIX closes below 22 → **XOM** is the top entry for Dec 18 market open.
+- Triple witching caution on Dec 18: execute early, verify VIX not spiking, apply stop immediately on fill.
+- If Micron AH beats AND Dec 17 VIX closes below 22 → **NVDA** potential second position for next week.
+- 100% cash, no stops to manage.
+
+**Week 35 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+**Key watch today:** VIX Dec 17 close vs 22 (CRITICAL gate trigger); Micron AH (AI demand + VIX impact); Lutnick testimony; BoE/ECB decisions; triple witching Fri vol.
