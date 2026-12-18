@@ -8744,3 +8744,16 @@ No open positions.
 
 **Week 35 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
 **Key watch (Fri Dec 18):** VIX confirmed close vs 22 gate; Micron AH reaction (semis); triple witching expiry vol risk; XOM entry if gate open.
+
+
+---
+
+### Dec 18 — EOD Snapshot (Day 173, Week 35 Day 5, Friday — 100% Cash / Triple Witching)
+**Portfolio:** $102,848.42 | **Cash:** $102,848.42 (100%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** +$2,848.42 (+2.85%)
+
+No open positions.
+
+**Notes:** Account held 100% cash all session. No trades executed (0/3 this week, no orders open). Triple witching day; no entry placed (no documented gate-open/entry in today's logs). Week 35 closes with zero trades — patience over activity. XOM (Energy #1 YTD) and NVDA (semis, Micron read-across) remain top setups pending confirmed VIX close below 22.
+
+**Week 35 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+**Key watch (Mon Dec 21):** VIX confirmed close vs 22 gate; XOM / NVDA entries if gate open; Week 36 trade count resets (0/3).
