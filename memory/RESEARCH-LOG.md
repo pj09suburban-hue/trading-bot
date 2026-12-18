@@ -12511,3 +12511,44 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 
 **Week 35 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
 **Key watch today:** VIX Dec 17 close vs 22 (CRITICAL gate trigger); Micron AH (AI demand + VIX impact); Lutnick testimony; BoE/ECB decisions; triple witching Fri vol.
+
+---
+
+## 2026-12-18 — Pre-Market Research (Day 173, Week 35 Day 5 — VIX GATE OPEN / Triple Witching)
+
+**Account:** Equity $102,848.42 | Cash $102,848.42 (100%) | BP $411,393.68 | Daytrade count 0 | Positions 0 | Open orders 0
+
+**Market context (Perplexity):**
+- **VIX:** Dec 17 close **20.38** (−14.26%) → **GATE OPEN** (<22, first confirmed close below since Week 32). Pre-mkt 20.83 (+2.2%).
+- S&P futures 7,244 (−0.23%); Micron −5.5% premarket despite beat (guide only narrowly above, "priced in") → semis soft.
+- WTI $81.29 / Brent $89.33 (−0.3%). Iran de-escalation hopes = crude headwind.
+- Nvidia +11.8% Dec 17 (Anthropic $17B debt financing for chips report); possible China export easing.
+- ECB raised, BoE held (surprise) → bond/tech valuation ripple.
+- Releases today: none major (state employment 10:00 ET). Earnings: CCL, DRI, WGO (BMO). Quad/triple witching ~$9T notional.
+- Sector YTD: Energy +31.3% (#1), Health Care +16.3%, Staples +15.5%, Tech +9.6%, Comm Svcs −5.6%.
+- Note: fallback to WebSearch not needed (Perplexity worked).
+
+**Trade ideas:**
+
+**#1 — XOM (Energy) — PRIMARY (gate-open):**
+- **Catalyst:** ~$14B Papua LNG FID (XOM/Total/Santos); Energy #1 YTD (+31%); closed $150.13 (+2.2% Dec 17), pre-mkt $150.45.
+- **Rate-sensitive (Rule 13):** Y — 0 held → 1/2 OK.
+- **Entry:** ~$150 (verify live quote; cost ≤20% equity ≈ $20,570 → ≤137 shares). **Stop:** 10% trail (~$135). **Target:** ~$172+ (2:1+).
+- **Risk:** crude fading on Iran de-escalation; −6.8% over 5 days; triple witching vol. Prefer entry after first 30–60 min once VIX confirmed not spiking.
+
+**#2 — NVDA (Semis) — WATCH, not today:**
+- Catalyst strong (+11.8%, export easing) but extended after huge run, Micron −5.5% read-across, witching. Rate-sensitive (AI infra) Y → would be 2/2. Defer; revisit next week on pullback.
+
+**#3 — Health Care (e.g. Moderna/Novo catalysts) — no setup:** headline-driven, no confirmed sector entry; skip.
+
+**Risk factors:**
+1. Triple witching (~$9T) — pin/vol swings; VIX +2% pre-mkt; gate uses CLOSE, so a spike can close it again for the next entry.
+2. Micron/semis weakness spilling into Nasdaq.
+3. Crude downside on Iran de-escalation hits XOM thesis.
+4. ECB hike / BoE hold → yields up risk.
+
+### Decision: **TRADE-CONDITIONAL** (XOM only)
+- Gate open (VIX 20.38 close). Buy XOM ≤137 sh if VIX stays <22 intraday and XOM holds ≥~$148; place 10% GTC trailing stop immediately. Otherwise HOLD.
+- Zero new trades if XOM gaps >$153 (chase) or crude breaks sharply lower.
+
+**Week 35 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
