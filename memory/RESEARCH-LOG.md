@@ -12552,3 +12552,43 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 - Zero new trades if XOM gaps >$153 (chase) or crude breaks sharply lower.
 
 **Week 35 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+
+---
+
+## 2026-12-21 — Pre-Market Research (Day 176, Week 36 Day 1 — VIX GATE OPEN / Holiday Week)
+
+**Account:** Equity $102,848.42 | Cash $102,848.42 (100%) | BP $411,393.68 | Daytrade count 0 | Positions 0 | Open orders 0
+
+**Market context (Perplexity):**
+- **VIX:** Dec 18 close **17.39** (−14.7%); pre-mkt 17.62 → **GATE OPEN** (<22, 2 consecutive closes).
+- S&P futures ~7,368 (flat/−4 pts). Nasdaq-100 futures +0.65%. NVDA +3.1% pre-mkt.
+- WTI $80.75 / Brent $89.94 (flat).
+- Releases: none major today. PCE Wed Dec 23 = week's key macro. Earnings BMO: HEI (minor). Holiday-thin liquidity; CTA year-end buying est. ~$2.75B.
+- Sector YTD: Energy +41.8% (#1), Tech +30.0%, Health Care +29.7%, Staples +19.4%, Comm Svcs −6.3%.
+- Perplexity worked; no WebSearch fallback.
+
+**Trade ideas:**
+
+**#1 — XOM (Energy) — PRIMARY:**
+- **Catalyst:** Papua LNG ~$14B FID; Iraq preliminary oilfield terms (XOM/CVX); Energy #1 YTD. Closed Dec 18 $154.31 (+2.78%).
+- **Rate-sensitive (Rule 13):** Y — 0 held → 1/2 OK.
+- **Entry:** ≤ ~$155 (verify live quote; ≤20% equity ≈ $20,570 → ≤132 sh at $155). Prefer after first 30 min, no chase above $157. **Stop:** 10% GTC trail (~$139). **Target:** ~$185 (2:1).
+- **Risk:** crude flat/fading on Iran de-escalation; extended +2.8% day; thin holiday liquidity.
+
+**#2 — NVDA (Semis) — SECONDARY, conditional:**
+- **Catalyst:** AI-chip demand rebound; closed $141.22 (+2.5%), +3% pre-mkt. Next earnings Feb 23, 2027.
+- **Rate-sensitive:** Y (AI infra) → would be 2/2 with XOM (limit reached).
+- **Risk:** Senate-passed chip export-control bill → House; China diversion scrutiny; Micron guide overhang. Entry only on pullback, not chasing +3% gap. Stop 10% (~$127).
+
+**#3 — Health Care / Staples (rate-uncorrelated):** no specific catalyst identified today; no setup.
+
+**Risk factors:**
+1. Holiday-thin liquidity amplifies moves; PCE Wed.
+2. Chip export-control legislation (NVDA).
+3. Crude downside on Iran de-escalation (XOM).
+4. Gate uses closing VIX; a spike close re-closes gate for next entry.
+
+### Decision: **TRADE-CONDITIONAL** (XOM)
+- Buy XOM ≤132 sh if live quote ≤ ~$155 and VIX <22 intraday; place 10% GTC trailing stop immediately. Else HOLD. NVDA only on pullback; no second entry today.
+
+**Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
