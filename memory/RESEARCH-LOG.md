@@ -12592,3 +12592,41 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 - Buy XOM ≤132 sh if live quote ≤ ~$155 and VIX <22 intraday; place 10% GTC trailing stop immediately. Else HOLD. NVDA only on pullback; no second entry today.
 
 **Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+
+---
+
+## 2026-12-22 — Pre-Market Research (Day 177, Week 36 Day 2 — VIX GATE OPEN / Chip Export Headlines)
+
+**Account:** Equity $102,848.42 | Cash $102,848.42 (100%) | BP $411,393.68 | Daytrade count 0 | Positions 0 | Open orders 0
+
+**Market context (Perplexity):**
+- **VIX:** Dec 21 close **17.00** (3rd straight close <22) → **GATE OPEN**. Pre-mkt ~17.4–17.6.
+- S&P futures −0.28% (−20.75 pts) at 4:43 ET; threatens 4-session rally. House passed AI-chip export-control bill → NVDA −4–5% pre-mkt, INTC −3.2%, AVGO −3.5%.
+- WTI $81.70 / Brent $90.58 (flat). Long yields >5% (valuation headwind).
+- Releases: Consumer Confidence 10:00 ET (cons 101.6 vs 103.3). Wed Dec 23 8:30 ET: core PCE (cons 3.3% y/y, 0.2% m/m), GDP Q3 final 4.3%, claims 190k. Early close Dec 24.
+- Earnings BMO: PAYX (cons EPS $1.28), RJF. FDA: MLYS lorundrostat (binary). RKLB launch 8:45pm ET.
+- Sector YTD: Energy +38.0% (#1), Health Care +17.3%, Staples +16.8%, RE +14.7%, Tech +13.1%, Comm Svcs −4.2%.
+- Perplexity worked; no WebSearch fallback.
+
+**Trade ideas:**
+
+**#1 — XOM (Energy) — PRIMARY:**
+- **Catalyst:** Mizuho upgrade to Outperform, PT $192 (from $187); Papua LNG $13.85B FID; Brazil oil-cargo auction win; Energy #1 YTD. Close Dec 21 $155.90 (+1.03%), pre-mkt ~$156.49.
+- **Rate-sensitive (Rule 13):** Y — 0 held → 1/2 OK.
+- **Entry:** ≤ ~$157 (verify live quote; ≤20% equity ≈ $20,570 → ≤131 sh at $157). Wait ~30 min post-open. **Stop:** 10% GTC trail (~$140). **Target:** ~$188+ (2:1).
+- **Risk:** crude flat; XOM slipped below 200-DMA per one report (conflicts w/ YTD strength — verify); 3 sessions unfilled setup = chase risk.
+
+**#2 — NVDA — NO TRADE:** −4–5% pre-mkt on export bill; headline unresolved (House passed → implementation). Rate-sensitive Y. Wait for stabilization.
+
+**#3 — Health Care/Staples (rate-uncorrelated):** MLYS FDA binary = too speculative; no sized setup.
+
+**Risk factors:**
+1. Chip export-control headlines → Nasdaq drag; futures red.
+2. Long yields >5% + PCE Wed (hot print = risk-off).
+3. Consumer confidence 10:00 ET miss.
+4. Holiday-thin liquidity; Dec 24 early close.
+
+### Decision: **TRADE-CONDITIONAL** (XOM)
+- Buy XOM ≤131 sh if live quote ≤ ~$157 and VIX <22 intraday; place 10% GTC trailing stop immediately. Else HOLD. No NVDA.
+
+**Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
