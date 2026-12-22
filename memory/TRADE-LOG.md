@@ -8770,3 +8770,16 @@ No open positions.
 
 **Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
 **Key watch (Tue Dec 22):** VIX confirmed close vs 22 gate; XOM / NVDA entries if gate open.
+
+
+---
+
+### Dec 22 — EOD Snapshot (Day 175, Week 36 Day 2, Tuesday — 100% Cash)
+**Portfolio:** $102,848.42 | **Cash:** $102,848.42 (100%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** +$2,848.42 (+2.85%)
+
+No open positions.
+
+**Notes:** Account held 100% cash all session. No trades, no open orders (0/3 this week). Alpaca equity unchanged from last close. XOM / NVDA remain top setups pending confirmed VIX close below 22.
+
+**Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+**Key watch (Wed Dec 23):** VIX confirmed close vs 22 gate; XOM / NVDA entries if gate open.
