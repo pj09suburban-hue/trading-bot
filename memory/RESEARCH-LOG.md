@@ -12630,3 +12630,39 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 - Buy XOM ≤131 sh if live quote ≤ ~$157 and VIX <22 intraday; place 10% GTC trailing stop immediately. Else HOLD. No NVDA.
 
 **Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+
+---
+
+## 2026-12-23 — Pre-Market Research (Day 176, Week 36 Day 3 — VIX GATE OPEN / Core PCE Day)
+
+**Account:** Equity $102,848.42 | Cash $102,848.42 (100%) | BP $411,393.68 | Daytrade count 0 | Positions 0 | Open orders 0
+
+**Market context (Perplexity; no fallback):**
+- **VIX:** ~17.2–17.3 pre-mkt (prior close 17.35; Dec 22 close <22, 4th straight) → **GATE OPEN**.
+- S&P futures ~flat (−0.18% to +0.17% by source); prior close 7,318.07. S&P +7.3% YTD.
+- WTI ~$83.2 (−1.4%) / Brent ~$92.3 (−1.7%): Trump says no immediate further Iran action.
+- Releases 8:30 ET: Core PCE (cons 0.2–0.3% m/m; prior y/y 3.3%), GDP Q3 final (4.3%), claims (~188k), durables; new-home sales 10:00. Dec 24 early close.
+- Catalysts: chip-export bill passed but Trump skeptical; NVDA S&P credit downgrade (export-violation probe); GILD FDA accel. approval. No major BMO earnings.
+- Sector YTD: Energy +35.7% (#1), Staples +15.0%, Industrials +14.8%, Health Care +13.5%, Tech +9.9%, Comm Svcs −3.0%.
+
+**Trade ideas:**
+
+**#1 — XOM (Energy) — PRIMARY:**
+- **Catalyst:** Papua LNG $13.85B FID; Mozambique/PNG LNG approvals (~$45B) possible; Mizuho PT $192; above 200-DMA; Energy #1 YTD. Close Dec 22 $158.67 (+1.78%), pre-mkt $157.58.
+- **Rate-sensitive (Rule 13):** Y — 0 held → OK.
+- **Entry:** ≤ ~$159 after PCE digests (~30 min post-open); verify live quote; ≤20% equity ($20,570) → ≤129 sh at $159. **Stop:** 10% GTC trail (~$143). **Target:** ~$190 (2:1).
+- **Risk:** oil −1.4–1.7% today; Iran de-escalation removes risk premium; 3-day unfilled setup = chase risk.
+
+**#2 — NVDA — NO TRADE:** export-bill headlines + S&P credit downgrade; thesis impaired. 
+
+**#3 — GILD (Health Care, rate-uncorrelated) — WATCH:** FDA accel. approval myeloma; no sized setup, need quote/volume confirmation.
+
+**Risk factors:**
+1. Core PCE hot print → yields >5% → risk-off.
+2. Oil softening on Iran de-escalation (hits XOM).
+3. Holiday-thin liquidity; Dec 24 early close.
+
+### Decision: **TRADE-CONDITIONAL** (XOM)
+- Buy XOM ≤129 sh if live quote ≤ ~$159, PCE not hot, VIX <22; 10% GTC trail immediately. Else HOLD.
+
+**Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
