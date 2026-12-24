@@ -12666,3 +12666,39 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 - Buy XOM ≤129 sh if live quote ≤ ~$159, PCE not hot, VIX <22; 10% GTC trail immediately. Else HOLD.
 
 **Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+
+
+---
+
+## 2026-12-24 — Pre-Market Research (Day 177, Week 36 Day 4 — VIX GATE OPEN / Christmas Eve, 1:00 PM ET close)
+
+**Account:** Equity $102,848.42 | Cash $102,848.42 (100%) | BP $411,393.68 | Daytrade count 0 | Positions 0 | Open orders 0
+
+**Market context (Perplexity; no fallback):**
+- **VIX:** ~15.55 (prior close 15.68) → **GATE OPEN** (well <22).
+- S&P futures ~+0.14% (~7,452). US–China tariff truce extended 6 mo (thru Jul 10); semis rebounded Wed (NVDA +4.4%).
+- WTI ~$81.2 / Brent ~$90.7 (2nd down session; Trump rules out immediate Iran action).
+- Releases: jobless claims 8:30 ET only; no major BMO earnings. Early close 1:00 PM ET, thin liquidity.
+- Sector YTD (Dec 23): Energy +40.8% (#1), Health Care +18.7%, Staples +18.3%, RE +16.7%, Industrials +12.3%, Tech +12.2%, Comm Svcs −3.6%.
+
+**Trade ideas:**
+
+**#1 — XOM (Energy) — PRIMARY (carry-over):**
+- **Catalyst:** Papua LNG $13.85B FID; crossed above 200-DMA; Energy #1 YTD. Close Dec 23 $159.18, pre-mkt $159.25.
+- **Rate-sensitive (Rule 13):** Y — 0 held → OK.
+- **Entry:** ≤ ~$160 after open volatility settles; verify live quote; ≤20% equity ($20,570) → ≤128 sh. **Stop:** 10% GTC trail (~$144). **Target:** ~$190 (2:1).
+- **Risk:** oil sliding on Iran de-escalation; holiday-thin tape; sector already +40% YTD (extended).
+
+**#2 — NVDA — NO TRADE:** bounced, but export-bill/S&P downgrade overhang unresolved.
+
+**#3 — Health Care/Staples (rate-uncorrelated) — WATCH:** no sized setup.
+
+**Risk factors:**
+1. Oil continuing lower → XOM thesis erodes.
+2. Thin holiday liquidity / early close; wide spreads.
+3. Chip export-bill veto/headline whipsaw.
+
+### Decision: **TRADE-CONDITIONAL** (XOM)
+- Buy ≤128 sh XOM only if live quote ≤ ~$160, VIX <22, oil not breaking down; 10% GTC trail immediately. Else HOLD (acceptable on holiday).
+
+**Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
