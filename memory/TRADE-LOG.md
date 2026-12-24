@@ -8796,3 +8796,16 @@ No open positions.
 
 **Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
 **Key watch (Thu Dec 24):** VIX confirmed close vs 22 gate; XOM / NVDA entries if gate open; half-day/holiday liquidity.
+
+
+---
+
+### Dec 24 — EOD Snapshot (Day 177, Week 36 Day 4, Thursday — 100% Cash)
+**Portfolio:** $102,848.42 | **Cash:** $102,848.42 (100%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** +$2,848.42 (+2.85%)
+
+No open positions.
+
+**Notes:** Account held 100% cash all session. No trades, no open orders (0/3 this week). Alpaca equity unchanged from last close. Half-day/holiday liquidity; XOM / NVDA remain top setups pending VIX gate.
+
+**Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+**Key watch (Fri Dec 25):** Market closed (Christmas); next session Mon Dec 28 — VIX gate check, XOM / NVDA entries if open.
