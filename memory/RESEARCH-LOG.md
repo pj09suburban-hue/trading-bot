@@ -12702,3 +12702,27 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 - Buy ≤128 sh XOM only if live quote ≤ ~$160, VIX <22, oil not breaking down; 10% GTC trail immediately. Else HOLD (acceptable on holiday).
 
 **Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+
+
+---
+
+## 2026-12-25 — Pre-Market Research (Day 178, Week 36 Day 5 — MARKET CLOSED, Christmas)
+
+**Account:** Equity $102,848.42 | Cash $102,848.42 (100%) | BP $411,393.68 | Daytrade count 0 | Positions 0 | Open orders 0
+
+**Market context (Perplexity; no fallback):**
+- NYSE/Nasdaq closed today. Next session Mon Dec 28, 9:30 ET.
+- Dec 24 close: S&P 7,430.93 (+0.71%); ES futures ~7,494. **VIX close 14.82** → gate open.
+- WTI $80.93 / Brent $90.80 (flat-to-lower; Iran de-escalation).
+- Mon Dec 28: 8:30 adv. econ indicators (low impact); 2Y $69B / 5Y $70B auctions; chip-export bill action (NVDA headline risk); Fed minutes Wed Dec 30. No major earnings.
+
+**Trade ideas (for Mon Dec 28):**
+- **XOM (carry-over):** entry ≤ ~$160 (live quote check), ≤128 sh, 10% GTC trail, target ~$190. Risks: oil sliding, Energy +40% YTD extended.
+- **NVDA:** NO TRADE until chip-export bill resolved.
+- **Rate-uncorrelated Health Care/Staples:** watch only.
+
+**Risk factors:** thin year-end liquidity; 2Y/5Y auction demand; chip-export headlines; oil drift lower.
+
+### Decision: **HOLD** today (market closed). Mon Dec 28: TRADE-conditional XOM per above.
+
+**Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
