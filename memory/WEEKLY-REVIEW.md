@@ -2208,3 +2208,64 @@ None.
 *Week 34 — portfolio −1.24% vs S&P −3.40% (+2.16% outperformance). Fed hiked +25bps, CPI "not good enough," AI valuation fears drove the worst S&P week in months. Bot held 80.5% cash by VIX gate discipline — the defensive posture was correct. WMT GTC stop executed mechanically (−0.70%). COST earnings confirmed comps +11% thesis; stock down on sell-the-news gross margin nuance. Zero rule violations. B− reflects the strongest relative performance in several weeks (+2.16%) and clean execution, offset by: 25th consecutive underdeployment week, WMT stop-out loss, COST post-earnings softness building toward Consumer Staples Rule 10 risk, and FOMC week Dec 15–17 that will almost certainly keep the VIX gate closed all of next week. Phase alpha +5.32% (bot +3.70% vs S&P −1.62% from Apr 24 start) is the phase's strongest reading in 2 weeks.*
 
 ---
+
+---
+
+## Week ending 2026-12-25
+
+*Week 36 (holiday-shortened: Dec 21–24; market closed Dec 25). Note: no Week 35 (Dec 18) review was written — covered in "Key Lessons" below.*
+
+### Stats
+
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $102,848.42 |
+| Ending portfolio | $102,848.42 |
+| Week return | $0.00 (0.00%) |
+| S&P 500 week | +1.78% (7,301.33 → 7,430.93) |
+| Bot vs S&P | −1.78% |
+| Phase return | +$2,848.42 (+2.85% from $100k baseline) |
+| Phase bot vs S&P | −0.86% (bot +2.85% vs S&P +3.71% from Apr 24 start 7,165.08) |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | 0 closed this week; ~25.9% all-time (7/27 closed incl. COST) |
+| Best trade | N/A |
+| Worst trade | N/A (no trades) |
+| Profit factor | N/A this week |
+
+### Closed Trades
+
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | None this week (COST −7% cut was Dec 15, Week 35: 19 sh $1,094.54 → $1,016.92, −$1,474.78, −7.09%) |
+
+### Open Positions at Week End
+
+None — 100% cash ($102,848.42). 0/6 positions, 0/3 trades, daytrade count 0.
+
+### What Worked
+- Zero rule violations; no forced entries into a gate-closed tape
+- Capital preserved: equity flat at $102,848.42 all week
+- COST −7% mandatory cut (Dec 15) executed cleanly, capping loss vs. prior HWM drift
+
+### What Didn't Work
+- 0% vs S&P +1.78% — first week the bot lagged the index in a rally; phase alpha flipped from +5.32% (Dec 11) to −0.86%
+- VIX <22 gate never confirmed open; XOM / NVDA setups sat unexecuted all week while S&P cleared its 200-day avg, all 11 sectors up Dec 24
+- 27th consecutive week below the 75–85% deployment target (now 0% deployed)
+- Week 35 review skipped — routine gap; Dec 15 COST loss never reviewed formally
+
+### Key Lessons
+- Cash-only stance protects in selloffs (Week 34: +2.16% vs S&P) but costs equally in rallies (Week 36: −1.78%); the VIX gate has now turned a defensive edge into persistent underperformance — phase alpha erased in 2 weeks
+- Rule 10 triggered: WMT (Dec 10 stop-out) + COST (Dec 15 −7% cut) = 2 consecutive failed Consumer Staples trades → CS sector banned
+- Gate rule untouched this week (not proven out over 2+ weeks of failure); flagged for Parker review, not auto-changed
+- Week 35 (Dec 14–18): COST cut −$1,474.78, equity $103,700.51 → $102,848.42 (−$852.09, −0.82%) incl. realized loss; then 0 trades
+
+### Adjustments for Next Week
+- **Gate review (human decision):** VIX<22 gate may be too strict — consider a tiered entry (half-size at VIX 22–25 with confirmed S&P > 200-day) via PR; do NOT change unilaterally
+- **Entries:** XOM (Energy) and NVDA (semis, post-chip-export-rule check) are pre-vetted; require documented catalyst in RESEARCH-LOG before buy; max 3 trades
+- **Consumer Staples:** banned per Rule 10
+- **Deployment:** target 2–3 positions Mon Dec 28 if gate permits; thin year-end liquidity — limit orders only
+
+### Overall Grade: C
+*Week 36 — flat $102,848.42 vs S&P +1.78%. Clean discipline, no violations, but 100% cash through a broad rally and a missing Week 35 review. Phase alpha now −0.86% (bot +2.85% vs S&P +3.71%). C reflects capital preservation without participation.*
+
+---
