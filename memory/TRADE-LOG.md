@@ -8809,3 +8809,16 @@ No open positions.
 
 **Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
 **Key watch (Fri Dec 25):** Market closed (Christmas); next session Mon Dec 28 — VIX gate check, XOM / NVDA entries if open.
+
+
+---
+
+### Dec 25 — EOD Snapshot (Day 178, Week 36 Day 5, Friday — 100% Cash)
+**Portfolio:** $102,848.42 | **Cash:** $102,848.42 (100%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** +$2,848.42 (+2.85%)
+
+No open positions.
+
+**Notes:** Market closed (Christmas). No trades, no open orders (0/3 this week). Equity unchanged. Week 36 closes with zero trades. XOM / NVDA remain top setups pending VIX gate.
+
+**Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+**Key watch (Mon Dec 28):** VIX gate check; XOM / NVDA entries if open.
