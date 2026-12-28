@@ -8822,3 +8822,16 @@ No open positions.
 
 **Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
 **Key watch (Mon Dec 28):** VIX gate check; XOM / NVDA entries if open.
+
+
+---
+
+### Dec 28 — EOD Snapshot (Day 179, Week 37 Day 1, Monday — 100% Cash)
+**Portfolio:** $102,848.42 | **Cash:** $102,848.42 (100%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** +$2,848.42 (+2.85%)
+
+No open positions.
+
+**Notes:** Account held 100% cash all session. No trades, no open orders (0/3 this week). Equity unchanged from last close. XOM / NVDA remain top setups pending VIX gate.
+
+**Week 37 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+**Key watch (Tue Dec 29):** VIX gate check; XOM / NVDA entries if open.
