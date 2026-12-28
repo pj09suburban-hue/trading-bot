@@ -12726,3 +12726,28 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 ### Decision: **HOLD** today (market closed). Mon Dec 28: TRADE-conditional XOM per above.
 
 **Week 36 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+
+
+---
+
+## 2026-12-28 — Pre-Market Research (Day 179, Week 37 Day 1 — Monday, thin year-end liquidity)
+
+**Account:** Equity $102,848.42 | Cash $102,848.42 (100%) | BP $411,393.68 | Daytrade count 0 | Positions 0 | Open orders 0
+
+**Market context (Perplexity; no fallback):**
+- **VIX:** 17.19 pre-mkt (Dec 24 close 14.82, +16%) → gate still open (<22) but rising.
+- S&P futures −0.45% to −0.6% (~7,393–7,467). Drivers: US strikes on Cuba headlines; Trump expected to sign China AI-chip export limits; AI-trade capex doubts. NVDA −2.7%, INTC −2.8%, MU −3.4% pre-mkt.
+- WTI ~$81.2 / Brent ~$90.9 (flat/up slightly).
+- Releases: 8:30 adv. goods trade; 2Y auction 11:30, 5Y 1:00 PM; Dallas Fed mfg 3:30; Fed minutes Wed Dec 30 (Fed hiked, signaled possible 2027 hikes). No major BMO earnings.
+- XOM pre-mkt ~$161.75 (+1.0% vs Dec 24 close $160.16). Next earnings Jan 29, 2027.
+
+**Trade ideas:**
+- **#1 XOM (Energy, rate-sensitive Y, 0 held → OK):** Catalyst: Papua LNG FID, above 200-DMA, Energy #1 YTD, relative strength on a down tape. Entry ≤ ~$162 (live quote check); ≤20% equity ($20,570) → ≤126 sh. Stop: 10% GTC trail (~$146). Target ~$190 (~2:1+). Risk: extended +40% YTD, oil drift, buyback pressure.
+- **#2 NVDA — NO TRADE:** chip-export bill signing + AI-capex doubts; semis weak.
+- **#3 Health Care/Staples (rate-uncorrelated) — WATCH:** no sized setup.
+
+**Risk factors:** risk-off open (futures down, VIX rising); chip-export/Cuba headlines; Treasury auctions + Fed minutes Wed; thin liquidity.
+
+### Decision: **TRADE-conditional** (XOM) — buy only if live quote ≤ ~$162 after open settles, VIX stays <22, tape not accelerating lower; else HOLD.
+
+**Week 37 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
