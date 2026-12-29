@@ -12751,3 +12751,29 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 ### Decision: **TRADE-conditional** (XOM) — buy only if live quote ≤ ~$162 after open settles, VIX stays <22, tape not accelerating lower; else HOLD.
 
 **Week 37 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+
+
+---
+
+## 2026-12-29 — Pre-Market Research (Day 180, Week 37 Day 2 — Tuesday, thin year-end liquidity)
+
+**Account:** Equity $102,848.42 | Cash $102,848.42 (100%) | BP $411,393.68 | Daytrade count 0 | Positions 0 | Open orders 0
+
+**Market context (Perplexity; no fallback):**
+- **VIX:** ~16.0 pre-mkt (prev close 15.43) → gate open (<22).
+- S&P futures ~7,470 (-0.13%). Drivers: US strike on Cuba (escalation fears easing), China AI-chip export limits, year-end thin trade. Defensives/retail firm.
+- WTI ~$80.3 / Brent ~$88.4–90.2 (Brent down ~1–3%); nat gas sharply lower.
+- Releases: 9:00 Case-Shiller/FHFA; 10:00 Conf. Board Consumer Confidence; 1:00 PM 7Y auction ($44B); Fed minutes Wed Dec 30. Earnings: AVXL, VWAV only (irrelevant).
+- Sector YTD: Energy +42.7%, Health Care +19.7%, Staples +19.5%, RE +18.1%, Industrials +13.0%, Tech +12.7%, Comm Svcs -3.4%.
+- XOM pre-mkt ~$161–162 (+0.4–0.5%). No company headline; next earnings Jan 29, 2027.
+
+**Trade ideas:**
+- **#1 XOM (Energy, rate-sensitive Y, 0 held → OK):** Catalyst: Energy #1 sector YTD, relative strength on a soft tape, Papua LNG FID. Entry ≤ ~$162 (live quote check), ≤126 sh (≤20% equity). Stop: 10% GTC trail (~$146). Target ~$190. Risks: Brent sliding, +40% YTD extended.
+- **#2 NVDA — NO TRADE:** chip-export bill + AI-capex doubts.
+- **#3 Health Care/Staples (rate-uncorrelated) — WATCH:** sectors #2/#3 YTD; no sized setup yet.
+
+**Risk factors:** oil drift lower; chip-export/Cuba headlines; 7Y auction; Fed minutes Wed; thin liquidity.
+
+### Decision: **TRADE-conditional** (XOM) — only if live quote ≤ ~$162, Brent not breaking lower, VIX <22; else HOLD. (Same setup not filled Dec 28.)
+
+**Week 37 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
