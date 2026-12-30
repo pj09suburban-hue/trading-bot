@@ -12777,3 +12777,28 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 ### Decision: **TRADE-conditional** (XOM) — only if live quote ≤ ~$162, Brent not breaking lower, VIX <22; else HOLD. (Same setup not filled Dec 28.)
 
 **Week 37 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+
+
+---
+
+## 2026-12-30 — Pre-Market Research (Day 181, Week 37 Day 3 — Wednesday, thin year-end liquidity)
+
+**Account:** Equity $102,848.42 | Cash $102,848.42 (100%) | BP $411,393.68 | Daytrade count 0 | Positions 0 | Open orders 0
+
+**Market context (Perplexity; no fallback):**
+- **VIX:** 15.67 pre-mkt (prev close 15.55) → gate open (<22).
+- S&P futures ~7,456–7,458 (flat, +0.02–0.04%). Tech pullback dragged Wall St Tue; AI-capex/chip-export doubts, Cuba strikes, thin trade.
+- WTI ~$78.6 / Brent ~$88.9 (oil down >1%, lowest of the week).
+- Releases: Fed minutes 2:00 PM ET (Dec 8–9 mtg; Fed at 4.00–4.25%, 2027 hikes signaled). Claims Thu Dec 31 8:30. No notable BMO earnings (micro-caps only).
+- XOM pre-mkt $161.90–163.13 vs Dec 29 close $162.84. TD Cowen PT cut to $189 from $193 (crack spreads). Next earnings Jan 29, 2027.
+
+**Trade ideas:**
+- **#1 XOM (Energy, rate-sensitive Y, 0 held → OK):** Catalyst: Energy #1 YTD, relative strength. Headwind: oil sliding, PT cut. Entry only ≤ ~$162 (live quote), ≤126 sh. Stop 10% GTC trail (~$146). Target ~$190. Not at entry now (~$162.8); R:R thin.
+- **#2 NVDA — NO TRADE:** chip-export limits + AI-capex doubts.
+- **#3 Health Care/Staples (rate-uncorrelated) — WATCH:** no sized setup.
+
+**Risk factors:** oil drift lower; Fed minutes hawkish read (2 PM); tech/chip headlines; Cuba; thin liquidity.
+
+### Decision: **HOLD** — no clean entry; XOM fails entry price and oil weakening. Revisit only on pullback ≤ ~$162 with Brent stabilizing.
+
+**Week 37 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
