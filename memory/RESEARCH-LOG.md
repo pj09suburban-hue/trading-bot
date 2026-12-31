@@ -12802,3 +12802,28 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 ### Decision: **HOLD** — no clean entry; XOM fails entry price and oil weakening. Revisit only on pullback ≤ ~$162 with Brent stabilizing.
 
 **Week 37 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+
+
+---
+
+## 2026-12-31 — Pre-Market Research (Day 182, Week 37 Day 4 — Thursday, final session of 2026)
+
+**Account:** Equity $102,848.42 | Cash $102,848.42 (100%) | BP $411,393.68 | Daytrade count 0 | Positions 0 | Open orders 0
+
+**Market context (Perplexity; no fallback):**
+- **VIX:** 17.81 pre-mkt (prev close 16.82) → gate open (<22), but rising.
+- S&P futures ~7,306 (-0.37%) after S&P -0.84% Wed. Drivers: hawkish Fed minutes (more hikes likely), AI-capex/chip-export worries, Iran strike reports, thin year-end.
+- WTI ~$79.5 (+4%) / Brent ~$87.7–88.9 (+4%) on US-Iran escalation.
+- Releases: Jobless claims 8:30 ET (est 185–189K, prior 181K). No earnings, no Fed speakers/auctions. 15% refined-copper tariff effective Jan 1 (copper +9–11%; FCX in focus). Mkt closed Fri Jan 1.
+- XOM pre-mkt ~$164.5 (+1.7%) vs Dec 30 close $161.81.
+
+**Trade ideas:**
+- **#1 XOM (Energy, rate-sensitive Y, 0 held → OK):** Catalyst: oil spike on Iran, Energy #1 YTD. Entry ≤ ~$162 — pre-mkt $164.5 is above; chasing an oil gap on a headline, thin liquidity. Stop 10% GTC trail. Target ~$190. Only on pullback.
+- **#2 NVDA — NO TRADE:** chip-export limits + AI-capex doubts.
+- **#3 FCX/copper — NO TRADE:** tariff gap +9–11%, chase; materials = rate-sensitive.
+
+**Risk factors:** Iran headline reversal in oil; hawkish Fed/rate-hike repricing; VIX rising; tech weakness; holiday-thin liquidity; year-end rebalancing.
+
+### Decision: **HOLD** — XOM above entry on headline gap; no clean setup. Patience.
+
+**Week 37 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
