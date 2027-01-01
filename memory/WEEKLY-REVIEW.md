@@ -2269,3 +2269,62 @@ None — 100% cash ($102,848.42). 0/6 positions, 0/3 trades, daytrade count 0.
 *Week 36 — flat $102,848.42 vs S&P +1.78%. Clean discipline, no violations, but 100% cash through a broad rally and a missing Week 35 review. Phase alpha now −0.86% (bot +2.85% vs S&P +3.71%). C reflects capital preservation without participation.*
 
 ---
+
+---
+
+## Week ending 2027-01-01
+
+*Week 37 (holiday-shortened: Dec 28–31; market closed Jan 1).*
+
+### Stats
+
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $102,848.42 |
+| Ending portfolio | $102,848.42 |
+| Week return | $0.00 (0.00%) |
+| S&P 500 week | −2.22% (7,430.93 → 7,265.61) |
+| Bot vs S&P | +2.22% |
+| Phase return | +$2,848.42 (+2.85% from $100k baseline) |
+| Phase bot vs S&P | +1.45% (bot +2.85% vs S&P +1.40% from Apr 24 start 7,165.08) |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | 0 closed this week; ~25.9% all-time (7/27 closed) |
+| Best trade | N/A |
+| Worst trade | N/A (no trades) |
+| Profit factor | N/A this week |
+
+### Closed Trades
+
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | None this week |
+
+### Open Positions at Week End
+
+None — 100% cash ($102,848.42). 0/6 positions, 0/3 trades, daytrade count 0.
+
+### What Worked
+- Sat out a 4-day S&P slide (−2.22%); phase alpha flipped back to +1.45%
+- XOM entry-price discipline (≤ ~$162) — refused to chase oil/Iran headline gap in thin liquidity
+- NVDA / FCX no-trade calls avoided chip-export/AI-capex weakness and copper tariff gap
+- Zero rule violations
+
+### What Didn't Work
+- 28th consecutive week below 75–85% deployment target (0% deployed)
+- No setup executed all week; XOM never pulled back to entry
+- Alpha is entirely from avoiding losses, not from gains — bot earned $0 in 2 weeks
+
+### Key Lessons
+- Weeks 36–37 net: bot 0% vs S&P −0.5% — cash stance is a coin flip vs index, not an edge
+- VIX gate (17.69) was open all week; passivity came from entry-price discipline, not the gate
+- Year-end thin liquidity + hawkish Fed/rate-hike repricing = poor entry environment
+
+### Adjustments for Next Week
+- **Entries:** XOM ≤ ~$162 live quote, ≤126 sh, 10% GTC trail, target ~$190; NVDA/FCX stay no-trade unless catalyst changes
+- **Calendar:** Mon PMI; Tue ISM mfg + JOLTS; Wed ADP; Thu claims + ISM services; **Fri Jan 8 jobs report** — avoid fresh entries into it without a clear setup
+- **Risk:** Monday gap-down risk (futures ~−1.0%); recheck VIX close vs 22; limit orders only
+- **Consumer Staples:** still banned (Rule 10)
+- No rule changes this week; gate/tiered-entry review remains a human (Parker) PR decision
+
+### Overall Grade: B−
+*Week 37 — flat $102,848.42 vs S&P −2.22%. Capital preserved through a 4-day slide, clean discipline, phase alpha +1.45%. Held back from B by 0% deployment and no executed trades.*
