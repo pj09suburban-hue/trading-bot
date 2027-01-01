@@ -8874,3 +8874,16 @@ No open positions.
 
 **Week 37 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
 **Key watch (Fri Jan 1):** Market closed (New Year's Day); next session Mon Jan 4 — VIX gate check, XOM / NVDA entries if open.
+
+
+---
+
+### Jan 01 — EOD Snapshot (Day 183, Week 38 Day 0, Friday — Market Closed, 100% Cash)
+**Portfolio:** $102,848.42 | **Cash:** $102,848.42 (100%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** +$2,848.42 (+2.85%)
+
+No open positions.
+
+**Notes:** New Year's Day — market closed. No trades, no open orders. Equity unchanged. XOM / NVDA remain top setups pending VIX gate.
+
+**Week trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+**Key watch (Mon Jan 4):** VIX gate check; XOM / NVDA entries if open.
