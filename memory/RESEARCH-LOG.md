@@ -12827,3 +12827,27 @@ No market-moving names; small caps only (KNOP, TORO, CMCM, JFIN).
 ### Decision: **HOLD** — XOM above entry on headline gap; no clean setup. Patience.
 
 **Week 37 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
+
+
+---
+
+## 2027-01-01 — Pre-Market Research (Day 183, Week 37 Day 5 — Friday, NEW YEAR'S DAY, MARKET CLOSED)
+
+**Account:** Equity $102,848.42 | Cash $102,848.42 (100%) | BP $411,393.68 | Daytrade count 0 | Positions 0 | Open orders 0
+
+**Market context (Perplexity; no fallback):**
+- Dec 31 close: S&P 7,265.61 (-0.90%, 4th straight decline). VIX 17.69 (+5.2%) → gate open (<22).
+- Indicated Mon Jan 4 futures ~7,315 (-1.0% Dow-led) — weak open risk.
+- WTI ~$80.87 / Brent ~$90.15 (Iran escalation).
+- Next week: Mon PMI final 9:45; Tue ISM mfg + JOLTS; Wed ADP; Thu claims + ISM services; **Fri Jan 8 jobs report 8:30**.
+
+**Trade ideas (for Mon Jan 4):**
+- **#1 XOM (Energy, rate-sensitive Y, 0 held → OK):** Catalyst: oil ~$81/Brent $90 on Iran, Energy #1 YTD. Entry ≤ ~$162 on live quote, ≤126 sh. Stop 10% GTC trail. Target ~$190. Only on pullback.
+- **#2 NVDA — NO TRADE:** chip-export/AI-capex doubts, tech weak.
+- **#3 FCX/copper — NO TRADE:** tariff gap chase; rate-sensitive.
+
+**Risk factors:** Market closed today; gap-down open Monday; Iran headline reversal; hawkish Fed/hike repricing; jobs report Jan 8; VIX rising.
+
+### Decision: **HOLD** — market closed; no setup.
+
+**Week 37 trades:** 0/3 | **Open positions:** 0/6 | **Daytrade count:** 0
